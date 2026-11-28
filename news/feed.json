@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-11-28-afternoon",
+      "date": "2026-11-28",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV named Canon Benedict Oladipo Koledoye, chancellor of the Archdiocese of Cardiff-Menevia and pastor of St. Mary of the Angels in Canton, as an auxiliary bishop of Cardiff-Menevia. Born in Nigeria in 1971 and ministering in Wales since 2011, he is reported as the first Black Latin-rite bishop in England and Wales. His ordination is set for February 2, 2027, at St. David's Cathedral, Cardiff.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/28/261128c.html"
+            },
+            {
+              "label": "Catholic Bishops' Conference of England and Wales",
+              "url": "https://www.cbcew.org.uk/new-bishop-c-m/"
+            }
+          ]
+        },
+        {
+          "text": "Meeting the Italian Navy's Commissariat Corps on its 150th anniversary, Pope Leo XIV called the often unseen work of military administration a service to crews and their families, and urged them to be \"servants of peace,\" recalling St. John Paul II, through justice, honesty and placing the common good first.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-message-italian-navy-serve-common-good-build-peace.html"
+            }
+          ]
+        },
+        {
+          "text": "New Orleans: Local Catholic musicians Andrea Thomas and Greg Boudreaux of The Vigil Project have released \"Way of the Star,\" an Advent devotional journal from Ave Maria Press with art by local artist Natalie Barker. Their 18-city tour opens at home with a concert at St. Joseph Abbey in St. Benedict on Monday, November 30, at 6:30 p.m.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/following-yonder-star"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-morning",
       "date": "2026-11-28",
       "edition": "Morning",
