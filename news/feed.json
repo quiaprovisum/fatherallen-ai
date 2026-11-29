@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-11-28-evening",
+      "date": "2026-11-28",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Colombia's bishops, in an Advent message released Nov. 27, called for building a \"reconciled and fraternal nation\" amid persistent violence, corruption and polarization. They urged Colombians to abandon violence, strengthen solidarity and defend human life from conception to natural death.",
+          "links": [
+            {
+              "label": "EWTN Noticias",
+              "url": "https://www.ewtnnews.com/es/mundo/america/obispos-colombia-adviento-nacion-reconciliada"
+            }
+          ]
+        },
+        {
+          "text": "The Chaldean diocese of Basra has opened a media center and launched \"Hope Cast,\" a podcast hosted by Fr. Aram Bano to document the history and present life of Christians in southern Iraq. Chaldean Patriarch Paul III Nona was the first guest during a pastoral visit to the diocese.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-afternoon",
       "date": "2026-11-28",
       "edition": "Afternoon",
