@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-morning",
+      "date": "2026-11-29",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Angelus on the First Sunday of Advent, Pope Leo XIV said the Gospel call to stay awake means a time of stillness that makes room to hear God's voice, practiced through prayer, the Eucharist, Confession, Scripture and works of charity. He prayed that the season leading to Christmas brings concrete steps toward peace wherever there is war, and aid for those worn down by it.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
+            }
+          ]
+        },
+        {
+          "text": "In the Democratic Republic of the Congo, Cardinal Fridolin Ambongo of Kinshasa said religious freedom was violated after authorities cancelled a permitted Mass at a Kinshasa stadium on November 22 and police fired tear gas the next day at a peaceful march of bishops and faithful in Lubumbashi over the St. Paul seminary land dispute. \"A march can be dispersed, but the Church cannot be dispersed,\" he said.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/the-church-cannot-be-dispersed-dr-congo-cardinal-condemns-police-action"
+            },
+            {
+              "label": "Agenzia Fides",
+              "url": "https://www.fides.org/en/news/78471"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-28-evening",
       "date": "2026-11-28",
       "edition": "Evening",
