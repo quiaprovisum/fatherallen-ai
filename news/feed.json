@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-11-29-afternoon",
+      "date": "2026-11-29",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV made the second of five pre-Christmas visits to Roman parishes on the First Sunday of Advent, celebrating Mass at St. Charles of Sezze in Acilia. In his homily he joined prayer and watchfulness: \"Prayer does not erase suffering. Yet it keeps us from growing accustomed to it.\" He called the parish a \"home\" among homes, urged parishioners to seek out those who have drifted away and to trust young people, and remembered Fr. Mario Torregrossa, assaulted while praying in the church thirty years ago, for his example of forgiveness.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-parish-visit-saint-charles-sezze.html"
+            }
+          ]
+        },
+        {
+          "text": "The USCCB released a bishops' roundtable marking six months since Pope Leo XIV's first encyclical, Magnifica Humanitas, on the human person in the age of artificial intelligence. Bishop Oscar Cantú, chair of the bishops' AI task force, speaks with Cardinal Blase Cupich, Bishop Daniel Flores and Archbishop Alexander Sample about what parents and young people are asking, why AI must remain a tool in human hands, and how the Church can accompany young people anxious about their future.",
+          "links": [
+            {
+              "label": "USCCB (YouTube)",
+              "url": "https://www.youtube.com/watch?v=A8fInPEEois"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-morning",
       "date": "2026-11-29",
       "edition": "Morning",
