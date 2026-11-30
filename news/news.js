@@ -184,17 +184,24 @@
 
   function mount(root, entries) {
     var limit = Number(root.getAttribute('data-limit'));
+    var storyTarget = Number(root.getAttribute('data-fold-stories'));
     var foldAfter = Number(root.getAttribute('data-fold'));
     var shown = entries;
     if (limit > 0) shown = entries.slice(0, limit);
     var level = root.getAttribute('data-heading') === 'h2' ? 'h2' : 'h3';
+    var seenStories = 0;
     root.textContent = '';
     if (!shown.length) {
       root.appendChild(statusParagraph('No church news yet.'));
     } else {
       shown.forEach(function (entry, index) {
-        if (foldAfter > 0 && index >= foldAfter) root.appendChild(renderFoldedEntry(entry));
-        else root.appendChild(renderEntry(entry, level));
+        var fold = false;
+        if (storyTarget > 0) fold = seenStories >= storyTarget;
+        else if (foldAfter > 0) fold = index >= foldAfter;
+        var article = fold ? renderFoldedEntry(entry) : renderEntry(entry, level);
+        root.appendChild(article);
+        var list = article.querySelector('ul.news-items');
+        if (list) seenStories += list.children.length;
       });
     }
     root.setAttribute('aria-busy', 'false');
