@@ -57,3 +57,7 @@ Ordered copies of fatherallen.ai homepage eras. The live site is separate (`inde
 14. **[14-2026-11-30-gold-mat-scripture-plate](14-2026-11-30-gold-mat-scripture-plate/)**: Gold mat, scripture plate, seven news editions  
    _2026-10-29 → 2026-11-30_  
    Home page (`index.html`, styles inline) as live just before the purple frame, the removal of the Genesis plate and the hero buttons, and twelve Church News editions.
+
+15. **[15-2026-11-30-gold-mat-about-contact-news](15-2026-11-30-gold-mat-about-contact-news/)**: Gold mat on About, Contact, and Church News  
+   _2026-10-29 → 2026-11-30_  
+   About, Contact, and Church News as live just before those pages took the same purple frame as the home page. Church News copy is unchanged.
