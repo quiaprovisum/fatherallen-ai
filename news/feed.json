@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-11-30-afternoon",
+      "date": "2026-11-30",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Fr. Przemysław Szewczyk, a 49-year-old priest of the Archdiocese of Łódź, Poland, was found dead at his residence in Douala, Cameroon, where he was doing humanitarian work. Fides reports his hands were tied and local media say at least three people have been detained. The Łódź curia confirmed his death on Nov. 30 and asked for prayers while it awaits clarification from authorities. A patrologist and translator of the Church Fathers, he co-founded the Domus Orientalis association, which aided people in Syria, Lebanon and Ukraine.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-11/cameroon-poland-priest-missionary-murder.html"
+            },
+            {
+              "label": "Agenzia Fides",
+              "url": "https://www.fides.org/en/news/78497"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-morning",
       "date": "2026-11-30",
       "edition": "Morning",
