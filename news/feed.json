@@ -1,6 +1,30 @@
 {
   "entries": [
     {
+      "id": "2026-11-30-early-morning",
+      "date": "2026-11-30",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV received German Chancellor Friedrich Merz in a private audience at the Apostolic Palace on Monday morning, the first such audience for a Catholic German chancellor since Helmut Kohl met Pope John Paul II in 1998. Human dignity, artificial intelligence and peace in Ukraine were expected topics; Merz has said he took the pope's encyclical Magnifica humanitas on vacation this summer and has publicly agreed with its call for people to stay in charge of machines. A meeting with Cardinal Secretary of State Pietro Parolin was also planned.",
+          "links": [
+            {
+              "label": "ANSA",
+              "url": "https://www.ansa.it/vaticano/notizie/2026/11/30/il-cancelliere-tedesco-merz-in-udienza-privata-da-papa-leone_41c6d74a-0d61-4686-98da-8655f5a8b649.html"
+            },
+            {
+              "label": "DW",
+              "url": "https://www.dw.com/en/germany-news-merz-to-meet-pope-leo-xiv-meloni-in-rome/live-80094577"
+            },
+            {
+              "label": "Politico Europe",
+              "url": "https://www.politico.eu/article/germany-friedrich-merz-to-meet-pope-leo-italy-giorgia-meloni-in-rome/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-29-afternoon",
       "date": "2026-11-29",
       "edition": "Afternoon",
