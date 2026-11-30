@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
 <style>
-/* Layout: a matted print. A fluxing golden mat stays fixed around the window like a
+/* Layout: a matted print. A fluxing purple mat stays fixed around the window like a
    picture frame, bottom-weighted the way framers cut a mat, while a crisp white sheet
    with a 2px navy keyline scrolls beneath it. One editorial column inside, in the
    Engelsberg Ideas type grammar. One look in both themes. */
@@ -40,6 +40,12 @@
   --plate-ink: #f5f1fa;
   --plate-shade: rgba(10, 6, 22, 0.58);
 
+  /* Frame, matching the home page. #4a1562 is the plate's core radial center,
+     #381556 the deep center, #7868b4 the sheen. Not the near-black plate base. */
+  --mat-iris: #4a1562;
+  --mat-deep: #381556;
+  --mat-sheen: #7868b4;
+
   --display: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --text: "Crimson Text", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -59,14 +65,14 @@
 *, *::before, *::after { box-sizing: border-box; }
 html {
   -webkit-text-size-adjust: 100%;
-  background: var(--gold);
+  background: var(--mat-deep);
   scroll-padding-top: calc(var(--f-top) + 1.5rem);
 }
 body {
   margin: 0;
   min-height: 100vh;
   padding: var(--f-top) var(--f-side-r) var(--f-bottom) var(--f-side);
-  background: var(--gold);
+  background: var(--mat-deep);
   color: var(--ink);
   font-family: var(--text);
   font-size: 1.1875rem;
@@ -76,25 +82,25 @@ body {
 }
 @media (min-width: 768px) { body { font-size: 1.3125rem; } }
 
-/* ---------- Golden mat ---------- */
+/* ---------- Purple mat ---------- */
 .field {
   position: fixed;
   inset: 0;
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background: linear-gradient(155deg, var(--gold-light) 0%, var(--gold) 32%, var(--gold-deep) 58%, var(--gold) 80%, var(--gold-light) 100%);
+  background: linear-gradient(155deg, var(--mat-iris) 0%, var(--mat-deep) 36%, var(--mat-iris) 58%, var(--mat-deep) 82%, var(--mat-iris) 100%);
 }
 .glow { position: absolute; border-radius: 50%; filter: blur(60px); will-change: transform; }
-.glow--deep  { width: 80vmax; aspect-ratio: 1; right: -28vmax; bottom: -34vmax; background: radial-gradient(circle, var(--gold-shadow) 0%, transparent 60%); opacity: 0.55; animation: flux-b 46s ease-in-out infinite alternate; }
-.glow--warm  { width: 60vmax; aspect-ratio: 1; left: 4vmax; bottom: -30vmax; background: radial-gradient(circle, var(--gold-deep) 0%, transparent 62%); opacity: 0.6; animation: flux-a 52s ease-in-out infinite alternate-reverse; }
-.glow--light { width: 50vmax; aspect-ratio: 1; right: -6vmax; top: -10vmax; background: radial-gradient(circle, var(--gold-light) 0%, transparent 62%); opacity: 0.7; animation: flux-c 40s ease-in-out infinite alternate; }
-.glow--honey { width: 70vmax; aspect-ratio: 1; left: -18vmax; top: -24vmax; background: radial-gradient(circle, var(--gold-honey) 0%, transparent 62%); opacity: 0.85; animation: flux-a 34s ease-in-out infinite alternate; }
+.glow--deep  { width: 80vmax; aspect-ratio: 1; right: -28vmax; bottom: -34vmax; background: radial-gradient(circle, var(--mat-deep) 0%, transparent 60%); opacity: 0.55; animation: flux-b 46s ease-in-out infinite alternate; }
+.glow--warm  { width: 60vmax; aspect-ratio: 1; left: 4vmax; bottom: -30vmax; background: radial-gradient(circle, var(--mat-iris) 0%, transparent 62%); opacity: 0.65; animation: flux-a 52s ease-in-out infinite alternate-reverse; }
+.glow--light { width: 50vmax; aspect-ratio: 1; right: -6vmax; top: -10vmax; background: radial-gradient(circle, var(--mat-sheen) 0%, transparent 62%); opacity: 0.22; animation: flux-c 40s ease-in-out infinite alternate; }
+.glow--honey { width: 70vmax; aspect-ratio: 1; left: -18vmax; top: -24vmax; background: radial-gradient(circle, var(--mat-iris) 0%, transparent 62%); opacity: 0.45; animation: flux-a 34s ease-in-out infinite alternate; }
 @keyframes flux-a { to { transform: translate(12vmax, 8vmax) scale(1.12); } }
 @keyframes flux-b { to { transform: translate(-10vmax, -8vmax) scale(1.1); } }
 @keyframes flux-c { to { transform: translate(-16vmax, 12vmax) scale(0.9); } }
 
-/* ---------- The sheet (fallback: scrolls on the gold) ---------- */
+/* ---------- The sheet (fallback: scrolls on the purple mat) ---------- */
 .sheet {
   position: relative;
   z-index: 1;
