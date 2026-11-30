@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-11-30-morning",
+      "date": "2026-11-30",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV has summoned the College of Cardinals to Rome for an extraordinary consistory on February 22-25, 2027, the third such gathering of his pontificate. The letter went out on November 30 from Cardinal Luis Antonio Tagle, dean of the College. The agenda has not been announced, and the Holy See Press Office had not confirmed the dates at publication.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-summons-cardinals-to-rome-for-consistory-in-february"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received German Chancellor Friedrich Merz in a private audience on November 30. Merz said they discussed Ukraine, the state of democracies, and the encyclical Magnifica Humanitas, whose message that AI must serve people he said the German government largely shares. He also renewed an invitation for a papal visit to Germany. The Holy See said follow-up talks with Cardinal Parolin and Archbishop Gallagher focused on protecting civilians in Ukraine and the Middle East.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/merz-tells-pope-leo-xiv-german-support-for-ukraine-aims-to-end-the-war"
+            },
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130e.html"
+            }
+          ]
+        },
+        {
+          "text": "In his message to Ecumenical Patriarch Bartholomew for the feast of St. Andrew, Pope Leo XIV said full communion cannot come through doctrinal compromise, only through a shared profession of the faith. He called for rigorous study of whether remaining differences truly block a common Eucharist, and hoped all Orthodox Churches would return to the joint theological dialogue.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-early-morning",
       "date": "2026-11-30",
       "edition": "Early Morning",
