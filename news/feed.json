@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-01-morning",
+      "date": "2026-12-01",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "The Dicastery for the Doctrine of the Faith issued the declaration Gravis vulneris, approved in forma specifica by Pope Leo XIV on November 25. It confirms that the July 1 episcopal consecrations by the Society of St. Pius X were a schismatic act, rejects any appeal against the July 2 decree of excommunication, and states that SSPX ministers lack the faculties to validly hear confessions or assist at marriages. The Holy See says the door to dialogue and a return to full communion remains open.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html"
+            },
+            {
+              "label": "National Catholic Register",
+              "url": "https://www.ncregister.com/cna/vatican-affirms-sspx-priests-cannot-validly-hear-confessions-celebrate-marriages"
+            }
+          ]
+        },
+        {
+          "text": "Vietnam and the Holy See held the 13th meeting of their Joint Working Group in Hanoi on November 30. Both sides agreed to increase high-level contacts with a focus on a visit to Vietnam by Pope Leo XIV at the invitation of President To Lam, and to exchange views on moving toward full diplomatic relations. No pope has yet visited Vietnam.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/01/261201a.html"
+            }
+          ]
+        },
+        {
+          "text": "At a symposium at St. Paul's Faculty of Theology in Tiruchirappalli, India, Jesuit Fr. Bala Kiran Kumar Hrudayaraj read Pope Leo's encyclical Magnifica Humanitas against Indian realities such as caste, informal labor and biometric identification. He acknowledged AI's gains in agriculture, health care and banking, and argued that systems should be judged by whom they include and exclude.",
+          "links": [
+            {
+              "label": "Indian Catholic News",
+              "url": "https://indiancatholicnews.com/2026/12/01/jesuit-theologian-applies-catholic-social-teaching-to-indias-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-early-morning",
       "date": "2026-12-01",
       "edition": "Early Morning",
