@@ -1,6 +1,67 @@
 {
   "entries": [
     {
+      "id": "2026-12-01-afternoon",
+      "date": "2026-12-01",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "At the first review conference of the Treaty on the Prohibition of Nuclear Weapons in New York, Archbishop Christophe El-Kassis, the Holy See's U.N. observer, cited Pope Leo XIV's encyclical Magnifica Humanitas in warning against a growing \"culture of power\" and against folding artificial intelligence into nuclear command and control systems.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/holy-see-warns-un-nuclear-ban-conference-of-rising-culture-of-power-and-ai-risks"
+            }
+          ]
+        },
+        {
+          "text": "Coeur du Christ Academy, a classical Catholic school in Coeur d'Alene, Idaho, has become the first school to partner with the nonprofit Gizmo. Students earn elective credit learning to code and build projects while discussing the role of AI, humanity and faith. The school's president described the aim as embracing modern tools while learning to use them well and respect the people involved.",
+          "links": [
+            {
+              "label": "Coeur d'Alene Press",
+              "url": "https://cdapress.com/news/2026/nov/29/coding-with-a-purpose/"
+            }
+          ]
+        },
+        {
+          "text": "The New York Post reports, citing three people with direct knowledge, that Pope Leo XIV is weighing an invitation to headline the World Economic Forum in Davos in January to speak on the economic and spiritual pitfalls of AI. No sitting pope has attended, and the report says attendance is not guaranteed.",
+          "links": [
+            {
+              "label": "New York Post",
+              "url": "https://nypost.com/2026/12/01/business/pope-leo-xiv-could-headline-next-world-economic-forum-to-talk-about-ai-spirituality-sources/"
+            }
+          ]
+        },
+        {
+          "text": "After overnight settler attacks on churches in Taybeh and Aboud and on the Monastery of St. Chariton, the patriarchs and heads of churches in Jerusalem called for urgent international intervention to protect Christian communities and holy sites in the West Bank. U.S. Ambassador Mike Huckabee also condemned the attacks and urged Israel to arrest those responsible.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/after-attacks-on-christian-sites-in-west-bank-church-leaders-call-for-international-intervention"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV's prayer intention for December is for single-parent families, asking that the Church be \"a home and a refuge\" that accompanies and supports them without judgment.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/pope-leos-december-prayer-intention-is-for-single-parent-families-to-find-support-in-the-church/"
+            }
+          ]
+        },
+        {
+          "text": "A record 570,730 pilgrims completed the Camino de Santiago between Jan. 1 and Nov. 29, 2026, up more than 8 percent, according to the Pilgrim's Office. The United States was the second-largest foreign country with 51,760 pilgrims. Numbers are expected to rise in 2027, a Compostelan Holy Year that opens Dec. 31.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/camino-de-santiago-breaks-record-with-more-than-half-a-million-pilgrims-in-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-morning",
       "date": "2026-12-01",
       "edition": "Morning",
