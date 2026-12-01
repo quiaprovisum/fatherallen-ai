@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-11-30-evening",
+      "date": "2026-11-30",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Polish President Karol Nawrocki vetoed two bills on Nov. 30 that would have eased Poland's abortion law, one allowing abortion for severe fetal disability and one scrapping prison terms for helping with an illegal abortion. \"I always choose life. Nothing has changed,\" he said. The governing coalition lacks the three-fifths majority to override; the Polish bishops had said in October that the bills weakened protection of the unborn.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/polish-president-vetoes-abortion-bills"
+            }
+          ]
+        },
+        {
+          "text": "Fr. Huy Viet Nguyen, SJ, 73, of Holy Family Parish in Mount Druitt, western Sydney, is in hospital with multiple facial fractures after a cyclist allegedly knocked him down and stomped on him in a park after Sunday Mass on Nov. 29. Police are searching for the attacker; the Diocese of Parramatta said he had surgery Monday and does not believe he was targeted as a priest.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/police-hunt-cyclist-after-elderly-jesuit-is-stomped-in-sydney-park"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-afternoon",
       "date": "2026-11-30",
       "edition": "Afternoon",
