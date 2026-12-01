@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-01-early-morning",
+      "date": "2026-12-01",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Overnight, settlers set fire to the Melkite Greek Catholic church in Taybeh, the only fully Christian village in the West Bank, causing widespread damage inside; no one was hurt. In nearby Aboud, the Latin parish church was vandalized and the priest's car burned, and the Latin Patriarchate of Jerusalem condemned both attacks. The Israeli military said it was searching for suspects, and an Orthodox monastery church in Wadi Prat was also vandalized.",
+          "links": [
+            {
+              "label": "RTÉ",
+              "url": "https://www.rte.ie/news/middle-east/2026/1201/1601242-israel-palestine/"
+            },
+            {
+              "label": "Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog_entry/three-west-bank-churches-including-ancient-monastery-attacked-by-settlers-overnight/"
+            }
+          ]
+        },
+        {
+          "text": "Sociologists Stephen Bullivant and Stephen Cranney publish \"Trads: Latin Mass Catholics in the United States\" (Oxford University Press) on Dec. 1. Their survey-based study finds that traditional Latin Mass Catholics generally respect the papacy, accept the Second Vatican Council, and also attend the postconciliar Mass. The authors met Pope Leo XIV about their research earlier this year.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/new-book-seeks-to-bring-hard-data-to-understanding-catholics-who-attend-the-traditional-latin-mass/"
+            }
+          ]
+        },
+        {
+          "text": "La Repubblica profiles Magisterium AI, the Catholic chatbot built on Church documents being digitized at Rome's Russicum college. It now answers about 40,000 questions a day across 185 countries, though some of its answers have drawn debate.",
+          "links": [
+            {
+              "label": "La Repubblica",
+              "url": "https://www.repubblica.it/en/europe/news/2026/12/01/video/inside_magisterium_ai_the_chatbot_that_answers_questions_of_faith-425761368/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-evening",
       "date": "2026-11-30",
       "edition": "Evening",
