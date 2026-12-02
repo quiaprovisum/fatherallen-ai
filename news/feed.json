@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-01-evening",
+      "date": "2026-12-01",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The 20th World Summit of Nobel Peace Laureates, titled \"AI Journey for Peace,\" meets in Rome Dec. 2-4 at the Auditorium Conciliazione. At its Dec. 1 presentation at the Dicastery for Communication, Archbishop Vincenzo Paglia and organizers said nuclear threats, the climate crisis and AI will frame the talks, citing Pope Leo XIV's encyclical Magnifica humanitas and its call to keep AI at the service of human dignity. A youth network of more than 7,000 students will also contribute to the final declaration.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/es/mundo/news/2026-12/summit-nobel-inteligencia-artificial-roma-magnifica-humanitas.html"
+            }
+          ]
+        },
+        {
+          "text": "Catholic opponents of the death penalty welcomed a federal judge's Nov. 30 stay of the Dec. 3 firing-squad execution of Fort Hood shooter Nidal Hasan, allowing a habeas review. Catholic Mobilizing Network said the execution would only have continued the cycle of violence.",
+          "links": [
+            {
+              "label": "National Catholic Reporter / OSV News",
+              "url": "https://www.ncronline.org/news/catholic-advocates-ending-death-penalty-commend-stay-fort-hood-shooters-execution"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-afternoon",
       "date": "2026-12-01",
       "edition": "Afternoon",
