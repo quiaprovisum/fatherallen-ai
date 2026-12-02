@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-02-afternoon",
+      "date": "2026-12-02",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV will not attend the World Economic Forum in Davos in January 2027. After a New York Post report that he was weighing an invitation to give a keynote on artificial intelligence, the Holy See said a cardinal will represent it instead.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/vatican-says-a-cardinal-will-represent-holy-see-at-davos-conference"
+            }
+          ]
+        },
+        {
+          "text": "Young Catholics in the Philippines met Nov. 28-29 in Angono, Rizal, for a national festival on human dignity in the age of AI, inspired by the encyclical Magnifica Humanitas. Cardinal Pablo Virgilio David gave the keynote, and the 117 participants joined workshops on discernment in AI use, Mass, confession and a pilgrimage.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/philippines-youth-magnifica-humanitas-humanity-age-ai.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-morning",
       "date": "2026-12-02",
       "edition": "Morning",
