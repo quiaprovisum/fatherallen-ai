@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "2026-12-02-early-morning",
+      "date": "2026-12-02",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV met participants in the 20th World Summit of Nobel Laureates for Peace, meeting in Rome on the theme \"AI Journey for Peace.\" He called artificial intelligence \"a valuable tool that requires vigilance\" and urged the laureates to help ensure that technological progress serves human dignity and fraternity rather than division, domination, or violence, so that AI may become an instrument of peace.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-summit-nobel-peace-prize-laureates.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-evening",
       "date": "2026-12-01",
       "edition": "Evening",
