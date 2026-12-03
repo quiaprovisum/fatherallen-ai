@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-03-morning",
+      "date": "2026-12-03",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "The Pontifical Commission for the Protection of Minors released its Third Annual Report on Church safeguarding policies on December 3. The roughly 200-page report, covering 2025, criticizes delays and opacity in canonical cases, says administrative means may be used to remove negligent bishops or religious superiors in serious cases, gives consecrated life a special focus for the first time, and proposes explicit Magisterial teaching on safeguarding.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
+            },
+            {
+              "label": "Euronews",
+              "url": "https://www.euronews.com/2026/12/03/vatican-report-finds-many-of-the-worlds-nuns-and-friars-in-religious-orders-abused-by-supe"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received the credentials of new ambassadors from Guinea-Bissau, Norway, Estonia, Botswana and the Marshall Islands, urging perseverance in dialogue and diplomacy amid polarization, weakened multilateralism and war, which he said risk obscuring the dignity of every person.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-welcomes-five-new-ambassadors-urging-dialogue.html"
+            }
+          ]
+        },
+        {
+          "text": "Receiving the Federation of Jewish Communities of Spain on the eve of Hanukkah, Pope Leo called for authentic discernment at a time when artificial intelligence has a central role in society, naming human dignity, the universal destination of goods, the option for the poor, care for creation and peace as standards, along with practices such as impact assessment, inclusion of the vulnerable and digital literacy.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-spanish-jewish-communities-peace.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-early-morning",
       "date": "2026-12-03",
       "edition": "Early Morning",
