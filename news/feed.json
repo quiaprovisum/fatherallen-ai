@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "2026-12-02-evening",
+      "date": "2026-12-02",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "A federal appeals court cleared the way for the military execution of Nidal Hasan, the 2009 Fort Hood gunman, overturning a stay issued earlier this week. The 10th Circuit ruled on December 2; the firing-squad execution is scheduled for Thursday, though it remains unclear whether the military can carry it out as planned. Catholic Mobilizing Network had welcomed the earlier stay.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/appeals-court-clears-way-for-nidal-hasan-s-execution-by-firing-squad"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. Supreme Court heard arguments December 2 on whether state and local bans on AR-15-style rifles, in Connecticut and Cook County, Illinois, violate the Second Amendment. The USCCB filed an amicus brief in September urging the Court to reject the view that gun ownership figures alone can place a category of weapons beyond all regulation.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/supreme-court-weighs-state-local-bans-on-ar-15-style-firearms/"
+            }
+          ]
+        },
+        {
+          "text": "Hungary's Catholic bishops' conference issued a statement opposing the government's plan to ratify the Istanbul Convention over its definition of gender as a social construct, while welcoming efforts against violence toward women. The bishops also raised concerns about dropping the prescription requirement for the morning-after pill and asked that pharmacists' conscientious objection be protected. Prime Minister Péter Magyar publicly rejected the bishops' criticism.",
+          "links": [
+            {
+              "label": "Hungarian Catholic Bishops' Conference",
+              "url": "https://katolikus.hu/"
+            },
+            {
+              "label": "Vatican Report on X",
+              "url": "https://x.com/VaticanReportIt/status/2128188072726798458"
+            }
+          ]
+        },
+        {
+          "text": "In an Advent column, Fr. Thomas Reese, SJ, writes that the season's readings of promise and judgment fit the moment with artificial intelligence, which could help cure disease but also brings risks. He points to Pope Leo's encyclical Magnifica Humanitas, with human dignity and the common good as the guide, and calls for transparent, accountable oversight.",
+          "links": [
+            {
+              "label": "America",
+              "url": "https://www.americamagazine.org/short-take/2026/12/02/advent-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-afternoon",
       "date": "2026-12-02",
       "edition": "Afternoon",
