@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-03-afternoon",
+      "date": "2026-12-03",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "At the Vatican press conference presenting the third annual report of the Pontifical Commission for the Protection of Minors, Sister Tiziana Merletti, secretary of the Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life, said the dicastery received about 24,000 abuse case files in 2025, including toxic relationships long shielded by misreadings of the vow of obedience. She said complaints are rising because formation is helping people name abuse for what it is.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/vatican-dicastery-for-consecrated-life-receives-24-000-abuse-complaints-in-a-single-year"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. Conference of Catholic Bishops, joined by Protestant leaders, filed a Supreme Court brief in D.V.D. v. Department of Homeland Security opposing the deportation of non-citizens to third countries where they have no connection and may be unable to raise safety concerns. The Court hears oral arguments next week.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/usccb-scotus-third-country-deportations"
+            }
+          ]
+        },
+        {
+          "text": "Augustinian Father William Atkinson of Philadelphia, described as the first quadriplegic priest, is a candidate for sainthood twenty years after his death in 2006. His Augustinian provincial calls him a model for young people and people with disabilities. He is buried at St. Thomas of Villanova Church on the Villanova University campus.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/paralyzed-augustinian-priest-on-path-to-sainthood-an-incredible-mirror-of-christ/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-morning",
       "date": "2026-12-03",
       "edition": "Morning",
