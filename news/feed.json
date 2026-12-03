@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "2026-12-03-early-morning",
+      "date": "2026-12-03",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "A new Oxford University Press book, \"Trads: Latin Mass Catholics in the United States\" by sociologists Stephen Bullivant and Stephen Cranney, was published Dec. 1. The authors, who met Pope Leo XIV about their research earlier this year, estimate about 106,000 U.S. Catholics attend a Church-approved traditional Latin Mass each Sunday, under 1% of weekly Mass-goers, and find them generally younger, more conservative, respectful of the papacy and accepting of the Second Vatican Council, with many also attending the postconciliar Mass.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/new-book-seeks-to-bring-hard-data-to-understanding-catholics-who-attend-the-traditional-latin-mass/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-02-evening",
       "date": "2026-12-02",
       "edition": "Evening",
