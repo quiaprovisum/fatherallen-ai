@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-04-morning",
+      "date": "2026-12-04",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV gave his assent to the removal of two Eastern Catholic patriarchs by their own Synods of Bishops: Ignace Youssif III Younan, Syriac Catholic Patriarch of Antioch since 2009, and Raphael Bedros XXI Minassian, Armenian Catholic Patriarch of Cilicia since 2021. Both had declined to resign, and the votes passed well above the required two-thirds under the August motu proprio Mutua concordia. The Dicastery for the Eastern Churches said governance had become unworkable; both sees are now vacant under administrators until new elections.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Emeritus John C. Favalora of Miami died Dec. 3 at 90. Born in New Orleans in 1935 and ordained for the Archdiocese of New Orleans in 1961 after studies at St. Joseph and Notre Dame seminaries, he was Bishop of Alexandria, Louisiana, then of St. Petersburg, and led Miami from 1994 to 2010.",
+          "links": [
+            {
+              "label": "Archdiocese of Miami / Florida Catholic",
+              "url": "https://www.miamiarch.org/CatholicDiocese.php?op=Article_archdiocese-of-miami-archbishop-emeritus-john-clement-favalora-90"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-early-morning",
       "date": "2026-12-04",
       "edition": "Early Morning",
