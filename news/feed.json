@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-03-evening",
+      "date": "2026-12-03",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Society of St. Pius X issued a formal note responding to the Vatican declaration Gravis vulneris. Its General House says the text grieves but does not trouble it, argues the Dicastery for the Doctrine of the Faith dismissed its appeals without answering them, maintains a state of necessity, and invites the faithful to keep using its priests' ministry with peace of conscience.",
+          "links": [
+            {
+              "label": "FSSPX News",
+              "url": "https://fsspx.news/en/news/note-general-house-gravis-vulneris-62435"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV sent his sorrow and prayers to flood victims in northern Peru, where record rains have swamped Piura and Tumbes less than two weeks after his visit. Archbishop Luciano Maza of Piura called the message a comfort and a source of hope.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/pope-expresses-closeness-with-victims-of-devastating-floods-in-northern-peru/"
+            }
+          ]
+        },
+        {
+          "text": "On December 8, the Solemnity of the Immaculate Conception, Pope Leo XIV will join Rome's annual floral tribute at the Marian column near the Spanish Steps, laying a wreath at about 4 p.m. Rome time.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-to-honour-the-immaculate-conception-in-rome.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-afternoon",
       "date": "2026-12-03",
       "edition": "Afternoon",
