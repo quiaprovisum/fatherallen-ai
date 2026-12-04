@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-04-early-morning",
+      "date": "2026-12-04",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Fr. Roberto Pasolini, Preacher of the Papal Household, gave the first of three Advent meditations this morning in the Paul VI Hall before Pope Leo XIV and the Roman Curia. Titled \"Ruth: The Strength of Bonds,\" it compared Ruth's choice to stay with Naomi without knowing the future to Mary's yes, saying that accepting an unexpected path opens an unforeseeable fruitfulness. The series follows Ruth, Judith and Esther on the Fridays before Christmas.",
+          "links": [
+            {
+              "label": "Vatican News (Italian)",
+              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/avvento-meditazioni-pasolini-rut-maria.html"
+            },
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/advent-meditations-roman-curia-biblical-women.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-evening",
       "date": "2026-12-03",
       "edition": "Evening",
