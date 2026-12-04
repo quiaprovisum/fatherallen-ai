@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-04-afternoon",
+      "date": "2026-12-04",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Venerable Enrique Shaw, an Argentine business executive, former naval officer and father of nine who died of cancer in 1962 at 41, will be beatified April 17, 2027, at the Metropolitan Cathedral of Buenos Aires. Archbishop Jorge García Cuerva announced the date Dec. 3; Cardinal Ángel Fernández Artime will preside as Pope Leo XIV's representative. Pope Leo held Shaw up as a model for business leaders during his Nov. 9 visit to the Catholic University of Argentina.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/wealthy-argentine-entrepreneur-enrique-shaw-to-be-beatified-in-april/"
+            }
+          ]
+        },
+        {
+          "text": "Kenya's Catholic bishops have told priests to keep political addresses out of churches and liturgical celebrations ahead of the 2027 general election. The Nov. 30 letter, signed by conference chairman Archbishop Maurice Muhatia Makumba of Kisumu, is titled \"Defence and Respect Due to Sacred Spaces and Places of Worship.\"",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-bishops-remind-priests-to-protect-churches-from-2027-poli.html"
+            }
+          ]
+        },
+        {
+          "text": "An Acton Institute conference on AI, freedom and the economic common good met Dec. 3 at the Pontifical Lateran University in Rome. It opened with a message from Pope Leo XIV, read by Cardinal Fabio Baggio, saying technological progress must remain at the service of the human person and the common good, with its benefits shared by all. Panelists weighed the risk of concentrated power alongside AI's promise in areas such as healthcare.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/will-humanity-surrender-to-ai-rome-conference-tackles-modern-tech-challenges"
+            }
+          ]
+        },
+        {
+          "text": "Father David Dalitso Gowelo, a Malawian priest of the Missionaries of Mariannhill serving in South Africa, was found dead Nov. 29 outside St. Joseph's Church in Mahlungulu. Bishop Vusumuzi Mazibuko, apostolic vicar of Ingwavuma, said he appeared to have been attacked; the cause and circumstances are still unknown.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/malawian-priest-found-dead-in-south-africa-mourned-by-community-bishop/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-morning",
       "date": "2026-12-04",
       "edition": "Morning",
