@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-early-morning",
+      "date": "2026-12-05",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "The Synod's first Ecclesial Assembly, originally set for October 2028, has been moved to January 24 to February 4, 2029, to give local Churches more time to prepare. It will assess how the Synod on Synodality's Final Document has been received. Diocesan evaluation assemblies remain on schedule for the first half of 2027.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html"
+            }
+          ]
+        },
+        {
+          "text": "Jennifer Hudson headlines the Vatican's seventh Concert with the Poor on December 5 in the Paul VI Hall, with Pope Leo XIV attending. \"We all need hope,\" she said at the launch press conference.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/jennifer-hudson-to-headline-concert-with-poor-we-all-need-hope.html"
+            }
+          ]
+        },
+        {
+          "text": "OpenAI leaders and Catholic scholars met at Notre Dame Law School on December 4 to discuss Pope Leo XIV's encyclical Magnifica Humanitas and AI. Organizer Charles Camosy said it was time to retire the line that Catholic social teaching is the Church's best-kept secret; speakers also aired real differences over human dignity and called for practical safeguards such as AI safety institutes.",
+          "links": [
+            {
+              "label": "National Catholic Register",
+              "url": "https://www.ncregister.com/news/liedl-notre-dame-law-school-ai-gathering-dec-4-2026-fla9cs0f"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-evening",
       "date": "2026-12-04",
       "edition": "Evening",
