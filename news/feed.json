@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-04-evening",
+      "date": "2026-12-04",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Archbishop Inácio Saúre of Nampula, Mozambique, used his First Sunday of Advent homily to demand that authorities stop the killing of civilians in Cabo Delgado. UN figures cited by Aid to the Church in Need count at least 25 killed, 25 kidnapped and about 33,000 displaced in attacks between November 15 and 25, with a church, a school and some 150 homes destroyed.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/world/news/2026-12/bishops-demands-end-to-killing-in-cabo-delgado.html"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. Supreme Court on Friday declined to halt the execution of former Army Major Nidal Hasan, clearing the way for the first U.S. military execution in more than 60 years, set for Saturday, December 5. Catholic leaders opposed to the death penalty renewed their criticism.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/nidal-hasan-execution-to-proceed-after-supreme-court-declines-to-intervene"
+            }
+          ]
+        },
+        {
+          "text": "In Mexico's Diocese of Chilpancingo-Chilapa, Fr. José Filiberto Velázquez Florencio, an outspoken critic of the La Nueva Familia Michoacana cartel, survived an hour-long drone bombing of the houses where he was staying in the Guerrero mountains on November 29. He posted video of the attack and said he was fortunate to be alive.",
+          "links": [
+            {
+              "label": "LifeSiteNews",
+              "url": "https://www.lifesitenews.com/news/watch-drone-strike-targets-mexican-priest-known-for-speaking-out-against-cartel/"
+            }
+          ]
+        },
+        {
+          "text": "Mount Carmel Academy in New Orleans has earned Newman Guide recognition from the Cardinal Newman Society, becoming the only Louisiana school currently recommended in the guide, which this year lists 73 K-12 schools.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/newman-guide-recognizes-mount-carmel-academys-focus-on-faith"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-04-afternoon",
       "date": "2026-12-04",
       "edition": "Afternoon",
