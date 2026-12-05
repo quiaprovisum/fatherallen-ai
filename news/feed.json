@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-morning",
+      "date": "2026-12-05",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV met the artists and promoters of the Vatican's Concert with the Poor on December 5 and called the event a concrete way of celebrating Christmas by reaching out to those God came first to seek. At the same audience, Cardinal Vicar Baldo Reina gave him, on behalf of the Diocese of Rome, a handmade pectoral cross by goldsmith Michele Affidato containing a fragment of the heart of St. Philip Neri, the Apostle of Rome.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-pectoral-cross-st-philip-neri-relic-music-charity-rome.html"
+            }
+          ]
+        },
+        {
+          "text": "Fr. Bashar Fawadleh, parish priest of Taybeh, the last fully Christian town in the West Bank, told Aid to the Church in Need that settler violence, attacks on property and a lack of protection are making it hard for Christian families to stay. \"We don't want to be the last generation of Christians in the Holy Land,\" he said.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/taybeh-priest-warns-christian-communities-in-the-holy-land-risk-disappearing"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-early-morning",
       "date": "2026-12-05",
       "edition": "Early Morning",
