@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-afternoon",
+      "date": "2026-12-05",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV attended the seventh Concert with the Poor in the Paul VI Hall on December 5, with 3,000 people facing poverty and hardship seated in the front rows and Jennifer Hudson as special guest. He said the beauty of the Word made flesh teaches people to recognize Christ in the poorest, each playing a part in \"the great symphony of charity.\"",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-concert-with-the-poor-beauty-music-jennifer-hudson-rome.html"
+            }
+          ]
+        },
+        {
+          "text": "Removed Syriac Catholic Patriarch Ignatius Youssif III Younan says he was the target of false accusations and a deliberate plot, and that he was not formally told the grounds or given a proper chance to defend himself. The Holy See says the removals of Younan and Armenian Catholic Patriarch Raphaël Bedros XXI Minassian by their synods followed Eastern canon law.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/syriac-patriarch-claims-false-accusations-made-as-leo-approves-removal"
+            }
+          ]
+        },
+        {
+          "text": "The Vatican's ninth \"100 Nativity Scenes\" exhibition opens with a lighting ceremony on December 8 at 4 p.m. Rome time, led by Archbishop Rino Fisichella, with 126 nativity scenes from 26 countries under the St. Peter's Square colonnade. Admission is free, December 9 to January 8, 2027.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/100-nativity-scenes-exhibit-opens-opens-on-december-8th.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-morning",
       "date": "2026-12-05",
       "edition": "Morning",
