@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-05-evening",
+      "date": "2026-12-05",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Bishop John Keenan of Paisley, Scotland, has been diagnosed with prostate cancer and has begun treatment, with chemotherapy expected to continue until Easter. After consulting the papal nuncio, he will resume light episcopal duties and thanked those who have prayed for him.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/bishop-john-keenan-diagnosed-with-prostate-cancer-and-begins-treatment"
+            }
+          ]
+        },
+        {
+          "text": "Catholic leaders in Syria, led by Archbishop Joseph Tobji of Aleppo, met with the speaker of the People's Assembly and lawmakers to urge a national discourse above sectarian lines and to revive Christian-Muslim relations that have weakened over the past two years.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-afternoon",
       "date": "2026-12-05",
       "edition": "Afternoon",
