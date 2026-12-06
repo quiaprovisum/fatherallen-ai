@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-afternoon",
+      "date": "2026-12-06",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV made a pastoral visit on December 6 to the parish of Sant'Eligio all'Ovile on the eastern outskirts of Rome, the first papal visit there since John Paul II in 1987. Mass was celebrated outdoors in the cold because the church is small, and the pope told children he is doing very well and urged them never to forget to pray.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-rome-is-a-place-of-extraordinary-beauty-but-has-its-own-deserts"
+            }
+          ]
+        },
+        {
+          "text": "The US Army executed former Army Major Nidal Hasan by firing squad at Fort Hood on Saturday, December 5, the first US military execution since 1961. Catholic leaders, including the Archbishop for the Military Services, had opposed the execution.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/us-army-carries-out-nidal-hasan-s-execution-at-fort-hood"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Michael Duca of Baton Rouge announced on December 5 that Fr. Charbel Jamhoury, a Lebanese Maronite priest accused of serious boundary violations with an adult, has returned to the diocese against his religious superior's instructions and has no faculties to minister there. A Vatican-ordered Vos estis investigation into the bishop's handling of the case is still pending.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/duca-accused-priest-in-direct-disobedience"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Michael Czerny says the Vatican Commission on Artificial Intelligence, set up in May 2026, is in its early stages: it meets about once a month, is helping draft guidelines for AI use within the Vatican, and is preparing a website to communicate with churches worldwide.",
+          "links": [
+            {
+              "label": "Rome Reports",
+              "url": "https://www.romereports.com/en/?p=97850"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-morning",
       "date": "2026-12-06",
       "edition": "Morning",
