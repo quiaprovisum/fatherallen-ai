@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-early-morning",
+      "date": "2026-12-06",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "In Venezuela, the Pilgrimage of Hope to the National Shrine of Our Lady of Coromoto in Guanare, called by the diocese for the Coromoto Jubilee Year, was disrupted on Saturday, December 5. Pro-government supporters pushed onto the sanctuary during Mass and shouted down Bishop Owaldo Araque after his homily called for the release of political prisoners, the return of migrants and free elections. Opposition leaders María Corina Machado and Edmundo González Urrutia attended, and Machado's convoy was attacked with stones, sticks and bottles on the way.",
+          "links": [
+            {
+              "label": "TalCual",
+              "url": "https://talcualdigital.com/noticias/chavistas-irrumpen-en-altar-de-guanare-y-abuchean-al-obispo-por-pedir-elecciones-libres/"
+            },
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/2026/12/06/el-chavismo-irrumpe-en-el-santuario-de-la-virgen-de-coromoto-y-sabotea-a-pedradas-la-peregrinacion-con-machado-y-gonzalez-urrutia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-evening",
       "date": "2026-12-05",
       "edition": "Evening",
