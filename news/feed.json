@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-morning",
+      "date": "2026-12-06",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Angelus on the Second Sunday of Advent, Pope Leo XIV renewed his appeal for an end to the war in Ukraine after recent attacks killed many civilians going about their daily lives, saying no reason can justify violence against civilians. He also asked for an urgent humanitarian response in Gaza, where flooding and heavy rain have hit a population already in extreme hardship.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html"
+            }
+          ]
+        },
+        {
+          "text": "In England, a Bournemouth court on November 30 overturned the convictions of Livia Tossici-Bolt and Adam Smith-Connor, who had been found guilty of breaching an abortion clinic buffer zone by offering conversation and praying silently. The local council offered no evidence against their appeals.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/bournemouth-court-overturns-convictions-over-silent-prayer-and-abortion-clinic-conversations"
+            }
+          ]
+        },
+        {
+          "text": "In Kaduna, Nigeria, thieves broke into Christ the King chapel of St Monica's Parish in Malali, forced open the tabernacle and stole consecrated hosts, chalices and other sacred items. Augustinian Fr. Augustine Garba told Aid to the Church in Need the community is in great distress.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/catholic-chapel-desecrated-as-thieves-steal-consecrated-hosts-in-nigeria"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-early-morning",
       "date": "2026-12-06",
       "edition": "Early Morning",
