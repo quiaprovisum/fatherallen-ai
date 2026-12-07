@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "2026-12-07-early-morning",
+      "date": "2026-12-07",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "The Guardian reviewed Magnifica Humanitas, Pope Leo XIV's May 2026 encyclical on artificial intelligence, which is now published in book form. Novelist Frank Cottrell-Boyce called it \"an urgent message on AI that everyone should hear.\" He praised it for treating AI as a tool of huge potential to be used with caution, rather than as a source of salvation or doom, and for raising hard questions about ownership, governance, inequality and regulation.",
+          "links": [
+            {
+              "label": "The Guardian",
+              "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-evening",
       "date": "2026-12-06",
       "edition": "Evening",
