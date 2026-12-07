@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-06-evening",
+      "date": "2026-12-06",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Gunmen killed at least 80 people, most of them Christians, in three days of house-to-house attacks on Berom villages in Nigeria's Plateau state that began the night of Dec. 3. A Berom youth group says 98 victims have been buried and 11 are missing; Plateau Governor Caleb Mutfwang called the attacks a declaration of war, and no official toll has been released.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state"
+            }
+          ]
+        },
+        {
+          "text": "Guy Coponet, who was gravely wounded in the 2016 attack in Saint-Étienne-du-Rouvray in which Father Jacques Hamel was killed at the altar, died Dec. 3 at 97. Archbishop Dominique Lebrun of Rouen said he wanted to bear witness that love was stronger than death; his funeral is Dec. 17 in the same church, and Father Hamel's beatification cause remains underway.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/man-who-survived-2016-islamist-attack-that-killed-father-hamel-dies-at-97"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-afternoon",
       "date": "2026-12-06",
       "edition": "Afternoon",
