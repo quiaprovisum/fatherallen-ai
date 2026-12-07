@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-07-afternoon",
+      "date": "2026-12-07",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Dicastery for Divine Worship has quietly edited its late-October report on the Panamanian bishops' ad limina visit, removing a passage that described groups promoting kneeling for Communion and the use of chapel veils as a source of division. No explanation was given.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/vatican-removes-reference-to-kneeling-for-communion-being-divisive"
+            }
+          ]
+        },
+        {
+          "text": "Nearly 150 religious leaders, including Archbishop Salvatore Cordileone of San Francisco, Archbishop James Golka of Denver, several other bishops and Catholic scholars, signed an interfaith statement from the Faith Family Technology Network rejecting legal or moral personhood for artificial intelligence, echoing Pope Leo's encyclical Magnifica Humanitas.",
+          "links": [
+            {
+              "label": "National Catholic Register",
+              "url": "https://www.ncregister.com/news/ai-personhood-archbishops-and-catholics-sign-letter"
+            }
+          ]
+        },
+        {
+          "text": "In a message to the Red Cross 'Humanity in War' conference in Amman, signed by Cardinal Parolin, Pope Leo said God-given human dignity must be upheld in every circumstance, rejected 'military necessity' as an excuse for harming civilians, and again said lethal decisions must not be left to a machine or algorithm.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-protection-of-human-dignity-must-prevail.html"
+            }
+          ]
+        },
+        {
+          "text": "Parishioners in Taybeh, West Bank, held the first Mass on Dec. 6 at St. George Melkite Greek Catholic Church since settlers set it on fire on Dec. 1, gathering before the damaged sanctuary. 'They burned down a church and we lit a candle,' said Fr. Bashar Fawadleh.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/taybeh-attacks-settlers-palestinian-territories-holy-mass.html"
+            }
+          ]
+        },
+        {
+          "text": "The Christmas tree and Nativity Scene in St. Peter's Square were inaugurated Dec. 7. Four children, two of them hospital oncology patients, lit the tree, with a live link to Gubbio where Paralympian Bebe Vio lit the world's largest Christmas tree.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/nativity-scene-christmas-tree-inaugurated-in-st-peter-square.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-morning",
       "date": "2026-12-07",
       "edition": "Morning",
