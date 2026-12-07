@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-07-morning",
+      "date": "2026-12-07",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV will make an apostolic journey to Croatia on May 15-16, 2027, and Slovenia on May 16-17, 2027, the Holy See Press Office announced. The full itinerary will be released later.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html"
+            }
+          ]
+        },
+        {
+          "text": "Meeting the Leaders for Peace Association, Pope Leo urged efforts to disarm \"hearts, words and hands.\" Citing Magnifica Humanitas, he warned that technological advances have intensified conflicts and fed polarization and disinformation, and called for diplomacy, justice and renewed multilateralism.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-audience-leaders-for-peace-association.html"
+            }
+          ]
+        },
+        {
+          "text": "Nigeria's bishops plan to observe the 2027 general elections at more than 60 percent of the country's 176,846 polling units using parallel vote tabulation, alongside a national charter of demands and an election risk assessment, according to conference president Archbishop Matthew Man-Oso Ndagoso.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/africa/bishops-in-nigeria-plan-to-monitor-over-60-of-polling-stations-to-help-ensure-ethical-elections"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop John Sherrington of Liverpool called it \"deeply troubling\" that England and Wales recorded 292,015 abortions in 2024, the highest total since the Abortion Act, according to government figures released December 3.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/archbishop-sherrington-shocked-as-one-in-three-viable-pregnancies-in-england-and-wales-end-in-abortion"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-early-morning",
       "date": "2026-12-07",
       "edition": "Early Morning",
