@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-08-early-morning",
+      "date": "2026-12-08",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Notre-Dame Cathedral in Paris unveiled six new stained-glass windows on Monday, designed by painter Claire Tabouret and depicting Pentecost. Commissioned at the request of Archbishop Laurent Ulrich, they replace 19th-century windows by Eugène Viollet-le-Duc that survived the 2019 fire, drawing objections from heritage groups. The archbishop said he accepts that people may disagree but wanted a mark of the fire on the rebuilt cathedral.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/notre-dame-unveils-six-controversial-new-stained-glass-windows"
+            }
+          ]
+        },
+        {
+          "text": "In Indonesia's Papua region, Bishop Yanuarius Teofilus Matopai You of Jayapura joined other Christian leaders in a Dec. 4 appeal to end revenge attacks after riots that police say left more than 60 dead and over 11,000 displaced. The churches asked for an independent inquiry and warned against punishing anyone for their ethnicity. Catholic parishes, halls, and schools are opening as shelters for those who fled.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/bishop-pleads-for-end-to-revenge-after-deadly-riots-in-indonesia-s-papua"
+            }
+          ]
+        },
+        {
+          "text": "The Swiss Bishops' Conference gave its nihil obstat to a beatification cause for Fr. Maurice Zundel (1897-1975), the Swiss priest and spiritual writer who preached the 1972 Lenten retreat for Pope Paul VI. The bishops also said all of them will attend the Feb. 2, 2027 presentation of a University of Zurich study on Church abuse in Switzerland since 1950, and new national safeguarding standards take effect Jan. 1, 2027.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/swiss-bishops-back-beatification-cause-for-priest-and-spiritual-writer-maurice-zundel"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-evening",
       "date": "2026-12-07",
       "edition": "Evening",
