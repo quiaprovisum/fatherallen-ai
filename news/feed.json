@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "2026-12-08-afternoon",
+      "date": "2026-12-08",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV kept the traditional Immaculate Conception tribute at the statue near Rome's Spanish Steps, asking Mary to guide the Church's steps and praying for a world that needs peace and justice, for peoples suffering war, hunger and poverty, and for those who govern. He then visited the 100 Nativity Scenes exhibition in St. Peter's Square and urged visitors to work for peace.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-prays-to-mary-watch-over-our-journey-and-guide-our-steps.html"
+            }
+          ]
+        },
+        {
+          "text": "A joint report from the Archdiocese of Jos Justice, Development and Peace Commission, Nigeria's emergency agency and the Red Cross puts the toll from the Dec. 3-4 attacks in Barkin Ladi, Plateau State, at least 134 dead, 155 injured and thousands displaced, well above earlier estimates. The commission is appealing for urgent food, shelter and medical aid.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/africa/catholic-commission-appeals-for-urgent-aid-as-attacks-leave-134-dead-in-nigeria-s-plateau-state"
+            }
+          ]
+        },
+        {
+          "text": "France's bishops, a civil party at the Paris appeal trial over the 2020 Nice basilica attack, are asking the court to recognize that the three victims were killed because of their Christian faith. The trial runs through Dec. 18.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/french-bishops-want-nice-basilica-attack-s-religious-dimension-recognized-at-appeal-trial"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Anthony Fisher of Sydney told AdVaticanum that those attending the traditional Latin Mass in his archdiocese are mostly young families and young adults who love its reverence and beauty, and urged Catholics to be glad they are at Mass rather than criticize them. He continues to permit the older form in Sydney.",
+          "links": [
+            {
+              "label": "LifeSiteNews",
+              "url": "https://www.lifesitenews.com/news/sydney-archbishop-latin-mass-catholics-are-not-weirdos-but-mostly-young-families/"
+            },
+            {
+              "label": "AdVaticanum",
+              "url": "https://advaticanum.com/article/exclusive-they-are-not-weirdos-thanks-be-to-god-they-are-there-archbishop-fisher-on-traditional-latin-mass-catholics/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-morning",
       "date": "2026-12-08",
       "edition": "Morning",
