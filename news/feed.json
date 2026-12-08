@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-07-evening",
+      "date": "2026-12-07",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Pope Leo XIV elevated the Apostolic Vicariate of Nepal to a diocese, the Diocese of Kathmandu, directly subject to the Holy See. He named Father Pius Joseph Perumana, the vicariate's chancellor and pastor of Ishalaya parish in Godavari, as its first bishop.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/07/261207c.html"
+            },
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-creates-first-catholic-diocese-in-nepal"
+            }
+          ]
+        },
+        {
+          "text": "Bishop António Juliasse Ferreira Sandramo of Pemba, Mozambique, confirmed to Aid to the Church in Need that at least two Christians were beheaded after identifying themselves as Christians during a jihadist attack in Namuno. Recent attacks in the area have left at least 16 dead.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/africa/bishop-confirms-2-christians-beheaded-in-mozambique"
+            }
+          ]
+        },
+        {
+          "text": "Baton Rouge Bishop Michael Duca said in a Dec. 5 statement that Maronite Father Charbel Jamhoury, removed as pastor of St. Isidore the Farmer in Baker after a misconduct accusation, returned to the United States against his religious superior's explicit instructions. The bishop said he learned of the return on Nov. 30 from the Lebanese Maronite Order's superior general, and that the priest has no faculties in the diocese.",
+          "links": [
+            {
+              "label": "National Catholic Register",
+              "url": "https://www.ncregister.com/news/father-charbel-jamhoury-baton-rouge-return"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-afternoon",
       "date": "2026-12-07",
       "edition": "Afternoon",
