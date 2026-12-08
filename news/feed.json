@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-08-morning",
+      "date": "2026-12-08",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Angelus on the Solemnity of the Immaculate Conception, Pope Leo XIV said Mary's beauty is that of a \"magnifica humanitas,\" quoting his own encyclical, and asked: \"What truly ennobles our humanity? Are we truly free from all that disfigures and degrades it?\" He called the feast an invitation to trust and hope in God's plan for each person.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-mary-s-beauty-is-that-of-a-magnifica-humanitas"
+            }
+          ]
+        },
+        {
+          "text": "Australian Prime Minister Anthony Albanese invoked Pope Leo XIV in an interview with POLITICO, stressing that humans must remain in control of artificial intelligence, as he prepares to press for international cooperation on AI at the G20 Leaders' Summit in Miami.",
+          "links": [
+            {
+              "label": "POLITICO",
+              "url": "https://politi.co/4k2PWp6"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-early-morning",
       "date": "2026-12-08",
       "edition": "Early Morning",
