@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "2026-12-08-evening",
+      "date": "2026-12-08",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Gaza: Fr. Gabriel Romanelli, parish priest of Holy Family Church, echoed Pope Leo XIV's Dec. 6 appeal for urgent aid as winter rains flood the Strip. He said rainwater mixing with sewage and rubbish is ruining mattresses, clothes, food and children's notebooks in the tent camps, where an estimated 1.4 to 1.5 million people now live, and that a ban on construction materials blocks repairs.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-afternoon",
       "date": "2026-12-08",
       "edition": "Afternoon",
