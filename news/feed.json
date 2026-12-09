@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-09-afternoon",
+      "date": "2026-12-09",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "In a message for the 75th anniversary of the International Organization for Migration, Pope Leo XIV said migration is about people, not statistics. He voiced concern over the growing number of migrant children and upheld both dignified integration and the right of every person to remain safely in their homeland.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-75th-anniversary-migration-organization.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pietro Parolin, speaking at Rome's LUMSA University after the AfD's results in Saxony, said Europe can respond to worrying political shifts by drawing on democracy, solidarity and subsidiarity. He called the view that war is inevitable pessimistic and said he has met genuine peacemakers among world leaders.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/parolin-europe-draws-its-strength-from-democracy-and-solidarity.html"
+            }
+          ]
+        },
+        {
+          "text": "The papal Christmas calendar shows Pope Leo XIV will again personally celebrate Christmas Day Mass at 10 a.m. in St. Peter's Basilica, a practice he revived last year after popes had delegated it since 1994. Christmas Eve Mass stays at 10 p.m.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-continues-revived-christmas-traditions-at-the-vatican"
+            }
+          ]
+        },
+        {
+          "text": "A 19-year-old Columbia, Louisiana man was sentenced to five years in federal prison and ordered to pay about $785,000 in restitution for the March 27 arson at St. John's Chapel, the only Catholic church in Caldwell Parish. The fire, set after a theft, forced parishioners to hold Mass elsewhere during rebuilding.",
+          "links": [
+            {
+              "label": "KEDM Public Radio",
+              "url": "https://www.kedm.org/kedm-news/2026-12-09/columbia-man-sentenced-to-five-years-in-federal-prison-for-arson-that-damaged-caldwell-parish-catholic-church"
+            }
+          ]
+        },
+        {
+          "text": "The apostolic nuncio to Eswatini, Archbishop Henryk Jagodzinski, told priests in Manzini that AI can assist with theological research, translation, catechesis and parish administration, but that nothing from sacramental confession should ever be entered into an AI system. He urged priests to use time saved to be more available to people.",
+          "links": [
+            {
+              "label": "ACI Africa",
+              "url": "https://www.aciafrica.org/news/25859/apostolic-nuncio-to-eswatini-warns-priests-against-sharing-confessional-information-with-ai"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-morning",
       "date": "2026-12-09",
       "edition": "Morning",
