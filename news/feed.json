@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-09-morning",
+      "date": "2026-12-09",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Wednesday General Audience, Pope Leo XIV continued his catechesis on the Second Vatican Council with the decree Christus Dominus on the office of bishops. He said a bishop's care must reach all the faithful, including those who have strayed from the faith and those who do not yet know the Gospel, and urged bishops to treat their priests as co-workers, sons and brothers, in regular dialogue.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html"
+            }
+          ]
+        },
+        {
+          "text": "Meeting a delegation of UNIDROIT, the Rome-based institute for harmonizing private law, in its centenary year, Pope Leo XIV said a just international order cannot come from a balance of power or purely technocratic logic, and that relations between private individuals must respect objective justice. He thanked the institute for its work on fair contracts and legal tools that help small farmers.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-unidroit-private-law-institute-audience.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-early-morning",
       "date": "2026-12-09",
       "edition": "Early Morning",
