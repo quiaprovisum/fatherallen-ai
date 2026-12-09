@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-09-early-morning",
+      "date": "2026-12-09",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Bishop Mark Seitz of El Paso said Pope Leo XIV made clear to him and to USCCB leadership that he wants U.S. bishops to speak \"in a very direct way\" on immigration policy. Speaking in Rome on Dec. 4 to the Italian agency SIR, Seitz described migrant families in El Paso living in fear, with relatives held in detention for months.",
+          "links": [
+            {
+              "label": "AdVaticanum",
+              "url": "https://advaticanum.com/article/pope-leo-xiv-wants-us-bishops-to-speak-in-a-very-direct-way-on-immigration-policies-says-bishop-seitz/"
+            }
+          ]
+        },
+        {
+          "text": "The Dumfries House Principles on Artificial Intelligence, 10 principles released Dec. 4 by the Ditchley Foundation after a September discussion King Charles III hosted with AI leaders, call AI an engine of human progress that must serve human beings, with human accountability and safety, honesty and transparency by design. OSV News notes they align with Pope Leo XIV's encyclical Magnifica Humanitas.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/several-us-bishops-protest-legal-personhood-for-ai-as-tech-titans-offer-human-centered-ai-principles/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-evening",
       "date": "2026-12-08",
       "edition": "Evening",
