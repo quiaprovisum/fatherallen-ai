@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-10-afternoon",
+      "date": "2026-12-10",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Effeta Paul VI Institute in Bethlehem, a Catholic school serving 189 deaf and hard-of-hearing students, has suspended classes after a court ruling requiring changes to its uniform rules that have been in place since 1972. The school has petitioned to overturn the ruling, and the Pontifical Mission in Jerusalem says efforts are underway with Palestinian authorities to reopen it.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/catholic-school-for-deaf-in-bethlehem-closes-amid-legal-dispute"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV blessed a model of Timothy Schmalz's Life Monument, a sculpture of the pregnant Virgin Mary, presented by Bethlehem Mayor Hanna Hanania at the general audience. The full bronze is scheduled to be unveiled in Bethlehem on December 13.",
+          "links": [
+            {
+              "label": "Crux",
+              "url": "https://cruxnow.com/church-in-the-middle-east/2026/12/pope-leo-blesses-statue-in-bethlehem/"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Juan Carlos Cárdenas Toro of Pasto, Colombia, condemned an explosive drone attack that reportedly targeted President Abelardo de la Espriella's aircraft during his visit to the city and killed two people when the drone fell on a home. He called for good sense and respect for life.",
+          "links": [
+            {
+              "label": "EWTN Noticias",
+              "url": "https://www.ewtnnews.com/es/mundo/america/obispo-atentado-presidente-colombiano-abelardo-de-la-espriella"
+            }
+          ]
+        },
+        {
+          "text": "Ireland's bishops, at their winter meeting, defended the legal three-day waiting period before an abortion as a bill to remove it awaits committee debate, noting that more than 10,000 women who registered for an abortion since 2018 did not return after the waiting period.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/irish-bishops-support-three-day-waiting-period-before-an-abortion-lives-have-been-saved"
+            }
+          ]
+        },
+        {
+          "text": "The prior of the Society of St. Pius X's Our Lady of the Angels church in Arcadia, California, announced that Baptism, First Communion and Confirmation there will be limited to faithful who attend SSPX Masses exclusively, citing the Vatican's recent declaration on the Society.",
+          "links": [
+            {
+              "label": "LifeSiteNews",
+              "url": "https://www.lifesitenews.com/news/sspx-church-limits-baptism-first-communion-confirmation-to-regular-attendees/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-morning",
       "date": "2026-12-10",
       "edition": "Morning",
