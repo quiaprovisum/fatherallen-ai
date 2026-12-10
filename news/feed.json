@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-10-early-morning",
+      "date": "2026-12-10",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Bishop John Magee, emeritus bishop of Cloyne and former secretary to Popes Paul VI, John Paul I and John Paul II, died December 8 at 90. He resigned in 2010 after criticism of the diocese's handling of abuse cases; Bishop William Crean's statement remembers survivors and their families.",
+          "links": [
+            {
+              "label": "Diocese of Cloyne",
+              "url": "https://cloynediocese.ie/news/statement-by-bishop-william-crean-on-the-death-of-bishop-john-magee-rip"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received Scotland's bishops on December 7 to close the Pontifical Scots College's 425th anniversary, holding up St John Ogilvie as an example. The college has bought a new seminary building and expects to move in 2027.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/pope-leo-xiv-meets-scottish-bishops-as-scots-college-marks-425-years"
+            }
+          ]
+        },
+        {
+          "text": "POLITICO Europe named Pope Leo XIV to its POLITICO 28 Class of 2027 as 'The Higher Authority', citing his moral voice on war, migration and who controls artificial intelligence.",
+          "links": [
+            {
+              "label": "POLITICO Europe",
+              "url": "https://www.politico.eu/list/politico-28-class-of-2027/pope-leo/"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Michael Czerny, who coordinates the Vatican's Interdicasterial Commission on Artificial Intelligence, told Crikey that the AI ecosystem is led mostly by private actors and that the moral visions built into AI models should not be dictated by only a few, as G20 leaders prepare to meet next week.",
+          "links": [
+            {
+              "label": "Crikey",
+              "url": "https://www.crikey.com.au/2026/12/10/cyberattacks-artificial-intelligence-ai-regulation-trump-vatican/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-evening",
       "date": "2026-12-09",
       "edition": "Evening",
