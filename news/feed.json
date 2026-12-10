@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-09-evening",
+      "date": "2026-12-09",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Germany's Bundestag voted 354 to 212, with 14 abstentions, on Dec. 9 to make every adult a presumed organ donor unless they have registered an objection. The Catholic Office in Berlin, which represents the German bishops, and the Protestant EKD had urged lawmakers to reject the opt-out model. The law takes effect Jan. 1, 2030.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/german-parliament-votes-for-opt-out-organ-donation-over-church-s-objections"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Ignatius Kaigama of Abuja urged Nigerian Christians not to let fear overshadow Christmas after early-December attacks in Plateau state that Aid to the Church in Need says killed 134 people, injured 155 and displaced more than 2,000.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/nigeria-archbishop-urges-christians-not-to-let-fear-steal-christmas-amid-deadly-attacks/"
+            }
+          ]
+        },
+        {
+          "text": "In a pastoral letter read Dec. 6, Syro-Malabar Archbishop Thomas Tharayil of Changanacherry warned that Christians have fallen from 27% to 17% of Kerala's population. He pointed to weak faith formation at home and couples having fewer children.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/archbishop-sounds-alarm-at-christian"
+            }
+          ]
+        },
+        {
+          "text": "Providence College published \"AI for the Common Good,\" a Christie Distinguished Catholic Faith Lecture by alumnus Nathan Pinches. He describes Karibu Health, an offline, AI-enabled health-records platform for rural clinics in Uganda, and frames it through Catholic social teaching and human dignity.",
+          "links": [
+            {
+              "label": "Providence College",
+              "url": "https://prov.ly/4jYR9Oe"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-afternoon",
       "date": "2026-12-09",
       "edition": "Afternoon",
