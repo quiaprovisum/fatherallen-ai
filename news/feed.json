@@ -1,6 +1,52 @@
 {
   "entries": [
     {
+      "id": "2026-12-10-morning",
+      "date": "2026-12-10",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV published a letter presenting the summary report of October's Vatican meeting marking ten years of Amoris Laetitia. He writes that none of the perspectives the exhortation opened should be abandoned and asks bishops to renew pastoral plans with families' input, support couples throughout married life, and protect victims of domestic violence. The report calls for moving beyond a pastoral approach of sanction toward welcoming everyone without condoning everything.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html"
+            },
+            {
+              "label": "Vatican News (report)",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/amoris-laetitia-meeting-final-report-accompanying-families.html"
+            },
+            {
+              "label": "Vatican.va (letter)",
+              "url": "https://www.vatican.va/content/leo-xiv/en/letters/2026/documents/20261130-lettera-resoconto-amoris-laetitia.html"
+            }
+          ]
+        },
+        {
+          "text": "Addressing the Italian Union of Catholic Jurists, Pope Leo said a legal system's strength is measured by how well it protects those without power. Citing Magnifica Humanitas, he said no decision affecting people's lives should hide behind an opaque algorithm and that such decisions must remain reasoned and attributable to a responsible person.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html"
+            },
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210e.html"
+            }
+          ]
+        },
+        {
+          "text": "Ahead of the December 13 Rome derby, Pope Leo met the Lazio and Roma football clubs and urged them to be ambassadors for a sport that brings people together in a polarized world.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-professional-athletes-be-ambassadors-sport-that-unites.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-early-morning",
       "date": "2026-12-10",
       "edition": "Early Morning",
