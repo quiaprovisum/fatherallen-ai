@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-10-evening",
+      "date": "2026-12-10",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Catholic bishops of England and Wales are urging the U.K. government and Parliament to reject a Nuffield Council on Bioethics proposal to raise the limit on human embryo research from 14 days to 30. Archbishop John Sherrington said the law should instead protect every human life \"from the moment of conception.\"",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/catholic-bishops-of-england-and-wales-oppose-proposal-to-extend-embryo-experimentation/"
+            }
+          ]
+        },
+        {
+          "text": "On Dec. 9 a federal judge in New York ordered the State Department to take all reasonable steps, by March 19, to reconsider immigrant visas that were refused only because of the vacated 75-country ban. The Catholic Legal Immigration Network, which brought the suit, welcomed the order.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/catholic-advocates-praise-judges-order-on-immigration-visas-blocked-by-trump-ban/"
+            }
+          ]
+        },
+        {
+          "text": "#iGiveCatholic New Orleans raised $2,219,748 on GivingTuesday for 151 local parishes, schools and ministries, about 11% over its $2 million goal and up from $1.9 million last year. New Orleans had 5,994 donors, more than any other participating diocese in the country. St. Francis Xavier Church and School raised the most, $166,151.",
+          "links": [
+            {
+              "label": "Catholic Community Foundation",
+              "url": "https://news.agilitypr.com/iGiveCatholic-New-Orleans-raises-more-t-1007323"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV named Msgr. Robert David Murphy, a Birmingham priest in the Holy See's diplomatic service, as nuncio to Madagascar and the Seychelles, and as apostolic delegate to the Comoros and La Réunion. He was also made an archbishop.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210c.html"
+            }
+          ]
+        },
+        {
+          "text": "AdVaticanum reports that in October, about 150 pilgrims walking from Nazaré to Fátima were turned out of the Monastery of Batalha minutes before a traditional Latin Mass, even though Bishop José Ornelas of Leiria-Fátima had approved it. Local administrators said the monastery sometimes \"functions as a parish church,\" and the Mass was moved to a nearby auditorium. So far only AdVaticanum and the pilgrims it spoke to have reported this.",
+          "links": [
+            {
+              "label": "AdVaticanum",
+              "url": "https://advaticanum.com/article/pilgrimage-denied-traditional-latin-mass-despite-episcopal-permission/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-afternoon",
       "date": "2026-12-10",
       "edition": "Afternoon",
