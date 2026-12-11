@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-11-early-morning",
+      "date": "2026-12-11",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Twenty-four Nicaraguan priests living in exile wrote to the bishops of Central America, thanking them for a Nov. 25 message of solidarity. The priests said they had felt \"forgotten and abandoned\" during years of persecution under Daniel Ortega and Rosario Murillo, and they thanked the bishops for receiving them into their dioceses.",
+          "links": [
+            {
+              "label": "Church Gazette",
+              "url": "https://www.churchgazette.com/latin-america/exiled-nicaraguan-priests-central-american-bishops-forgotten-abandoned-20261210-101494.html"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Peter Machado of Bangalore welcomed the Karnataka Legislative Assembly's Dec. 10 passage of a bill to repeal the state's 2022 anti-conversion law, which he called \"vaguely worded and unjust.\" The bill still needs the Legislative Council and the governor's assent.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/archbishop-welcomes-move-to-repeal"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-10-evening",
       "date": "2026-12-10",
       "edition": "Evening",
