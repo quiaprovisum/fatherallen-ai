@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-11-afternoon",
+      "date": "2026-12-11",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV has named Archbishop James Checchio of New Orleans as his delegate to conduct an apostolic visitation of the Diocese of Las Cruces, New Mexico. Bishop Peter Baldacchino announced it in a Dec. 10 letter to his clergy, saying complaints about his ministry had reached the Holy See. He welcomed the visitation and pointed to the diocese's financial recovery and 22 seminarians. Critics have raised concerns about his governance and the role of the Neocatechumenal Way in the diocese.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/vatican-probe-launched-in-new-mexico"
+            }
+          ]
+        },
+        {
+          "text": "The Pontifical Academy for Life released a new document, \"Safeguarding the Human Person in the Age of Neurotechnology,\" at a Vatican conference on Dec. 11. It was written over almost a year by an international study group of scientists, philosophers, theologians, ethicists and lawyers. Archbishop Renzo Pegoraro said it weighs the positive uses of these technologies alongside their risks, with criteria centered on human dignity, equality, solidarity and the common good.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/pontifical-academy-life-neuroscience-neurotechnology-human-ethic.html"
+            }
+          ]
+        },
+        {
+          "text": "At a Dec. 10 seminar for Thai religious in Bangkok on the encyclical Magnifica humanitas, Archbishop Peter Bryan Wells, the apostolic nuncio to Thailand, said the Church does not reject good uses of AI, such as helping doctors read scans, helping farmers anticipate droughts and helping teachers reach struggling students. But a machine cannot kneel in prayer or sit beside the dying, he said, so AI must remain a tool at the service of people and must not replace personal encounter in parishes, schools and hospitals.",
+          "links": [
+            {
+              "label": "LiCAS.news",
+              "url": "https://www.licas.news/2026/12/11/a-machine-cannot-kneel-in-prayer-thai-religious-confront-ai-age-in-bangkok/"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV sent condolences after severe storms and flooding in Paraguay, which began on the night of Dec. 8 and left 12 people dead and thousands affected. Cardinal Pietro Parolin's telegram expressed the Pope's closeness to families and to those working on recovery.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-telegram-prayers-closeness-victims-storms-paraguay.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV met George and Amal Clooney, Susan Sarandon, Herbie Hancock, Joan Baez and other artists on Dec. 11, ahead of the Vatican Christmas Concert on Dec. 12. The concert raises funds for Don Bosco Missions to build and renovate eight classrooms at a Salesian elementary school in the highlands of Madagascar.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/pope-leo-xiv-meets-george-clooney-ahead-of-charity-christmas-concert-at-vatican/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-morning",
       "date": "2026-12-11",
       "edition": "Morning",
