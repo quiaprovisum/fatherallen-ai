@@ -1,6 +1,57 @@
 {
   "entries": [
     {
+      "id": "2026-12-11-morning",
+      "date": "2026-12-11",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV told about 350 consecrated persons, bishops and experts at the Second Meeting on the Prevention of Abuse in Consecrated Life that victims who have met a \"closed door\" are not alone. He said those who report abuse in religious life are not committing a betrayal but seeking the true good of their institute, and that cooperation with civil authorities, including reporting abuse even when the law does not explicitly require it, is a requirement of justice whenever it is needed to protect victims or others, especially minors.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html"
+            },
+            {
+              "label": "Holy See",
+              "url": "https://www.vatican.va/content/leo-xiv/en/speeches/2026/december/documents/20261211-tutela-minori.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV appointed Father Timothy Birney, 55, the vicar general of the Archdiocese of Detroit, and Father Timothy Laboe, 61, rector of the Basilica of Ste. Anne of Detroit, as auxiliary bishops of Detroit. The same day he named Bishop Frank Kalabat of the Chaldean Eparchy of St. Thomas the Apostle of Detroit as apostolic administrator of the vacant Chaldean eparchy of San Diego, and appointed Father Chacko Puthenpurackal coadjutor bishop of Sultanpet, India.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/11/261211e.html"
+            },
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-appoints-local-priests-as-auxiliary-bishops-of-detroit"
+            }
+          ]
+        },
+        {
+          "text": "Two teenagers, aged 16 and 17, have been placed under formal investigation in France for group violence aggravated by race or religion over an Oct. 31 attack in Rouen on young Catholics who were singing hymns on their way to a funfair. Rouen prosecutor Sébastien Gallois said one admitted taking part and the other denied involvement, and that other suspects have not yet been identified. Three victims were taken to the hospital.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/two-teenagers-charged-over-attack-on-young-catholics-singing-hymns-in-rouen-france"
+            }
+          ]
+        },
+        {
+          "text": "The Sisters' Association in Mindanao marked International Human Rights Day on Dec. 10 by opposing the U.S.-led Pax Silica project, a planned industrial and artificial intelligence hub in Capas, Tarlac. The sisters cited concerns about Aeta ancestral land, mining, and demands on power and water, and, echoing Pope Leo XIV's call for the \"disarming of artificial intelligence,\" said technology should serve humanity and protect creation.",
+          "links": [
+            {
+              "label": "UCA News",
+              "url": "https://www.ucanews.com/news/philippine-nuns-reject-us-backed-ai-project/116637"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-early-morning",
       "date": "2026-12-11",
       "edition": "Early Morning",
