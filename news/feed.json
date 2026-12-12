@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-12-early-morning",
+      "date": "2026-12-12",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Bishop Maksym Ryabukha of the Ukrainian Greek Catholic Donetsk Exarchate appealed to the international community after Russian strikes on two buses in Zaporizhzhia on Dec. 11 killed at least 29 people and injured 16, including a child. \"Silence in the face of injustice cannot be neutrality,\" he wrote. Dec. 12 was declared a day of mourning in the city.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/silence-cannot-be-neutrality-says-bishop-after-russian-strikes-kill-dozens-of-ukrainian-civilians/"
+            }
+          ]
+        },
+        {
+          "text": "For the 25th anniversary of Cardinal Luis Antonio Tagle's episcopal ordination, Vatican News and Agenzia Fides published his testimony on serving three popes. Tagle recalls that in the Sistine Chapel, Cardinal Prevost told him he was considering the name Leo and asked his view; Tagle answered that society faces massive changes: \"A new world order. A new Leo.\"",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-tagle-25th-anniversary-episcopal-ordination.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-evening",
       "date": "2026-12-11",
       "edition": "Evening",
