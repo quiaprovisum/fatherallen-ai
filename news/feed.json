@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-12-morning",
+      "date": "2026-12-12",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV celebrated Mass for the Solemnity of Our Lady of Guadalupe at the Roman parish of Our Lady of Guadalupe and St. Philip. In his homily he said God carries out his plan through the humble and those the world considers weak, and that, like St. Juan Diego, the faithful are called to make the Gospel present in homes, schools, workplaces and parishes.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-guadalupe-reminds-us-god-works-through-the-humble.html"
+            }
+          ]
+        },
+        {
+          "text": "Meeting Italian clergy in St. Peter's Basilica a year after his apostolic letter on priestly life, Pope Leo said God remains near in a time that is not easy for faith, urged priests to learn to communicate the Good News to this generation, and called for parish communities that care for all vocations.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-italian-clergy-how-communicate-good-news-this-generation.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Secretary of State Pietro Parolin told journalists in Mestre that a possible Christmas truce in Ukraine would be a small positive sign, while warning that the overall situation remains very grave and that diplomacy is needed.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-journalists-ukraine-truce-holy-see-diplomacy.html"
+            }
+          ]
+        },
+        {
+          "text": "USCCB president Archbishop Paul Coakley expressed sorrow and solidarity with the Muslim community after Friday's shooting at the Islamic Da'wa Center in Milwaukee, calling it an egregious offense against human dignity and religious freedom. Bishop Elias Lorenzo, co-chair of the National Catholic-Muslim Dialogue, also offered prayers for the grieving.",
+          "links": [
+            {
+              "label": "USCCB",
+              "url": "https://www.usccb.org/news/2026/usccb-president-joined-national-catholic-muslim-dialogue-co-chairman-expressing-sorrow"
+            }
+          ]
+        },
+        {
+          "text": "The Holy See Press Office will present Pope Leo's message for the 60th World Day of Peace, titled \"Disarming Technology, Serving Peace. Politics as Preventive Responsibility,\" on Tuesday, December 15. Speakers include Sr. Alessandra Smerilli, ethicist Peter Kirchschlaeger, Nobel laureate Maria Ressa and Dr. Giovanni Putoto of CUAMM.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/12/261212e.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-early-morning",
       "date": "2026-12-12",
       "edition": "Early Morning",
