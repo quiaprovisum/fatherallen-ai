@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-11-evening",
+      "date": "2026-12-11",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "On the eve of the Feast of Our Lady of Guadalupe, Archbishop Paul Coakley, president of the U.S. Conference of Catholic Bishops, issued a reflection comparing the disregard for human life in St. Juan Diego's time with challenges today and urging Catholics to build a culture of life and to trust as Mary taught.",
+          "links": [
+            {
+              "label": "USCCB",
+              "url": "https://www.usccb.org/news/2026/let-us-cultivate-culture-life-spirit-our-lady-guadalupe-says-archbishop-coakley"
+            }
+          ]
+        },
+        {
+          "text": "The Texas Catholic Conference of Bishops and the Texas Private Schools Association urged the state comptroller to withdraw a proposed rule that would require private schools in the Texas Education Freedom Accounts program to accept conscience-based vaccine exemptions. The bishops say all 237 Catholic schools in Texas, which accept medical but not religious or conscience exemptions, would lose eligibility.",
+          "links": [
+            {
+              "label": "Texas Catholic Conference of Bishops",
+              "url": "https://txcatholic.org/texas-bishops-and-texas-private-schools-association-oppose-comptrollers-proposed-rule-violating-religious-liberty-and-private-school-autonomy/"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. District of the Society of St. Pius X said on December 11 that exclusive attendance at its chapels is not a condition for receiving the sacraments, and that its policy has not changed. The clarification followed statements at two of its California chapels. It added that attending a traditional Mass elsewhere does not by itself signal acceptance of recent measures against the Society.",
+          "links": [
+            {
+              "label": "SSPX District of the USA",
+              "url": "https://sspx.org/en/news/clarification-regarding-the-reception-of-the-sacraments-at-sspx-chapels"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-afternoon",
       "date": "2026-12-11",
       "edition": "Afternoon",
