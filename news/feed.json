@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-12-afternoon",
+      "date": "2026-12-12",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV spoke by phone with Mexican President Claudia Sheinbaum on the feast of Our Lady of Guadalupe, Dec. 12. The Holy See Press Office said he reiterated his closeness to the Mexican people, and the two discussed the country's and the region's sociopolitical situation, with particular attention to conflict and drug-trafficking crime.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/es/papa/news/2026-12/el-papa-en-conversacion-telefonica-con-la-presidenta-de-mexico.html"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Porto, Portugal, faces criticism after seven of eight remaining low-income families in the Bonfim parish received eviction notices from a construction company that acquired 15 diocesan houses in a 2025 property swap for one studio apartment. The diocese says the 1963 donor's will did not require the homes to be kept for low-income tenants.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/diocesan-real-estate-deal-could-lead"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received SS Lazio and AS Roma together on Dec. 10, at the clubs' unprecedented joint request, ahead of Sunday's Rome derby. He urged them to show 'a competition that does not turn into enmity' in a polarized world, noting their responsibility toward young fans.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/leo-attempts-to-bridge-romes-sporting"
+            }
+          ]
+        },
+        {
+          "text": "The Shrine of Our Lady of Guadalupe in La Crosse, Wisconsin, launched Semper Virgo, a five-year Marian preparation proposed by Cardinal Raymond Burke for the 500th anniversary of the Guadalupe apparitions in 2031. Each year, running Dec. 12 to Dec. 11, focuses on one Marian mystery, with daily emailed devotions.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/cardinal-burke-launches-5-year-preparation-for-500th-anniversary-of-our-lady-of-guadalupe"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-morning",
       "date": "2026-12-12",
       "edition": "Morning",
