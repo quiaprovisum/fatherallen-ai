@@ -61,3 +61,7 @@ Ordered copies of fatherallen.ai homepage eras. The live site is separate (`inde
 15. **[15-2026-11-30-gold-mat-about-contact-news](15-2026-11-30-gold-mat-about-contact-news/)**: Gold mat on About, Contact, and Church News  
    _2026-10-29 → 2026-11-30_  
    About, Contact, and Church News as live just before those pages took the same purple frame as the home page. Church News copy is unchanged.
+
+16. **[16-2026-12-13-purple-frame](16-2026-12-13-purple-frame/)**: Purple frame on Home, About, Contact, and Church News  
+   _2026-11-30 → 2026-12-13_  
+   Home, About, Contact, and Church News (styles inline) as live just before the Winter light stylesheet. Standfirst and twelve Church News editions stay on the home page.
