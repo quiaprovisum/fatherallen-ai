@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-13-afternoon",
+      "date": "2026-12-13",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Vatican's Dicastery for Divine Worship used this year's ad limina visits to press eight Latin American bishops' conferences (Puerto Rico, Peru, El Salvador, Uruguay, Honduras, Panama, Ecuador and Bolivia) on liturgical concerns, including syncretism and superstition, trivialization of the liturgy, the rise of Sunday celebrations without a priest, and confession being reduced to psychological counseling.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV visited the Roman parish of St. Lucy on its patronal feast, telling children that life is \"a beautiful adventure\" to face without fear and urging them to serve others, \"because this gives meaning to our lives.\"",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html"
+            }
+          ]
+        },
+        {
+          "text": "Several cardinals-elect thanked Pope Leo for their appointment. New York's Archbishop Ronald Hicks said he was \"filled with joy and greatly humbled,\" calling it a sign of the Pope's esteem for the Archdiocese of New York.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-morning",
       "date": "2026-12-13",
       "edition": "Morning",
