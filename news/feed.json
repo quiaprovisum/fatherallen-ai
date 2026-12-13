@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-12-evening",
+      "date": "2026-12-12",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Pope Leo XIV has decided to appoint a new bishop for the Diocese of Steubenville, Ohio, ending four years of deliberation over a proposed merger with the Diocese of Columbus. The Pillar reports the decision was made by the pope personally and was expected to be announced at Masses in the diocese this weekend; selecting a candidate could take several months.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/pope-leo-to-appoint-bishop-for-steubenville"
+            },
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/pope-leo-xiv-to-appoint-new-bishop-for-steubenville-ending-merger-plans"
+            }
+          ]
+        },
+        {
+          "text": "The Los Angeles Times reports that California Catholics are discussing Pope Leo XIV's AI encyclical Magnifica Humanitas in parish circles and public readings. Catholic groups have backed four AI safety bills, while some churches use AI for research and outreach with set limits. Fr. Brendan McGuire, a former Silicon Valley executive now a priest in San José, urges clergy to understand the technology and says the document gives every engineer and executive something to quote.",
+          "links": [
+            {
+              "label": "Los Angeles Times",
+              "url": "https://www.latimes.com/business/story/2026-12-12/in-ais-promised-land-california-catholics-wrestle-with-popes-call-to-resist"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-afternoon",
       "date": "2026-12-12",
       "edition": "Afternoon",
