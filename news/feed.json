@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-13-morning",
+      "date": "2026-12-13",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV announced at the Sunday Angelus that he will create seven new cardinals on February 22, 2027, the Feast of the Chair of Saint Peter, at the start of a four-day extraordinary consistory. The cardinals-elect are Archbishop Filippo Iannone (Dicastery for Bishops), Archbishop Laurent Ulrich of Paris, Archbishop José Manuel Imbamba of Saurimo, Angola, Archbishop Richard Moth of Westminster, Archbishop Dražen Kutleša of Zagreb, Archbishop Ronald Hicks of New York, and Archbishop Tesfaye Tadesse Gebresilasie of Addis Ababa.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html"
+            }
+          ]
+        },
+        {
+          "text": "At the Gaudete Sunday Angelus, the Pope said Christian joy is rooted in God's presence and asked the faithful to let their hearts become rooms filled with light, attentive to those who suffer. He prayed for victims of Saturday's factory explosion near Belgrade, which killed 13 and injured more than 1,700, and for communities hit by severe flooding across Latin America and the Caribbean.",
+          "links": [
+            {
+              "label": "Vatican.va (Angelus text)",
+              "url": "https://www.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261213-angelus.html"
+            },
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV named Archbishop Charles John Brown, a New York priest who has served as nuncio to Ireland, Albania and most recently the Philippines, as the new Apostolic Nuncio to Australia.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-early-morning",
       "date": "2026-12-13",
       "edition": "Early Morning",
