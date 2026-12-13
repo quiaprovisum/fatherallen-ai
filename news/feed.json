@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-13-early-morning",
+      "date": "2026-12-13",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Cardinal José Tolentino de Mendonça, prefect of the Dicastery for Culture and Education, said on Dec. 12 at Rome's LUMSA University that, with Pope Leo XIV's encyclical Magnifica Humanitas, the Church acts as \"the great conscience of our time,\" helping believers and nonbelievers weigh artificial intelligence both as a positive resource and as an ambiguous tool that can reduce people to a new slavery. He spoke at the launch of \"Sign of the Time,\" a volume on human nature in the age of AI from a European research group of the dicastery's Centre for Digital Cultures, and urged researchers to form new communities of thought so knowledge is not reduced to a commodity.",
+          "links": [
+            {
+              "label": "AgenSIR",
+              "url": "https://www.agensir.it/quotidiano/2026/12/12/intelligenza-artificiale-card-tolentino-dicastero-cultura-la-chiesa-e-la-grande-coscienza-del-nostro-tempo/"
+            },
+            {
+              "label": "Dicastery for Culture and Education",
+              "url": "https://www.dce.va/en/events/2026/ai-as-a-sign-of-our-times-a-european-research-project.html"
+            }
+          ]
+        },
+        {
+          "text": "Wilson Tamayo, a Colombian lay Catholic leader and deputy director general of the Marian association Lazos de Amor Mariano, died on Saturday, Dec. 12. A theologian and computer engineer from Granada, Antioquia, he was married with six children; the cause of death has not been released.",
+          "links": [
+            {
+              "label": "EWTN News (Spanish)",
+              "url": "https://www.ewtnnews.com/es/mundo/america/fallecio-wilson-tamayo-lazos-amor-mariano"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-12-evening",
       "date": "2026-12-12",
       "edition": "Evening",
