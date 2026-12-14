@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-14-morning",
+      "date": "2026-12-14",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV met participants in a gathering of \"Artisans and Cultural Masters of Silence\" organized by the Dicastery for Culture and Education. He said silence can disarm violence and open the way to understanding, and warned that mass communication now dominated by digital technology and artificial intelligence stifles the silence from which authentic human thought emerges. He urged people to seek silence first within themselves.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-silence-can-disarm-violence-and-pave-the-way-for-peace.html"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Sion in Switzerland, where the Society of St. Pius X seminary at Ecône is located, will offer the traditional Latin Mass twice a month at Saint-Pierre-de-Clages from January, with Bishop Jean-Marie Lovey's approval. Diocesan spokesman Canon Paul Martone said faithful, and even some SSPX priests, are returning to the diocese after the Society's excommunication, and that 40 to 50 people, many of them young families, attend the existing Mass. A monthly traditional Mass has also been offered in Termen since September.",
+          "links": [
+            {
+              "label": "kath.ch",
+              "url": "https://www.kath.ch/newsd/es-kommen-immer-mehr-zu-uns-das-wallis-nach-der-exkommunikation-der-piusbrueder/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-evening",
       "date": "2026-12-13",
       "edition": "Evening",
