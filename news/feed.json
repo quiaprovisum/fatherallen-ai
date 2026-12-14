@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-13-evening",
+      "date": "2026-12-13",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Pontifical Gregorian University will launch a Catholic AI Benchmark after Christmas: a six-month study testing up to 13 leading AI platforms, including models from OpenAI, Google, Anthropic, Meta and xAI, on about 3,000 questions of doctrine, Scripture, canon law, morality and social teaching. Fr. David Nazar, SJ, who developed the project, said people are increasingly starting their religious journey online, and responses will be checked against Church documents with help from Magisterium AI.",
+          "links": [
+            {
+              "label": "Canadian Catholic News",
+              "url": "https://canadiancatholicnews.ca/research-to-examine-how-accurately-ai-represents-catholic-teaching/"
+            }
+          ]
+        },
+        {
+          "text": "Timothy Schmalz's Life Monument, a bronze of a pregnant Virgin Mary blessed in model form by Pope Leo XIV earlier this month, was unveiled on December 13 in Bethlehem's Manger Square. It is the first of nine works planned for Bethlehem before Holy Week; a second piece, Welcome, was unveiled the same day on Star Street.",
+          "links": [
+            {
+              "label": "EFE",
+              "url": "https://efe.com/mundo/2026-12-13/belen-escultura-virgen-embarazada-navidad/"
+            }
+          ]
+        },
+        {
+          "text": "Church bells across the Archdiocese of Monterrey, Mexico, will ring 50 times at 7 p.m. local time on December 15 to open a Jubilee Year for the 250th anniversary of the diocese's canonical erection, coinciding with Mass in the cathedral, at the request of Archbishop Rogelio Cabrera López.",
+          "links": [
+            {
+              "label": "EWTN News (Spanish)",
+              "url": "https://www.ewtnnews.com/es/mundo/america/iglesia-monterrey-250-anos-campanadas"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-afternoon",
       "date": "2026-12-13",
       "edition": "Afternoon",
