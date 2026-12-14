@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "2026-12-14-afternoon",
+      "date": "2026-12-14",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Cardinal Pietro Parolin, the Vatican secretary of state, spoke by phone on December 14 with Iranian President Masoud Pezeshkian. According to Holy See Press Office director Matteo Bruni, the cardinal conveyed Pope Leo XIV's solidarity with the Iranian people, said only dialogue and negotiation can lead to a just and lasting peace, and stressed the protection of civilians and religious freedom.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/in-call-with-iran-s-president-vatican-secretary-of-state-conveys-solidarity-with-the-iranian"
+            }
+          ]
+        },
+        {
+          "text": "Parishioners in Taybeh in the West Bank celebrated the Divine Liturgy on December 13 at St. George Melkite Greek Catholic Church for the first time since settlers set fire to the church on December 1. With the sanctuary unusable, a table was set before the icon screen for the Eucharist. Father Jack Abed presided with Latin parish priest Father Bashar Fawadleh.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. Supreme Court on December 14 declined to hear challenges to laws requiring the Ten Commandments to be displayed in public school classrooms in Louisiana and Texas, leaving Louisiana's 2024 law, House Bill 71, in effect. There were no noted dissents. Louisiana Attorney General Liz Murrill welcomed the decision, while the ACLU criticized it.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools"
+            },
+            {
+              "label": "National Catholic Reporter (AP)",
+              "url": "https://www.ncronline.org/news/supreme-court-rebuffs-challenges-laws-2-states-requiring-ten-commandments-public-schools"
+            }
+          ]
+        },
+        {
+          "text": "An international seminar at the Archdiocese of Medan's St. Bonaventure Pastoral Institute in North Sumatra, Indonesia, drew 550 participants on December 12 to discuss artificial intelligence and evangelization in light of Pope Leo XIV's encyclical Magnifica Humanitas. Archbishop Kornelius Sipayung urged a balanced approach that avoids both technophobia and the idealization of technology, saying AI can assist with administrative and pastoral preparation but cannot replace empathy, conscience or Christian witness.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesia-delitua-conference-ai-magnifica-humanitas.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-morning",
       "date": "2026-12-14",
       "edition": "Morning",
