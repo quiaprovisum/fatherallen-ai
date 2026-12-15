@@ -1,6 +1,67 @@
 {
   "entries": [
     {
+      "id": "2026-12-15-afternoon",
+      "date": "2026-12-15",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Russia announced a ceasefire in Ukraine for Dec. 24-26 so the country's Catholics can observe Christmas, alongside planned truces for New Year and Orthodox Christmas. Ukrainian Catholic Archbishop Borys Gudziak of Philadelphia welcomed the pause for families but warned it becomes a publicity stunt if the killing resumes afterward.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year"
+            }
+          ]
+        },
+        {
+          "text": "The bishops of Mozambique's Nampula ecclesiastical province condemned renewed massacres of civilians in Cabo Delgado, including a Dec. 8 massacre in Namuno District, and called for an immediate end to the conflict. Archbishop Inácio Saúre asked authorities to investigate and establish responsibility.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html"
+            }
+          ]
+        },
+        {
+          "text": "In their joint Christmas message, the patriarchs and heads of the Churches of Jerusalem said hope lies in reconciliation and pointed to a movement, largely from below, turning away from war toward peace.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/tierra-santa-mensaje-navideno-de-los-patriarcas.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Claudio Gugerotti, prefect of the Dicastery for the Eastern Churches, spoke for the first time since the removal of the Syriac and Armenian Catholic patriarchs, saying the motu proprio Mutua Concordia strengthens the autonomy of the Eastern Churches. He also called for international pressure to stop the emigration of Christians from the Holy Land.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/christians-in-the-holy-land-an-exclusive-interview-with-cardinal-gugerotti"
+            }
+          ]
+        },
+        {
+          "text": "In Northern Ireland, Father Edward Gallagher was sentenced to 60 months in prison after pleading guilty to 109 sexual offenses. Derry Bishop Michael Router called it a total betrayal of trust, is seeking his removal from the clerical state, and has commissioned an independent review.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/irish-bishop-laments-total-betrayal-of-trust-as-priest-sentenced-for-more-than-100-sex-crimes"
+            }
+          ]
+        },
+        {
+          "text": "Magisterium AI, the Catholic AI assistant built by Longbeard, launched Projects, which lets users such as catechists, priests and students keep their documents and instructions together, with answers citing their own files alongside Church documents.",
+          "links": [
+            {
+              "label": "Magisterium AI",
+              "url": "https://www.magisterium.com/blog/introducing-projects"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-morning",
       "date": "2026-12-15",
       "edition": "Morning",
