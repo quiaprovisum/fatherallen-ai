@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-15-morning",
+      "date": "2026-12-15",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV released his Message for the 60th World Day of Peace (January 1, 2027), titled \"Disarming Technology, Serving Peace: Politics as Preventive Responsibility.\" He says artificial intelligence offers new possibilities for addressing practical challenges, but warns that military AI can shrink the time for careful human judgment and let machines decide who lives or dies. The Holy See supports efforts to ban lethal autonomous weapons, and the Pope calls for binding, mutually agreed international limits built by governments together with scientists, business, civil society and religious communities.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html"
+            },
+            {
+              "label": "Vatican.va (full text)",
+              "url": "https://www.vatican.va/content/leo-xiv/en/messages/peace/documents/20261208-messaggio-pace.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-evening",
       "date": "2026-12-14",
       "edition": "Evening",
