@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-14-evening",
+      "date": "2026-12-14",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Researcher Martha Patricia Molina released the eighth edition of her report \"Nicaragua: A Persecuted Church,\" counting 29,554 banned processions and acts of piety, 1,054 violent attacks, and 326 priests, deacons, seminarians and religious in exile. She says fear is the Ortega-Murillo government's main strategy, with police watching bishops and priests, and notes that Bishop Emeritus Abelardo Mata of Estelí is under house arrest.",
+          "links": [
+            {
+              "label": "EWTN News Español",
+              "url": "https://www.ewtnnews.com/es/mundo/america/miedo-dictadura-nicaragua-iglesia-perseguida"
+            }
+          ]
+        },
+        {
+          "text": "Fr. Jean-Marie Tschann, rector of the Nice basilica where three Catholics were killed in the October 2020 Islamist attack, has joined the French bishops in asking the Paris appeals court, whose trial opened December 7, to recognize the religious motive behind the choice of victims. That motive was not recognized at the first trial.",
+          "links": [
+            {
+              "label": "EWTN News Español",
+              "url": "https://www.ewtnnews.com/es/mundo/parroco-niza-condena-violencia-islamista"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-afternoon",
       "date": "2026-12-14",
       "edition": "Afternoon",
