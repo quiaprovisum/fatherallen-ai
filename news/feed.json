@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-16-morning",
+      "date": "2026-12-16",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Wednesday General Audience, Pope Leo XIV reflected on the Second Vatican Council decree Orientalium Ecclesiarum, called the Eastern traditions closest to the origins of salvation, and renewed the call for a common date for Easter as a significant step toward Christian unity.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-general-audience-eastern-churches.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV prayed for the victims of Monday's magnitude 5.8 earthquake in China's Gansu and Ningxia regions, which killed at least 62 people and displaced more than 7,000.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeal-prayers-earthquake-china.html"
+            }
+          ]
+        },
+        {
+          "text": "At the United Nations on December 15, the Holy See's Msgr. Marco Formica called for investment in AI literacy, effective human oversight of AI systems, and more inclusive global governance so that the benefits of artificial intelligence reach the global South as well as the North.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-see-at-un-human-oversight-must-keep-pace-with-ai.html"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Fernando Rifan, head of the Personal Apostolic Administration of St. John Vianney in Brazil, the only Church jurisdiction dedicated entirely to the Traditional Latin Mass, has submitted his resignation to Pope Leo XIV and is about to leave his post. In an interview he reflected on the group's return to full communion in 2002.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/americas/brazil-s-bishop-rifan-addresses-legacy-of-traditionalists-break-from-and-return-to-rome"
+            }
+          ]
+        },
+        {
+          "text": "St. Louis Cathedral in New Orleans will hold its annual Christmas Concert on Sunday, December 20, at 5:15 p.m., with free ticket reservations required for the first time this year.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/st-louis-cathedral-announces-its-annual-christmas-concert"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-early-morning",
       "date": "2026-12-16",
       "edition": "Early Morning",
