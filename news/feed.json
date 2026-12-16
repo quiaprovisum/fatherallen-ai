@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-16-afternoon",
+      "date": "2026-12-16",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV spoke by phone with Israeli President Isaac Herzog on December 16. The Holy See said they stressed the importance of Christian communities in the Holy Land, voiced concern over the humanitarian emergency in Gaza and repeated violence against civilians in the West Bank, and hoped diplomatic dialogue would resume.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html"
+            }
+          ]
+        },
+        {
+          "text": "Bishop David Walkowiak of Grand Rapids has ordered that no kneelers be used for Holy Communion in the diocese starting February 17, 2027. Standing is the U.S. norm, but anyone who kneels may still receive and cannot be refused. Approved Traditional Latin Masses with altar rails are exempt.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/bishop-walkowiak-bans-use-of-kneelers-for-receiving-communion-in-grand-rapids-diocese"
+            }
+          ]
+        },
+        {
+          "text": "A Synod study group on the formation of bishops has proposed stronger psychological and spiritual support for bishops, citing a proliferation of burnout and depression cases. Its final report calls for confidential support structures and adequate periods of rest and spiritual renewal.",
+          "links": [
+            {
+              "label": "EWTN News (Spanish)",
+              "url": "https://www.ewtnnews.com/es/vaticano/sinodo-respuestas-burnout-depresion-obispos"
+            }
+          ]
+        },
+        {
+          "text": "The blood of St. Januarius did not liquefy in Naples on December 16. Msgr. Vincenzo De Gregorio urged the faithful to pray and said the absence of the prodigy should not be read as a bad omen.",
+          "links": [
+            {
+              "label": "Il Mattino",
+              "url": "https://www.ilmattino.it/napoli/citta/napoli_miracolo_san_gennaro_16_dicembre_no_miracolo_ultime_notizie-9954745.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-morning",
       "date": "2026-12-16",
       "edition": "Morning",
