@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-15-evening",
+      "date": "2026-12-15",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Cuba's government announced on December 15 a Christmas presidential pardon for 709 sentenced prisoners, releasing them before their terms end. State media said the decision was communicated to the Holy See and framed it within its relations with the Vatican and contact with Pope Leo XIV. It is the third release this year; the list has not been published, and the government has not said how many are political prisoners.",
+          "links": [
+            {
+              "label": "El Tiempo",
+              "url": "https://www.eltiempo.com/mundo/latinoamerica/gobierno-de-cuba-anuncio-que-indultara-a-mas-de-700-presos-con-motivo-de-festividades-de-navidad-la-decision-fue-comunicada-al-papa-leon-xiv-3609670"
+            }
+          ]
+        },
+        {
+          "text": "The Philippine ambassador to the Holy See, Raphael Lotilla, said Pope Leo XIV told him personally that a visit to the Philippines is a matter of scheduling, though no date is set; the 2027 travel calendar already includes World Youth Day in South Korea and a planned trip to Slovenia. Lotilla also said Cardinal Luis Antonio Tagle will lead a Simbang Gabi Mass in St. Peter's Basilica on December 20, to be streamed live.",
+          "links": [
+            {
+              "label": "Remate Online",
+              "url": "https://remate.ph/pope-leo-xiv-planong-bumisita-sa-pilipinas-petsa-inaayos-pa-envoy/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-afternoon",
       "date": "2026-12-15",
       "edition": "Afternoon",
