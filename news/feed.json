@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-17-afternoon",
+      "date": "2026-12-17",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV is expected to visit Uganda in 2028 as part of a planned African tour, according to the apostolic nuncio, Archbishop Tomasz Grysa, who disclosed the plan during a courtesy call on Prime Minister Robinah Nabbanja in Kampala on December 17. No dates were given. The nuncio said the Pope's travel program would include Slovenia and Croatia in 2027. Leo would be the fourth pope to visit Uganda, after Paul VI, John Paul II and Francis.",
+          "links": [
+            {
+              "label": "Daily Monitor",
+              "url": "https://www.monitor.co.ug/uganda/news/national/pope-leo-xiv-expected-to-visit-uganda-nuncio-says-11253310"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received the leadership of the Polish Bishops' Conference on December 17. Archbishop Tadeusz Wojda, Archbishop Jozef Kupny and Bishop Marek Marczak briefed him on divisions in Polish society, aid to Ukraine and the need for reconciliation, and renewed their invitation for a papal visit to Poland. According to the bishops, the Pope's instruction was to build unity and build bridges.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/es/papa/news/2026-12/leon-xiv-se-reune-con-obispos-polacos-construir-la-unidad.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-morning",
       "date": "2026-12-17",
       "edition": "Morning",
