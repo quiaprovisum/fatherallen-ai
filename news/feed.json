@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-16-evening",
+      "date": "2026-12-16",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Sisters of the Holy Family and Together New Orleans opened Sisters Community Solar, described as the first solar farm in New Orleans and Louisiana, on Dec. 11. The 20-acre site behind St. Mary's Academy in New Orleans East will supplement power for more than 600 area families. Archbishop James Checchio and Archbishop-emeritus Gregory Aymond took part in the ceremony.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/a-legacy-to-stand-the-test-of-time-sisters-of-the-holy-family-open-new-orleans-first-solar-farm"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Paterson, New Jersey, will settle 103 abuse claims filed under the state lookback law for $55 million, avoiding possible bankruptcy, Bishop Kevin Sweeney announced Dec. 15. Funds come from diocesan property and funds managed for diocesan works.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/diocese-of-paterson-nj-to-settle-abuse-claims-for-55m-avert-bankruptcy/"
+            }
+          ]
+        },
+        {
+          "text": "Nigeria's Department of State Services arrested seven suspects, including an alleged leader, in the Dec. 2-5 massacres of mostly Christian communities in Plateau State, which killed at least 134 people. Hundreds of attackers remain at large, and investigators are tracing possible sponsors.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large"
+            }
+          ]
+        },
+        {
+          "text": "The MiDRASH research project has used AI to fully transcribe and make searchable more than 3,000 medieval Hebrew-script manuscripts from the Vatican Apostolic Library, the Bodleian Library and the Bibliotheque nationale de France: over 300 million words, including about 1,000 texts never before published.",
+          "links": [
+            {
+              "label": "MiDRASH",
+              "url": "https://www.midrash.eu/2026/12/14/ai-reveals-treasures-of-thousands-of-medieval-manuscripts-in-the-erc-synergy-project-midrash/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-afternoon",
       "date": "2026-12-16",
       "edition": "Afternoon",
