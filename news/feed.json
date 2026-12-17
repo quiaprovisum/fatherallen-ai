@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-17-early-morning",
+      "date": "2026-12-17",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "In the United Kingdom, the Church Appointments (Repeal of Discriminatory Provision) Act received Royal Assent on December 14 and is now law. It removes restrictions dating to the Roman Catholic Relief Act 1829 and the Jews Relief Act 1858 that kept Catholic and Jewish prime ministers from advising the Sovereign on Church of England appointments.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/bill-lifting-historic-restrictions-on-catholic-prime-ministers-receives-royal-assent"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV will receive Spain's King Emeritus Juan Carlos I in a private audience at the Apostolic Palace on Saturday, December 19, first reported by The Objective and confirmed by La Vanguardia. It will be their first meeting, six months after the Pope's visit to Spain.",
+          "links": [
+            {
+              "label": "La Vanguardia",
+              "url": "https://www.lavanguardia.com/politica/20261217/11710791/leon-xiv-recibira-rey-juan-carlos-audiencia-privada-vaticano.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-evening",
       "date": "2026-12-16",
       "edition": "Evening",
