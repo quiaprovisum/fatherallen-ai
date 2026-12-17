@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "2026-12-17-morning",
+      "date": "2026-12-17",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV met young people recovering from addiction and their families on December 17, urging accompaniment rather than repression. He warned that a culture obsessed with efficiency and success fuels a constant need for escape, called all addictions faces of the same unquenched thirst, and singled out gambling for devouring family savings.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-drug-addiction-prevention-recovery.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, arrived in Gaza on December 17 for a pre-Christmas pastoral visit to Holy Family parish. On Sunday he will celebrate the Christmas Mass there, with some parish children receiving First Communion and Confirmation. In a December 12 letter to new Israeli Prime Minister Gadi Eisenkot, he expressed hope for a new stage of reconciliation within Israeli society and with neighboring peoples.",
+          "links": [
+            {
+              "label": "AgenSIR",
+              "url": "https://www.agensir.it/quotidiano/2026/12/17/gaza-card-pizzaballa-alla-parrocchia-della-sacra-famiglia-domenica-la-messa-di-natale-con-prime-comunioni-e-cresime/"
+            },
+            {
+              "label": "Vatican News (Spanish)",
+              "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/pizzaballa-eisenkot-reconciliacion-oriente-medio.html"
+            }
+          ]
+        },
+        {
+          "text": "Magisterium AI, the Catholic AI tool built on Church documents, is now an official plugin in ChatGPT and Claude, replacing the earlier custom connector, according to founder Matthew Sanders. It requires a paid Magisterium AI plan.",
+          "links": [
+            {
+              "label": "Matthew Sanders on X",
+              "url": "https://x.com/SandersGame/status/2133566002411549130"
+            },
+            {
+              "label": "ChatGPT plugin page",
+              "url": "https://chatgpt.com/plugins/magisterium-ai"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-early-morning",
       "date": "2026-12-17",
       "edition": "Early Morning",
