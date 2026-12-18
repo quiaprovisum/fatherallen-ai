@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-17-evening",
+      "date": "2026-12-17",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "New Orleans Archbishop James Checchio is recovering at home after undergoing unexpected gallbladder surgery Wednesday evening for gallstones. The Archdiocese of New Orleans said he was hospitalized after abdominal discomfort and evaluation tests, that the surgery went well, and that he thanked the faithful for their prayers.",
+          "links": [
+            {
+              "label": "WDSU",
+              "url": "https://www.wdsu.com/article/archbishop-checchio-surgery/74736736"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Borys Gudziak, chair of the U.S. Conference of Catholic Bishops Committee on International Justice and Peace, sent a letter to Archbishop Matthew Ishaya Audu of Jos expressing condolences and calling for international solidarity with Nigerian Christians after militants killed more than 130 people in Plateau State. The White House also condemned the massacre of 134 people and said it is working with Nigeria on the crisis.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Phoenix will hold its annual Rite of Election and Call to Continuing Conversion at Chase Field, downtown Phoenix's Major League Baseball ballpark, on Feb. 20, 2027. Bishop John P. Dolan will lead the stadium-sized liturgy, which diocesan officials say responds to a major surge of people entering the Catholic Church.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/with-surge-of-people-entering-church-phoenix-diocese-to-hold-rite-of-election-in-mlb-ballpark/"
+            }
+          ]
+        },
+        {
+          "text": "Residents of the Vatican's Casa Santa Marta and members of the Roman Curia are holding a private tribute on Friday, Dec. 18, to unveil a commemorative plaque outside Suite 201, where Pope Francis lived for more than 12 years. The gathering, marking what would have been his 90th birthday on Dec. 17, includes Mass celebrated by Cardinal Secretary of State Pietro Parolin.",
+          "links": [
+            {
+              "label": "EWTN News Español",
+              "url": "https://www.ewtnnews.com/es/vaticano/placa-francisco-habitacion-santa-marta"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-afternoon",
       "date": "2026-12-17",
       "edition": "Afternoon",
