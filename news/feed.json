@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "2026-12-18-morning",
+      "date": "2026-12-18",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "A Chinese court has sentenced two Catholic nuns and a priest from the Diocese of Wenzhou to prison terms of two to three and a half years for organizing a June 2024 pilgrimage to shrines in Italy, France, and Switzerland, according to AsiaNews and The Catholic Herald. Sister Xiang Qiaoyun received three and a half years, Sister Chi Yuqin received three years, and Father Chen Wu received two years under Article 318 of China's Criminal Code for organizing illegal border crossings. All three, members of the Missionaries of the Sacred Heart of Jesus, had been held for more than two years after returning to China, and AsiaNews noted concern for Sister Xiang, who is suffering from a tumor.",
+          "links": [
+            {
+              "label": "AsiaNews",
+              "url": "https://www.asianews.it/en/east-asia/china/wenzhou-three-and-a-half-year-prison-sentence-for-a-pilgrimage-to-europe"
+            },
+            {
+              "label": "The Catholic Herald",
+              "url": "https://thecatholicherald.com/article/china-sends-priest-and-two-nuns-to-jail-for-organising-european-pilgrimage"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV met children and teenagers from Italian Catholic Action at the Vatican on Dec. 18 for their traditional pre-Christmas audience, urging them to be artists of peace and friendship and reminding them that every life is a unique masterpiece. In the Dec. 18 Vatican bulletin, the Pope also appointed art historian Dr. Cristiano Grisogoni as under-secretary for the Culture Section of the Dicastery for Culture and Education, and Msgr. Kim Andrew D'Souza as head of office in the Dicastery for the Eastern Churches, effective Jan. 1, 2027.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-children-be-artists-of-peace-and-friendship.html"
+            },
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218c.html"
+            }
+          ]
+        },
+        {
+          "text": "In his Christmas message published in the Clarion Herald, New Orleans Archbishop James Checchio encouraged local Catholics to let the Nativity soak in deeply across the full Christmas octave and season through the Baptism of the Lord on Jan. 10, reminding the faithful that the coming of Christ is the answer to both the world's problems and their own needs.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/a-christmas-message-from-archbishop-checchio"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-early-morning",
       "date": "2026-12-18",
       "edition": "Early Morning",
