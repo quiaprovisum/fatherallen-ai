@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-18-early-morning",
+      "date": "2026-12-18",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Vatican Secretary for Relations with States Archbishop Paul Gallagher told ambassadors accredited to the Holy See on Dec. 10 that there is only a small chance Vladimir Putin will soon agree to halt hostilities in Ukraine, according to a Dec. 18 report in Corriere della Sera summarized by Vatican Report. Gallagher said the Holy See will keep dialogue open with Russian Foreign Minister Sergei Lavrov while Cardinal Matteo Zuppi continues humanitarian work on deported Ukrainian children and prisoner exchanges. He also raised concern over escalating hybrid attacks on civilian infrastructure, called for common international rules to govern artificial intelligence—ideally through the United Nations—and said the Vatican will open dialogue with Israel's new government led by Gadi Eisenkot while continuing to back Palestinian elections.",
+          "links": [
+            {
+              "label": "Vatican Report",
+              "url": "https://www.vaticanreport.com/articolo/gallagher-to-ambassadors-little-hope-putin-will-soon-end-the-war-in-ukraine-d9b4?lang=en"
+            }
+          ]
+        },
+        {
+          "text": "En Route Books and Media has released AI and the Catholic Perspective, an edited collection by Jane F. Adolphe and Łukasz Mirosław with a foreword by Magisterium AI founder Matthew Harvey Sanders. Contributors from theology, philosophy, law, and computer science examine artificial intelligence through Catholic teaching on human dignity, work, truth, and moral responsibility, offering a framework to evaluate AI's promises and risks so the technology serves the human person and the common good.",
+          "links": [
+            {
+              "label": "En Route Books and Media",
+              "url": "https://enroutebooksandmedia.com/books/aiandthecatholicperspective/"
+            }
+          ]
+        },
+        {
+          "text": "Fr. Roberto Pasolini, Preacher of the Papal Household, delivered his third and final Advent meditation on Dec. 18 in the Paul VI Hall before Pope Leo XIV and the Roman Curia. Drawing on Queen Esther and the Virgin Mary, he said every office is an opportunity for service rather than confirmation of personal worth, and that real courage does not mean eliminating fear, but refusing to let fear make our decisions for us.",
+          "links": [
+            {
+              "label": "Vatican News (Italian)",
+              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/padre-pasolini-predica-avvento-ester.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-evening",
       "date": "2026-12-17",
       "edition": "Evening",
