@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-18-afternoon",
+      "date": "2026-12-18",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Belarusian Catholic journalist and dissident Andrzej Poczobut, who was freed from prison in April after U.S. diplomatic efforts and met Pope Leo XIV at a September general audience, told OSV News on Dec. 18 that he credits international support for his release but warned the Catholic Church in Belarus remains under severe pressure and is treated as an alien body by the regime. He spoke as another Catholic priest awaited sentencing following an early-December arrest and as Polish clergy continued leaving Belarus after their work permits were sharply shortened.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/belaruss-catholic-journalist-looks-back-on-year-that-took-him-from-regimes-prison-to-freedom/"
+            }
+          ]
+        },
+        {
+          "text": "A new report from the U.S. Attorney's Office for the District of Columbia found that major banks—including JPMorgan Chase, Capital One, Bank of America, Wells Fargo, and TD Bank—denied financial services to pro-life, Christian, and socially conservative individuals and organizations based on political and religious viewpoints during the Biden administration. While the report does not name the affected groups, it cites internal emails showing JPMorgan's WePay closed a Christian legal nonprofit's account over a hate label, Bank of America debanked at least four American Christian ministries between 2021 and 2023, and Wells Fargo asked a third-party partner to drop a religious nonprofit opposed to same-sex marriage.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/doj-report-people-groups-lost-bank-accounts-for-political-religious-views"
+            }
+          ]
+        },
+        {
+          "text": "Irme Stetter-Karp, president of the lay Central Committee of German Catholics (ZdK), welcomed the Bundesrat's Dec. 18 non-binding motion calling for a federal-state working group to examine whether there are legal grounds to ban the Alternative for Germany (AfD) party or strip its state funding, with findings due by Nov. 1, 2027. Stetter-Karp said the review serves to safeguard democracy, pointing to early measures by Saxony-Anhalt's new AfD state government—Germany's first, which took office Dec. 8—including a budget freeze the ZdK warns could force closures of women's shelters and advice centers.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/zdk-leader-welcomes-move-to-examine"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-morning",
       "date": "2026-12-18",
       "edition": "Morning",
