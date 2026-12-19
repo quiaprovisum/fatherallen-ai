@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-18-evening",
+      "date": "2026-12-18",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Following Pope Leo XIV's December 18 appointment of art historian Dr. Cristiano Grisogoni as under-secretary for the Culture Section of the Dicastery for Culture and Education, the dicastery confirmed that Jesuit Father Antonio Spadaro is stepping down from the post and returning to future assignments with the Society of Jesus.",
+          "links": [
+            {
+              "label": "Dicastery for Culture and Education",
+              "url": "https://www.dce.va/it/news/2026/nomina-di-cristiano-crisogoni.html"
+            },
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/18/261218c.html"
+            }
+          ]
+        },
+        {
+          "text": "After a migrant boat from Libya struck rocks off Lampedusa overnight between December 17 and December 18, killing at least 14 people—eight women and six children—Italian bishops' conference president Cardinal Matteo Zuppi warned against growing accustomed to counting the dead. He called for safe, legal entry pathways, humanitarian corridors, and a rescue system that puts human life first.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/zuppi-cei-strage-migranti-lampedusa-indifferenza-natale-dovere.html"
+            }
+          ]
+        },
+        {
+          "text": "Christian Open Library, a free public-domain collection of more than 31,800 human-authored Christian texts searchable inside Claude, ChatGPT, Gemini, and Grok via MCP, added major Catholic reference works on December 18. The new additions include the Douay-Rheims Bible alongside the Clementine Latin Vulgate, George Haydock's 1885 Catholic Bible Commentary, the Holy See's Acta (1865–1930), the 1917 Code of Canon Law, the Catholic Encyclopedia, Butler's Lives of the Saints, and the Church Fathers, with citations linked to original scans.",
+          "links": [
+            {
+              "label": "Christian Open Library",
+              "url": "https://christianopenlibrary.org/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-afternoon",
       "date": "2026-12-18",
       "edition": "Afternoon",
