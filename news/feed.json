@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "2026-12-19-morning",
+      "date": "2026-12-19",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV presented the 2026 Ratzinger Prize to University of Notre Dame patristics scholar Dr. John Cavadini at the Apostolic Palace on December 19, encouraging theologians to work in ecclesial communion and dialogue with reality. In a Vatican News interview the same day, Cavadini linked St. Augustine's thought to Pope Leo's AI encyclical, noting that treating artificial intelligence as a personal subject risks demeaning human dignity when people are measured by machine speed or usefulness; machines have no soul or yearning for meaning, and the deeper remedy is Christ's humility.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-ratzinger-prize-theologian-john-cavadini.html"
+            },
+            {
+              "label": "Vatican News (interview)",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ratzinger-prize-john-cavadini-augustinian-theology-interview.html"
+            }
+          ]
+        },
+        {
+          "text": "On December 19, Pope Leo XIV authorized Dicastery for the Causes of Saints decrees clearing three martyrs for beatification: Salesian priest Fr. Rudolf Lunkenbein and Bororo layman Simão Cristino Koge Kudugodu (Simão Bororo), killed in Mato Grosso, Brazil, for defending the faith and indigenous lands, and Lithuanian priest Fr. Alfonsas Lipniūnas, imprisoned at the Stutthof concentration camp under the Nazi regime. The Pope also recognized the heroic virtues of four new Venerables: Sr. Petra Dinadasi, Sr. Ursula Micaela Morata, Fr. Ferdinando Negri, and Fr. Luigi Pedrollo.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV appointed ten new members to the Dicastery for Legislative Texts on December 19, including Archbishop Bernard Hebda of Saint Paul and Minneapolis, Archbishop Charles Scicluna of Malta, Archbishop Richard Moth of Westminster, and Bishop Fredrik Hansen of Oslo.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219b.html"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop James Checchio of New Orleans published his Christmas message in the Clarion Herald, encouraging local Catholics to celebrate the Nativity across the full Christmas octave through January 1 and the Christmas season through the Baptism of the Lord on January 10.",
+          "links": [
+            {
+              "label": "Clarion Herald",
+              "url": "https://clarionherald.org/news/a-christmas-message-from-archbishop-checchio"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-early-morning",
       "date": "2026-12-19",
       "edition": "Early Morning",
