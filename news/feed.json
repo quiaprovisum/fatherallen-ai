@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-19-afternoon",
+      "date": "2026-12-19",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Diocese of Porto denied Portuguese press reports that Bishop Manuel Linda had authorized the Traditional Latin Mass. In an official clarification dated Dec. 18, the diocese said Bishop Linda turned down a Nov. 26 request from two Priestly Fraternity of St. Peter priests, citing Holy See norms that reserve the older rite for places where it already has an established pastoral presence, and stated that any venue used was provided on someone else's sole responsibility.",
+          "links": [
+            {
+              "label": "Diocese of Porto",
+              "url": "https://www.diocese-porto.pt/pt/noticias/not%C3%ADcias/esclarecimento-celebra%C3%A7%C3%A3o-de-missa-segundo-o-rito-romano-anterior-%C3%A0-reforma-lit%C3%BArgica/"
+            }
+          ]
+        },
+        {
+          "text": "Georgetown University published six guiding principles for artificial intelligence in teaching and research, endorsed by its Faculty Senate on Dec. 17 in explicit response to Pope Leo XIV's encyclical Magnifica Humanitas. Rooted in the Jesuit educational tradition, the principles—Care for the Mind, Honor Human Dignity and Worth, Seek Productive Friction, Foster Personal Integrity, Expand Human Understanding, and Serve the Common Good—will inform department-level course and research policies in spring 2027.",
+          "links": [
+            {
+              "label": "Georgetown University",
+              "url": "https://www.georgetown.edu/news/georgetown-releases-new-principles-inspired-by-jesuit-values-to-help-navigate-artificial-intelligence/"
+            }
+          ]
+        },
+        {
+          "text": "The Michigan Attorney General released a 1,500-page report on Dec. 18 covering clergy sexual abuse allegations in the Archdiocese of Detroit since 1950, concluding an eight-year investigation across all seven Michigan dioceses. Nearly 70 percent of the 156 clergy named are deceased and none remain in active ministry; Archbishop Edward J. Weisenburger apologized to survivors while noting the report includes unsubstantiated claims, and the attorney general cited the archdiocese's cooperation and safe-environment reforms as a redemptive arc.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/detroit-archbishop-apologizes-to-abuse-victims-as-attorney-general-releases-final-report-on-clergy-abuse-in-archdiocese/"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV received Spain's King Emeritus Juan Carlos I in a private audience at the Vatican on Dec. 19 lasting about 80 minutes. The Vatican confirmed the meeting, which was not placed on the public schedule and produced no official photos or statement; it was the 88-year-old former monarch's first audience with a pope since abdicating in 2014.",
+          "links": [
+            {
+              "label": "Vatican Report",
+              "url": "https://www.vaticanreport.com/articolo/pope-leo-xiv-receives-spain-s-king-emeritus-juan-carlos-i-in-private-audience-6d39?lang=en"
+            }
+          ]
+        },
+        {
+          "text": "During Cardinal Pierbattista Pizzaballa's pre-Christmas pastoral visit to Gaza, Holy Family parish pastor Fr. Gabriel Romanelli reported that Gaza's Christian population has fallen from 1,017 at the start of the war to 537. Several hundred have left the territory and about 65 have died, including roughly 24 or 25 killed and 23 who died for lack of medication.",
+          "links": [
+            {
+              "label": "Catholic Culture / Vatican News",
+              "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71602"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-morning",
       "date": "2026-12-19",
       "edition": "Morning",
