@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-19-early-morning",
+      "date": "2026-12-19",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Bishop Manuel Linda of Porto, Portugal, has authorized the Traditional Latin Mass in his diocese for the first time, granting permission to the Priestly Fraternity of St. Peter (FSSP). According to Portuguese weekly SOL and CNN Portugal, the first celebration under the 1962 Roman Missal took place on December 8 at the church of Santa Anastácia in the Foz neighborhood, with regular dates planned. A diocesan source confirmed the permission and stressed it has no connection with the Society of St. Pius X.",
+          "links": [
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/en/2026/12/19/the-bishop-of-porto-authorizes-the-traditional-latin-mass-at-santa-anastacia/"
+            },
+            {
+              "label": "SOL",
+              "url": "https://sol.iol.pt/sociedade/noticias/bispo-do-porto-autorizou-pela-primeira-vez-missa-antiga-e-em-latim/20261218/6b251cff0cf22114c912b86f"
+            }
+          ]
+        },
+        {
+          "text": "More than 17 years after the 2009 earthquake damaged the Cathedral of Saints Massimo and Giorgio in L'Aquila, Italy, Cardinal Secretary of State Pietro Parolin will preside over the solemn reopening Mass and dedication of the new altar on Sunday, December 20, alongside Archbishop Antonio D'Angelo. Before the liturgy, Cardinal Parolin will pray privately at the Chapel of Memory for the earthquake's victims. The new altar will hold relics of local patron saints and St. John Paul II.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/cardinale-parolin-a-l-aquila-per-la-riapertura-della-cattedrale.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV will visit the Roman parish of San Roberto Bellarmino in the Parioli neighborhood on Sunday, December 20, for the Fourth Sunday of Advent. It is the final pastoral parish visit on his current Rome schedule and brings him to the titular church once held by Cardinal Jorge Mario Bergoglio, dedicated to the saint whose name-day Leo XIV celebrates.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-san-bellarmino-roma-cultura-carita-peru.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-18-evening",
       "date": "2026-12-18",
       "edition": "Evening",
