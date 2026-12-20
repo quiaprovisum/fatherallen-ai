@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-19-evening",
+      "date": "2026-12-19",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Jesuit Father Antonio Spadaro explained his departure as undersecretary of the Dicastery for Culture and Education in a Dec. 19 statement on X. He said the Jesuit Superior General asked that he be released from his curial post to return full-time to the Society of Jesus for a new mission connected to the legacy of Pope Francis, with greater freedom of judgment, movement, and initiative. Spadaro said Pope Leo XIV welcomed the project, which will be announced once defined.",
+          "links": [
+            {
+              "label": "Vatican Report",
+              "url": "https://www.vaticanreport.com/articolo/fr-antonio-spadaro-leaves-the-curia-for-a-new-jesuit-mission-linked-to-pope-francis-s-lega-233f?lang=en"
+            }
+          ]
+        },
+        {
+          "text": "Following an ad limina audience with Pope Leo XIV for the nine bishops of the International Bishops' Conference of Saints Cyril and Methodius—representing Serbia, Montenegro, Kosovo, and North Macedonia—Belgrade Archbishop Cardinal Ladislav Nemet told Vatican News that the Pope encouraged their small diaspora Churches amidst Orthodox and Muslim majorities to keep the faith and remain close to their faithful.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/nemet-we-are-minority-churches-yet-we-guard-the-faith.html"
+            }
+          ]
+        },
+        {
+          "text": "As Russia and Ukraine exchanged more than 3,400 prisoners of war ahead of Christmas—and Cuba and Venezuela announced the release of more than 1,700 inmates—Apostolic Nuncio to Ukraine Archbishop Visvaldas Kulbokas told Vatican News that the humanitarian results carry immense value in themselves and that every meeting between parties opens room to address further humanitarian needs.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-cuba-venezuela-prisoner-releases-christmas.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-afternoon",
       "date": "2026-12-19",
       "edition": "Afternoon",
