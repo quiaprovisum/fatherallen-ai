@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-20-morning",
+      "date": "2026-12-20",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At his Sunday Angelus on Dec. 20, Pope Leo XIV welcomed the announced holiday ceasefire between Russia and Ukraine covering three 48-hour periods (Dec. 24-25, Dec. 31-Jan. 1, and Jan. 6-7), praying that commitments are honored and open the way to a lasting peace. He also praised Cuba's Christmas prisoner releases, urged similar gestures elsewhere, and mourned at least 19 migrants, including at least nine children, who drowned in a shipwreck off Lampedusa on Dec. 18.",
+          "links": [
+            {
+              "label": "Vatican News (Truce & Cuba)",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html"
+            },
+            {
+              "label": "Vatican News (Lampedusa)",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-angelus-appeal-prayer-migrant-boat-tragedy-lampedusa.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, celebrated a pre-Christmas Mass on Dec. 20 at Holy Family Parish in Gaza, giving First Communion and Confirmation to parish children. He told the community they are not abandoned and compared Gaza's hardship to Bethlehem, where God entered a world with no room for the Holy Family.",
+          "links": [
+            {
+              "label": "Vatican News (IT)",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/pizzaballa-a-gaza-voi-non-siete-abbandonati.html"
+            }
+          ]
+        },
+        {
+          "text": "Catholic Answers announced it is relocating its headquarters from El Cajon, California, outside San Diego, to Columbus, Ohio, citing a lower cost of living, wise stewardship of resources, and room to recruit and grow.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/catholic-answers-says-it-will-move-headquarters-from-san-diego-to-columbus-ohio"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-evening",
       "date": "2026-12-19",
       "edition": "Evening",
