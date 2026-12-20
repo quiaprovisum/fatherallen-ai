@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-20-afternoon",
+      "date": "2026-12-20",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV concluded his Advent visits to Rome parishes on Sunday, December 20, celebrating Mass at the Parish of St. Robert Bellarmine in the Parioli district before about 1,200 faithful, including Italian President Sergio Mattarella. In his homily, the Pope warned that a parish must not become a \"happy island\" and told residents of the affluent neighborhood that their wealth, education, and skills are not privileges to defend but talents to put at the service of the poor through \"intelligent and dynamic charity,\" including jobs and decent housing for young people. He also noted that Robert is his first baptismal name and pointed young parishioners to St. Carlo Acutis.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-visit-rome-advent-charity-st-robert-bellarmi.html"
+            },
+            {
+              "label": "Vatican News (IT)",
+              "url": "https://www.vaticannews.va/it/papa/news/2026-12/papa-leone-xiv-san-bellarmino-parrocchia-natale-avvento.html"
+            }
+          ]
+        },
+        {
+          "text": "The Cathedral of Saints Massimo and Giorgio in L'Aquila, Italy, formally reopened for worship on Sunday, December 20, more than 17 years after the 2009 earthquake. Cardinal Secretary of State Pietro Parolin presided over the reopening Mass and dedication of the new altar alongside Archbishop Antonio D'Angelo and four concelebrating cardinals. Calling the day \"a feast for everyone\" and a sign of collaboration between Church and civil institutions, Cardinal Parolin urged the city to guard its social bonds, cited Pope Leo XIV's encyclical Magnifica Humanitas on the inalienable dignity of every person, and recalled St. Peter Celestine's Perdonanza message of reconciliation for peace.",
+          "links": [
+            {
+              "label": "Vatican News (IT)",
+              "url": "https://www.vaticannews.va/it/vaticano/news/2026-12/cardinale-parolin-messa-l-aquila-riapertura-cattedrale-terremoto.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-morning",
       "date": "2026-12-20",
       "edition": "Morning",
