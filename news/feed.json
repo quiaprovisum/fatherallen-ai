@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-20-evening",
+      "date": "2026-12-20",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Cardinal Pablo Virgilio David of Caloocan urged Catholics in his Sunday homily to use artificial intelligence to help them think, but not to let it do their thinking or make their decisions. Citing Pope Leo XIV's Magnifica Humanitas, he distinguished true freedom—choosing what is good—from license, and warned that fake news, propaganda, and uncritical reliance on technology erode human judgment.",
+          "links": [
+            {
+              "label": "Daily Tribune",
+              "url": "https://tribune.net.ph/2026/12/20/cardinal-let-ai-help-you-think-not-decide"
+            }
+          ]
+        },
+        {
+          "text": "Ahead of Christmas, Bishop William Shomali, Latin patriarchal vicar for Jerusalem and Palestine, urged pilgrims to return to the Holy Land to support local Christian families whose livelihoods depend on religious tourism. Custody of the Holy Land figures show registered pilgrims rose from 2,950 in August to 15,951 in October and 17,627 in November, though totals remain far below the 487,510 recorded in 2023. Shomali said itineraries are carefully planned and that, to his knowledge, no pilgrim has been attacked, even as West Bank towns such as Taybeh and Aboud prepare for Christmas after settler attacks on Christian properties.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/middle-east/ahead-of-christmas-bishop-shomali-urges-pilgrims-to-return-to-the-holy-land"
+            }
+          ]
+        },
+        {
+          "text": "Brazil's bishops' conference (CNBB) opposes a proposed constitutional amendment that would lower the age of criminal responsibility from 18 to 16 for all offenses. A special committee of the Chamber of Deputies approved the measure 22 to 7 on December 8, and it still faces two full-floor votes before reaching the Senate. The bishops, led by Cardinal Jaime Spengler of Porto Alegre, argue that Brazilian law already holds adolescents accountable from age 12 and that lasting public safety comes from education, family support, and rehabilitation rather than early incarceration.",
+          "links": [
+            {
+              "label": "Vatican News, Italian",
+              "url": "https://www.vaticannews.va/it/chiesa/news/2026-12/brasile-la-chiesa-contro-l-abbassamento-dell-eta-penale.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-afternoon",
       "date": "2026-12-20",
       "edition": "Afternoon",
