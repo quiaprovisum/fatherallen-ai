@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-21-afternoon",
+      "date": "2026-12-21",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Archbishop Paul S. Coakley of Oklahoma City, president of the U.S. Conference of Catholic Bishops, urged President Donald Trump and Cuba's leaders on Dec. 21 to engage in honest dialogue and prioritize humanitarian aid. He warned that the U.S. policy of maximum pressure, including the energy stranglehold on the island, is hurting the most vulnerable and worsening food insecurity and access to medical care.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/usccb-president-urges-us-cuba-to-actively-engage-in-honest-dialogue-for-cuban-peoples-sake/"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pablo Virgilio David of Caloocan urged Catholics in a Sunday homily to use artificial intelligence to help them think without allowing it to make their decisions for them. Citing Pope Leo XIV's encyclical Magnifica Humanitas, he distinguished true freedom—the ability to choose the good—from license.",
+          "links": [
+            {
+              "label": "Daily Tribune",
+              "url": "https://tribune.net.ph/2026/12/20/cardinal-let-ai-help-you-think-not-decide"
+            }
+          ]
+        },
+        {
+          "text": "Dr. Joseph Meaney, senior ethicist at the National Catholic Bioethics Center, told Crux that AI companies cannot be relied upon to serve the common good without outside checks and balances. His remarks follow NCBC president Dr. John A. Di Camillo joining 15 Catholic bishops and more than 600 religious and political figures in signing the Stop Personhood for AI statement, which opposes granting legal personhood to AI systems.",
+          "links": [
+            {
+              "label": "Crux",
+              "url": "https://cruxnow.com/tech/2026/12/senior-catholic-ethicist-tells-crux-now-that-ai-corporations-cant-be-relied-upon-to-serve-the-common-good/"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, made the first visit by a sitting Latin Patriarch to the national emergency dispatch center of Israel's Magen David Adom in Ramla. He praised workers from all faiths and communities serving together to save human life.",
+          "links": [
+            {
+              "label": "Crux",
+              "url": "https://cruxnow.com/church-in-the-middle-east/2026/12/cardinal-pizzaballa-visits-israels-aid-agency/"
+            }
+          ]
+        },
+        {
+          "text": "The ancient icon of the Madonna del Pilerio from Cosenza Cathedral in Calabria will be displayed at the Altar of the Confession in St. Peter's Basilica for papal Christmas liturgies from Dec. 24 through Jan. 6. She has been Cosenza's patroness since the plague of 1576.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-in-st-peter-s-with-the-madonna-del-pilerio.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-morning",
       "date": "2026-12-21",
       "edition": "Morning",
