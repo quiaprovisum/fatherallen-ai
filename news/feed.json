@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-21-morning",
+      "date": "2026-12-21",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV appointed Cardinal Christophe Pierre, the former apostolic nuncio to the United States, as his special envoy for the 25th anniversary of the re-establishment of the Ecclesiastical Province in the Russian Federation and the erection of its four dioceses in their current form. The celebration is set for Feb. 11, 2027, at the Cathedral of the Immaculate Conception in Moscow.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/21/261221d.html"
+            }
+          ]
+        },
+        {
+          "text": "Diocesan pastoral council minutes personally approved by Bishop Georg Bätzing of Limburg and published by Die Tagespost say a general permission for lay preaching at Mass is not possible after Rome rejected a German indult request in June, but leave the decision to each parish priest and call that decision \"binding.\"",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/german-bishop-leaves-lay-preaching-at-mass-to-priests-despite-vatican-no"
+            }
+          ]
+        },
+        {
+          "text": "Veteran Italian Vatican journalist Sandro Magister announced that this Christmas will be the final edition of his long-running Settimo Cielo column, now hosted at Diakonos.be. Magister, 83, said he prefers to step back on a high note rather than continue writing with the intellectual weariness of advancing years.",
+          "links": [
+            {
+              "label": "Diakonos.be",
+              "url": "https://www.diakonos.be/merry-christmas-from-sandro-magister-with-an-announcement/"
+            }
+          ]
+        },
+        {
+          "text": "Fordham University has received $7.5 million from Lilly Endowment Inc., including a $2.5 million grant to lead a three-year Ignatian AI Initiative uniting five Jesuit universities and seven Jesuit high schools to guide artificial intelligence use with Jesuit principles. The remaining $5 million will fund a storytelling project on Christian conversion through Fordham's Center on Religion and Culture.",
+          "links": [
+            {
+              "label": "Fordham News",
+              "url": "https://now.fordham.edu/university-news/fordham-receives-7-5-million-from-lilly-endowment-for-ai-ethics-and-christian-storytelling-projects/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-early-morning",
       "date": "2026-12-21",
       "edition": "Early Morning",
