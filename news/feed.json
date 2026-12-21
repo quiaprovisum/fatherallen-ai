@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-21-early-morning",
+      "date": "2026-12-21",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV met with members of the Roman Curia and the Governorate of Vatican City State on December 21 for the traditional exchange of Christmas greetings. He invited Curia officials to deepen their understanding of the synodal and missionary dimensions of Praedicate Evangelium and to build stronger collaboration within and among Vatican dicasteries. He also called for continued, coordinated work across the Curia, local Churches, and religious institutes to prevent, address, and bring healing to sexual abuse, abuse of power, and abuse of conscience in ecclesial settings, acting with humility, transparency, and determination.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html"
+            }
+          ]
+        },
+        {
+          "text": "Retired Bishop Daniel R. Jenky, C.S.C., the eighth bishop of Peoria, Illinois, died December 20 at age 79. A Congregation of Holy Cross priest ordained in 1974, he served as auxiliary bishop of Fort Wayne-South Bend before leading the Diocese of Peoria from 2002 until his retirement in 2022. Shortly after his installation in Peoria, Bishop Jenky opened the canonization cause for Blessed Fulton Sheen, who was beatified in September 2026.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/retired-bishop-daniel-r-jenky-eighth-bishop-of-peoria-dies-at-age-79/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-20-evening",
       "date": "2026-12-20",
       "edition": "Evening",
