@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-22-afternoon",
+      "date": "2026-12-22",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Tanzania Episcopal Conference on Dec. 22 encouraged bishops, priests, religious, and lay faithful to prioritize Magisterium AI over general-purpose chatbots when seeking accurate guidance on Catholic teaching. Communications director Fr. Faustine Furaha noted that the free platform reflects the Church's effort to make reliable doctrine accessible, and The Citizen confirmed it also responds in Kiswahili.",
+          "links": [
+            {
+              "label": "The Citizen",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-catholic-church-promotes-ai-tool-for-guidance-on-its-teachings-11258306"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Brendan J. Cahill, chairman of the USCCB Committee on Migration, criticized the U.S. State Department's Dec. 18 move opening the way to removal proceedings against lawfully admitted Somali refugees who have not yet received permanent residency. He called targeting a nationality this way discriminatory and morally unacceptable, noting the contradiction of faulting refugees on integration while refusing to resolve their pending residency applications.",
+          "links": [
+            {
+              "label": "USCCB",
+              "url": "https://www.usccb.org/news/2026/us-bishops-migration-chairman-responds-state-departments-action-relating-somali-refugees"
+            }
+          ]
+        },
+        {
+          "text": "Jesuit Superior General Fr. Arturo Sosa has entrusted Fr. Antonio Spadaro, SJ, formerly undersecretary of the Dicastery for Culture and Education, with developing an interdisciplinary Francis Chair at the Pontifical Gregorian University dedicated to studying Pope Francis's legacy. Pope Leo XIV expressed his satisfaction with the Jesuit initiative.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/antonio-spadaro-establish-francis-chair-gregorian-university.html"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Richard Moth of Westminster told Sky News that the voice of faith should remain part of Britain's upper legislative chamber following Prime Minister Andy Burnham's proposal to replace the House of Lords with a senate of nations and regions. Moth pointed to Pope Benedict XVI's 2010 address to Parliament on the place of faith in the public square.",
+          "links": [
+            {
+              "label": "Crux",
+              "url": "https://cruxnow.com/church-in-uk-and-ireland/2026/12/catholic-archbishop-says-faith-should-still-have-a-role-in-british-legislature/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-morning",
       "date": "2026-12-22",
       "edition": "Morning",
