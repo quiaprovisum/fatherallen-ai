@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-22-early-morning",
+      "date": "2026-12-22",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Loyola University New Orleans has received a $2.5 million five-year grant from Lilly Endowment Inc. for its Loyola Institute for Ministry to launch the Faithful Intelligence Project. The initiative will form 120 Catholic young adults ages 20 to 35 across three cohorts in spiritual discernment, Catholic social teaching, and leadership around artificial intelligence, with plans to reach at least 1,200 more people through parishes and dioceses.",
+          "links": [
+            {
+              "label": "Loyola University New Orleans",
+              "url": "https://loyno.edu/news/dec-21-2026_loyola-university-new-orleans-receives-25-million-grant-lilly-endowment-inc-help"
+            }
+          ]
+        },
+        {
+          "text": "Speaking during his first visit to the United Arab Emirates, Cardinal Fabio Baggio, co-chair of the Vatican's Dicastery for Promoting Integral Human Development, said artificial intelligence offers extraordinary opportunities and urged young people to use it wisely, freely, and critically. Echoing Pope Leo XIV's encyclical Magnifica Humanitas, he said the challenge is not merely learning how to use AI, but safeguarding what makes people profoundly human.",
+          "links": [
+            {
+              "label": "The National",
+              "url": "https://www.thenationalnews.com/news/uae/2026/12/22/church-must-be-source-of-hope-in-world-marred-by-conflict-says-vatican-cardinal-on-uae-visit/"
+            }
+          ]
+        },
+        {
+          "text": "A collective of sexual abuse survivors in France has urged Pope Leo XIV to reconsider naming Paris Archbishop Laurent Ulrich a cardinal at the February 22 consistory, citing his handling as Archbishop of Lille from 2008 to 2022 of former priest Jacques Delfosse, who was convicted in 2007 of raping minors and formally laicized in 2025. Ulrich told AFP he barred Delfosse from all pastoral ministry in 2008 and from priestly functions in 2010, the strongest step he could take without a Vatican decree.",
+          "links": [
+            {
+              "label": "RFI",
+              "url": "https://www.rfi.fr/en/france/20261222-sexual-abuse-victims-urge-pope-to-reconsider-appointing-paris-archbishop-as-cardinal"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-evening",
       "date": "2026-12-21",
       "edition": "Evening",
