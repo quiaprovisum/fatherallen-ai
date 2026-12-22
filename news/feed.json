@@ -1,6 +1,48 @@
 {
   "entries": [
     {
+      "id": "2026-12-21-evening",
+      "date": "2026-12-21",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Dicastery for the Doctrine of the Faith published a 2,600-word personal, non-official response by its prefect, Cardinal Víctor Manuel Fernández, answering questions from non-Catholics on Purgatory, the intermediate state, the intercession of the saints, and prayer for the dead. He presents Purgatory not as a physical place, but as the final purification of the righteous before the Last Judgment, rooted in Scripture and early Church tradition.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/cardinal-fernandez-issues-personal"
+            },
+            {
+              "label": "Vatican.va",
+              "url": "https://www.vatican.va/roman_curia/congregations/cfaith/fernandez/documents/rc_ddf_doc_20261215_fernandez-consultazione-informale_en.html"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Stephan Ackermann of Trier, Germany, told dpa that he does not use artificial intelligence to write homilies, noting that preaching carries personal witness and presenting an AI-generated text as one's own would be fake. Taking a practical view of the technology, he added that he does use AI for research and translations, and that it can offer homily ideas much like printed resources have in the past.",
+          "links": [
+            {
+              "label": "katholisch.de",
+              "url": "https://www.katholisch.de/kirche-in-deutschland/bischof-ackermann-nutze-keine-ki-zum-predigtschreiben"
+            },
+            {
+              "label": "AgenSIR",
+              "url": "https://www.agensir.it/quotidiano/2026/12/21/germania-mons-ackermann-treviri-omelie-generate-dallia-sono-prive-di-fede-personale-e-testimonianze-di-vita/"
+            }
+          ]
+        },
+        {
+          "text": "Following his morning address to the Roman Curia, Pope Leo XIV met separately with employees of the Holy See and the Vatican City State Governorate and their families for Christmas greetings. He reminded them that all serve on the Barque of Peter and encouraged a spirit of communion and shared responsibility in their daily work.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-vatican-employees-we-are-all-at-the-service.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-21-afternoon",
       "date": "2026-12-21",
       "edition": "Afternoon",
