@@ -1,6 +1,62 @@
 {
   "entries": [
     {
+      "id": "2026-12-22-morning",
+      "date": "2026-12-22",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV has merged the Pontifical Academy of Sciences and the Pontifical Academy of Social Sciences into a single Pontifical Academy of Sciences and Social Sciences. Published on December 22 with a papal chirograph, the new statutes establish one Chancellor and a shared Secretariat while preserving two distinct sections, each with its own president.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-merges-pontifical-academies-of-sciences-and-social-sciences.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV accepted the resignation of Cardinal Odilo Pedro Scherer as Metropolitan Archbishop of São Paulo, Brazil, and appointed Cardinal Sérgio da Rocha, previously Archbishop of São Salvador da Bahia, to succeed him.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/22/261222b.html"
+            }
+          ]
+        },
+        {
+          "text": "Imprisoned Catholic pro-democracy campaigner Jimmy Lai, 79, was admitted to Queen Mary Hospital in Hong Kong, according to local media reports and AFP sources. Hong Kong's Correctional Services declined to comment on his condition citing prisoner privacy, and online rumors of acute liver failure remain unconfirmed.",
+          "links": [
+            {
+              "label": "Crux",
+              "url": "https://cruxnow.com/church-in-asia/2026/12/imprisoned-catholic-campaigner-jimmy-lai-reportedly-rushed-to-hospital/"
+            }
+          ]
+        },
+        {
+          "text": "The Office for the Liturgical Celebrations of the Supreme Pontiff released the official 50-page booklet for Pope Leo XIV's Christmas Night Mass on December 24 at 10:00 p.m. Rome time in St. Peter's Basilica. The liturgy features the Latin Kalenda at 9:40 p.m., the Gospel of Luke chanted in Latin, Eucharistic Prayer I (the Roman Canon), and Adeste, fideles at the close.",
+          "links": [
+            {
+              "label": "Vatican Report",
+              "url": "https://www.vaticanreport.com/articolo/christmas-2026-vatican-releases-booklet-for-pope-leo-xiv-s-night-mass-with-roman-canon-and-4f3d?lang=en"
+            },
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/en/2026/12/22/pope-leo-xiv-will-celebrate-christmas-eve-mass-with-the-gospel-in-latin-and-the-roman-canon/"
+            }
+          ]
+        },
+        {
+          "text": "An international seminar of 550 participants in the Archdiocese of Medan, Indonesia, examined how artificial intelligence can support Catholic evangelization under Pope Leo XIV's Magnifica Humanitas. Archbishop Kornelius Sipayung urged avoiding both technophobia and technolatria, noting that AI can aid administration, translation, and pastoral preparation without replacing human empathy, conscience, or personal accompaniment.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesia-delitua-conference-ai-magnifica-humanitas.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-early-morning",
       "date": "2026-12-22",
       "edition": "Early Morning",
