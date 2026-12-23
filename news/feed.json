@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-23-early-morning",
+      "date": "2026-12-23",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV held his final Wednesday General Audience before Christmas in the Paul VI Hall on December 23, reflecting on the mystery of the Incarnation and wishing pilgrims and their families the joy and peace of Christ.",
+          "links": [
+            {
+              "label": "EWTN Vatican",
+              "url": "https://x.com/EWTNVatican/status/2135669558253879414"
+            }
+          ]
+        },
+        {
+          "text": "The Tanzania Episcopal Conference encouraged bishops, priests, religious, and lay faithful on December 22 to use Magisterium AI rather than general-purpose chatbots when looking up Church teaching. Communications director Father Faustine Furaha noted that general AI platforms do not always reflect official doctrine, and The Citizen confirmed the free app also answers in Kiswahili.",
+          "links": [
+            {
+              "label": "The Citizen",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-catholic-church-promotes-ai-tool-for-guidance-on-its-teachings-11258306"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Brendan J. Cahill of Joliet, chairman of the U.S. bishops' Committee on Migration, called Secretary of State Marco Rubio's December 18 decision allowing the deportation of thousands of Somali refugees without permanent residence discriminatory and morally unacceptable. A USCCB release noted it is the first time the legal authority has been applied to an entire nationality class regardless of individual circumstances.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/rubios-decision-to-deport-somali-refugees-called-discriminatory-morally-unacceptable/"
+            }
+          ]
+        },
+        {
+          "text": "Developers in Wuhan, China, are building a WeChat mini-program that would require clergy to submit daily GPS check-ins, attendee lists, and travel reports while letting worshippers check in and report alleged rule-breakers with photos, according to surveillance blog NetAskari. Radio Free Asia reported it could not independently verify whether the system is yet in use.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-evening",
       "date": "2026-12-22",
       "edition": "Evening",
