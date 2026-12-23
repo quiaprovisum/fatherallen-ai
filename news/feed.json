@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-23-morning",
+      "date": "2026-12-23",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV appointed Archbishop Waldemar Stanisław Sommertag, apostolic nuncio to India and titular archbishop of Maastricht, as apostolic nuncio to Nepal on December 23.",
+          "links": [
+            {
+              "label": "Holy See Press Office",
+              "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/23/261223b.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Daniel Sturla, Archbishop of Montevideo, reported that Mass attendance has risen in his archdiocese following Pope Leo XIV's early November visit to Uruguay.",
+          "links": [
+            {
+              "label": "The Catholic Herald",
+              "url": "https://thecatholicherald.com/article/cardinal-sturla-people-are-returning-to-church-after-pope-s-visit-to-uruguay"
+            }
+          ]
+        },
+        {
+          "text": "Immaculate Conception parish school in Guayanilla has become the first Catholic school in Puerto Rico to begin major reconstruction following Hurricane Maria in 2017 and the 2020 earthquakes. Bishop Geraldo Ramírez Torres of Ponce blessed construction workers alongside leaders of the Catholic Extension Society.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/rebuilding-begins-for-puerto-rico-school-that-has-looked-like-war-zone-for-nearly-a-decade/"
+            }
+          ]
+        },
+        {
+          "text": "From December 23 through January 2, official photographs of Pope Leo XIV are being displayed with a 3D effect on giant urban screens in Rome and Milan under a Christmas-season partnership between the Vatican's Dicastery for Communication and the digital platform Selfiestreet.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/3d-images-pope-leo-xiv-giant-screens-rome-milan.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-early-morning",
       "date": "2026-12-23",
       "edition": "Early Morning",
