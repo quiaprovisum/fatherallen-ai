@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-23-afternoon",
+      "date": "2026-12-23",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Pope Leo XIV spoke by telephone with Ukrainian President Volodymyr Zelenskyy on Dec. 23. According to the Holy See Press Office, the Pope reaffirmed solidarity with Ukraine, praised the humanitarian operation in Oleshky and the recent large-scale prisoner exchange, and expressed hope that the Christmas and New Year holiday truce may pave the way for a definitive ceasefire.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, held his annual Christmas press conference in Jerusalem on Dec. 23 following a pastoral visit to Gaza. Describing conditions in the displacement camps as dramatic and heartbreaking, he urged people not to grow accustomed to the suffering of others or treat hatred as inevitable.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/cardinal-pizzaballa-do-not-get-accustomed-to-the-suffering-of-others-nor-consider-hatred-inevitable/"
+            }
+          ]
+        },
+        {
+          "text": "The Vicars Apostolic of Northern and Southern Arabia released their Christmas messages on Dec. 23. Bishop Aldo Berardi of Northern Arabia called for prayers for dialogue, justice, and the protection of innocent lives across a region affected by conflict and displacement, while Bishop Paolo Martinelli of Southern Arabia reflected on Christmas as the mystery of God's humility through St. Francis of Assisi.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/vicars-northern-southern-arabia-christmas-messages.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV met 20-year-old Italian racing driver Kimi Antonelli, the youngest champion in Formula 1 history, at the Vatican on Dec. 21. EWTN Vatican reported Dec. 23 that Antonelli presented the Pope with an autographed helmet.",
+          "links": [
+            {
+              "label": "EWTN Vatican",
+              "url": "https://ewtnvatican.com/articles/pope-leo-xiv-meets-youngest-ever-formula-1-champion"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-morning",
       "date": "2026-12-23",
       "edition": "Morning",
