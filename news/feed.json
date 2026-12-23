@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-22-evening",
+      "date": "2026-12-22",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Archbishop James Checchio reflected on his first year leading the Archdiocese of New Orleans in a December 22 interview with Fox 8. He acknowledged ongoing financial rebuilding following the archdiocese's clergy-abuse bankruptcy settlement and the addition of more than two dozen names to its credibly accused list, while reporting that parish Mass attendance is up and the archdiocese welcomed roughly 800 converts this year.",
+          "links": [
+            {
+              "label": "Fox 8 New Orleans",
+              "url": "https://www.fox8live.com/2026/12/22/christmas-approaches-new-orleans-archbishop-checchio-reflects-first-year-town/"
+            }
+          ]
+        },
+        {
+          "text": "The Archdiocese of St. Louis announced a settlement granting Catholic priests pastoral access to federal immigration detainees at the Ste. Genevieve County Detention Center in Missouri. Priests may now celebrate live Monday morning Mass with rotating in-person attendance and a livestream, distribute Communion, and hear confessions; the archdiocese dismissed its October federal lawsuit on December 21.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/st-louis-archdiocese-says-priests-will-be-given-access-to-detainees-at-federal-immigration"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Magdeburg in eastern Germany confirmed it will not send traditional Epiphany star singers to Saxony-Anhalt's state chancellery in January following the election of Alternative for Germany (AfD) leader Ulrich Siegmund as minister-president. The head of the Catholic Office of Saxony-Anhalt said the Church does not want the children's charity campaign used for political purposes, while Siegmund expressed disappointment and said his door remains open.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/my-door-is-open-afd-premier-regrets-snub-by-carol-singers"
+            }
+          ]
+        },
+        {
+          "text": "In a December 22 OSV News year-in-review report, Catholic technology ethicists Brian Patrick Green of Santa Clara University's Markkula Center and John McElligott of Serviti Corps highlighted how Pope Leo XIV's May encyclical Magnifica Humanitas has served as both a catalyst and guide in the 2026 global AI conversation, quoted by Silicon Valley leaders and centering discussion on human dignity alongside medical breakthroughs and alignment challenges.",
+          "links": [
+            {
+              "label": "Catholic Standard (OSV News)",
+              "url": "https://www.cathstan.org/us-world/pope-leos-encyclical-key-catalyst-guide-in-global-ai-conversation-during-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-22-afternoon",
       "date": "2026-12-22",
       "edition": "Afternoon",
