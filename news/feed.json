@@ -1,6 +1,53 @@
 {
   "entries": [
     {
+      "id": "2026-12-24-morning",
+      "date": "2026-12-24",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV spoke by telephone with Ukrainian President Volodymyr Zelenskyy on Dec. 23, reaffirming solidarity with the Ukrainian people and urging dialogue for a just and lasting peace. The Holy See Press Office said the pope welcomed the Oleshky humanitarian operation and a recent prisoner exchange, and expressed hope that the Christmas and New Year truce opens the path to a definitive ceasefire.",
+          "links": [
+            {
+              "label": "EWTN Vatican",
+              "url": "https://ewtnvatican.com/articles/pope-leo-xiv-speaks-with-zelenskyy-voices-hope-for-lasting-ceasefire"
+            }
+          ]
+        },
+        {
+          "text": "In their Christmas messages, Latin Patriarch of Jerusalem Cardinal Pierbattista Pizzaballa and the Custos of the Holy Land urged Christians not to give in to fear or resignation and to work for a different future. After visiting Gaza, Pizzaballa called for urgent reconstruction and entered Bethlehem on Christmas Eve to celebrate Christmas at the Church of the Nativity.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/christmas-message-holy-land-cardinal-pizzaballa-ielpo.html"
+            }
+          ]
+        },
+        {
+          "text": "Five years after Hurricane Ida damaged more than 400 buildings in Louisiana's Diocese of Houma-Thibodaux and shuttered seven churches, St. Mary's Nativity Catholic Church in Raceland is celebrating Christmas back in its repaired church for the first time since 2020. In New Orleans, Archbishop James Checchio marked his first Christmas leading the archdiocese in a WGNO interview, encouraging families to help children encounter Christ as a real person in a digital world.",
+          "links": [
+            {
+              "label": "National Catholic Reporter",
+              "url": "https://www.ncronline.org/news/5-years-after-hurricane-la-catholics-celebrate-return-home-christmas"
+            },
+            {
+              "label": "WGNO",
+              "url": "https://wgno.com/news/moving-new-orleans-forward/archbishop-of-new-orleans-james-checchio-shares-his-thoughts-on-this-christmas-season/"
+            }
+          ]
+        },
+        {
+          "text": "U.S. Catholic universities and hospital systems are adopting practical artificial intelligence governance frameworks following Pope Leo XIV's AI encyclical, Politico reported. At the same time, the U.S. Conference of Catholic Bishops' AI task force, led by Bishop Oscar Cantu, is coordinating approaches across schools, health systems, and dioceses while preparing a nationwide advocacy push for safety guardrails.",
+          "links": [
+            {
+              "label": "Politico",
+              "url": "https://www.politico.com/news/2026/12/24/catholic-church-ai-colleges-hospitals-01221063"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-early-morning",
       "date": "2026-12-24",
       "edition": "Early Morning",
