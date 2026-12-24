@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-24-afternoon",
+      "date": "2026-12-24",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Myanmar's military junta leader, Min Aung Hlaing, announced a unilateral 36-hour Christmas ceasefire from 6 p.m. on Dec. 24 to 6 a.m. on Dec. 26 to let Christian communities celebrate Christmas, though the military reserved the right to act in self-defense and opposition groups have not said whether they will observe it. Pope Leo XIV has called for inclusive dialogue and humanitarian aid access, while Myanmar's bishops maintain that peace is the only way forward.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/world/news/2026-12/a-fragile-christmas-truce-in-myanmar-still-ravaged-by-war.html"
+            }
+          ]
+        },
+        {
+          "text": "Iranian President Masoud Pezeshkian sent a Christmas and New Year message to Pope Leo XIV calling peace a divine gift and human responsibility shared by Islam and Christianity. Pezeshkian stressed interfaith dialogue, justice, and human dignity, and expressed readiness for constructive cooperation with the Holy See.",
+          "links": [
+            {
+              "label": "Office of the President of Iran",
+              "url": "https://president.ir/en/167234"
+            }
+          ]
+        },
+        {
+          "text": "Centuries-old Christmas Eve vigil traditions of Poland, Lithuania, and Ukraine, including sharing the oplatek wafer, asking forgiveness, and setting an extra place at the table, have been added to UNESCO's Intangible Cultural Heritage of Humanity list. The joint nomination, coordinated by Lithuania, was approved Dec. 1 at UNESCO's committee meeting in Xiamen, China.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/breaking-bread-seeking-forgiveness-unesco-honors-centuries-old-christmas-eve-traditions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-morning",
       "date": "2026-12-24",
       "edition": "Morning",
