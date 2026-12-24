@@ -76,7 +76,7 @@ a:hover, button:hover { color: white }
 [hidden], .field, .keyline { display: none }
 .sheet { min-height: 100svh; display: flex; flex-direction: column }
 main { flex: 1 }
-.masthead, .footer, .church-news, .digests, .writing, .prose, .contact {
+.masthead, .footer, .church-news, .digests, .writing, .prose, .contact, .mail {
   margin-inline: var(--left) var(--right);
 }
 .hero, .page-head, .band { padding-inline: var(--left) var(--right) }
@@ -221,7 +221,7 @@ main { flex: 1 }
 }
 .today__credit a:hover { text-decoration: underline }
 .today__words { padding-block-start: clamp(.5rem, 2.25vw, 3.25rem); min-width: 0 }
-.today__kind, .envelope > p {
+.today__kind, .envelope > p, .mail > p {
   font: 600 .735rem/1.5 var(--sans);
   letter-spacing: .18em;
   text-transform: uppercase;
@@ -230,7 +230,7 @@ main { flex: 1 }
   align-items: center;
   gap: 1.05rem;
 }
-.today__kind::before, .envelope > p::before { content: ""; height: 1px; width: 2.65rem; background: currentColor }
+.today__kind::before, .envelope > p::before, .mail > p::before { content: ""; height: 1px; width: 2.65rem; background: currentColor }
 .today__title { margin-block: 1.25rem .84rem; font-size: clamp(2.32rem, .96rem + 2.94vw, 4rem); font-variant-numeric: lining-nums proportional-nums; line-height: 1.1 }
 .today__subtitle {
   font: italic 400 clamp(1.15rem, .98rem + .32vw, 1.375rem)/1.45 var(--display);
@@ -354,6 +354,17 @@ main { flex: 1 }
 .envelope__address { display: block; overflow-wrap: anywhere; font: 400 clamp(1.55rem, 1rem + 1.35vw, 2.25rem)/1.16 var(--display); margin-block: 1.4rem 1.8rem; color: var(--white); letter-spacing: -.02em }
 .envelope__actions { column-gap: 1.5rem }
 .copy { border: none; background: none; padding: .65rem 0; min-height: 2.75rem }
+.mail { padding-block: 0 var(--space); border-top: 1px solid var(--rule) }
+.mail > p { margin-top: var(--space) }
+.mail__address {
+  display: block;
+  margin-top: 1.4rem;
+  font: 400 clamp(1.55rem, 1rem + 1.35vw, 2.25rem)/1.35 var(--display);
+  font-style: normal;
+  color: var(--white);
+  letter-spacing: -.02em;
+}
+.mail__address span { display: block }
 .footer { flex-wrap: wrap; font-size: .845rem; color: var(--muted); padding-block: 2.7rem calc(2.7rem + env(safe-area-inset-bottom, 0px)) }
 .footer ul { flex-wrap: wrap; gap: 1em 2em }
 .footer small { font-weight: 400; font-size: .8rem }
@@ -398,7 +409,7 @@ main { flex: 1 }
   .edition:not(.edition--fold) > :is(h2,h3) { max-width: none; text-wrap: pretty }
   .contact { row-gap: 2.75rem }
   .envelope { border-left: 0; padding: 2.75rem 0 0; border-top: 1px solid var(--rule) }
-  .envelope__address { font-size: clamp(1.6rem, 6.8vw, 2.3rem) }
+  .envelope__address, .mail__address { font-size: clamp(1.6rem, 6.8vw, 2.3rem) }
   .footer { flex-direction: column; align-items: start; gap: 1.7rem }
 }
 @media (max-width: 37.49em) {
@@ -423,7 +434,7 @@ main { flex: 1 }
   .today__subtitle { text-wrap: balance; max-width: none }
   .today__credit { margin-top: .65rem }
   .today__words p:not([class]) { margin-top: 1.35rem }
-  .today__kind, .envelope > p { font-size: .68rem }
+  .today__kind, .envelope > p, .mail > p { font-size: .68rem }
   .form__row { flex-direction: column }
   .form input { flex: auto; width: 100% }
   .band::before { inset: 0; opacity: .2 }
@@ -450,7 +461,7 @@ main { flex: 1 }
   html, .sheet, body, main, main * { background: none !important; color: black !important }
   .hero h1::first-line { color: black }
   .hero::before, .hero::after, .page-head::before, .page-head::after, .masthead, .footer, .band { display: none }
-  .hero, .page-head, .today:not([hidden]), .prose { padding-block: 1rem }
+  .hero, .page-head, .today:not([hidden]), .prose, .mail { padding-block: 1rem }
   .hero h1, .page-head h1 { max-width: 100%; font-size: 30pt }
   .standfirst { max-width: 100%; font-size: 13pt }
   .edition:not(.edition--fold) { display: block; padding-block: 1rem }
@@ -513,6 +524,15 @@ main { flex: 1 }
           <button class="copy" id="copy-address" type="button">Copy address</button>
         </div>
       </div>
+    </section>
+
+    <section class="mail" aria-labelledby="mail-title">
+      <p id="mail-title">Mailing Address</p>
+      <address class="mail__address">
+        <span>Fr. Kenneth Allen</span>
+        <span>PO Box 383</span>
+        <span>Hammond, LA 70404</span>
+      </address>
     </section>
   </main>
 
