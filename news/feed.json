@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-24-early-morning",
+      "date": "2026-12-24",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "The Holy See and Italy signed their first joint project under Italy's Mattei Plan for Africa on Dec. 23 at Palazzo Borromeo in Rome. Cardinal Luis Antonio Tagle signed for the Dicastery for Evangelization alongside Italy's Mattei Plan Task Force, the Catholic University of the Sacred Heart, and the Compagnia di San Paolo Foundation, with Archbishop Paul Richard Gallagher attending. The program will train religious sisters from Ivory Coast, Ethiopia, Mozambique, and Nigeria as nurses at the Catholic University of the Sacred Heart in Rome and support healthcare cooperation in all four countries.",
+          "links": [
+            {
+              "label": "Italian Government",
+              "url": "https://www.governo.it/en/articolo/piano-mattei-e-santa-sede-insieme-un-progetto-di-formazione-nel-settore-sanitario/33358"
+            }
+          ]
+        },
+        {
+          "text": "The Synod of Bishops of the Armenian Catholic Church will convene in Rome starting Jan. 12, 2027, at the Pontifical Levonian Armenian College to elect a new Catholicos-Patriarch of the House of Cilicia. The see has been vacant since Dec. 4, 2026, when Pope Leo XIV assented to the Synod's removal of Patriarch Raphael Bedros XXI Minassian. The patriarchate's chancery asked faithful in Lebanon and across the diaspora to pray for the Synod Fathers ahead of the election.",
+          "links": [
+            {
+              "label": "Vatican Report",
+              "url": "https://www.vaticanreport.com/flash/71923fc3-7d61-42ee-9ee5-c8c0c16f52c1?lang=en"
+            }
+          ]
+        },
+        {
+          "text": "India's National Human Rights Commission full bench set aside a Dec. 11 single-member order that had told states to require parental consent before non-Christian students took part in school Christmas celebrations. The Catholic Bishops' Conference of India welcomed the Dec. 22 reversal. The full bench ruled that the earlier directive went beyond the original complaints, which had raised no grievance against Christmas.",
+          "links": [
+            {
+              "label": "UCA News",
+              "url": "https://www.ucanews.com/news/indias-rights-panel-recalls-order-on-kids-joining-christmas-celebrations/116845"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Eusebio Ramos Morales of San Juan, Puerto Rico, told OSV News on Dec. 23 that the local Church deeply feels the pain of the immigrant community, nearly two months after ICE agents entered a parish's premises during an operation. He urged authorities to respect human dignity and due process, saying migrants are there to contribute and not to take anything away.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/san-juan-puerto-rico-archbishop-migrants-here-to-contribute-not-to-take-anything-away-from-us/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-evening",
       "date": "2026-12-23",
       "edition": "Evening",
