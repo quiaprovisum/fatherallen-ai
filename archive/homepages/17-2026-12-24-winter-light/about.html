@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About | Father Allen</title>
+<meta name="description" content="About Father Kenneth Allen, Catholic priest, spiritual director, and writer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap">
+<style>
+/*
+   Father Allen    /    Winter light
+   Replace the contents of the first embedded style block on the home, news,
+   about and contact pages with this file. The existing font link stays.
+   All ornament is contained in CSS. The daily image comes from the feed.
+*/
+
+:root {
+  color-scheme: dark;
+  --night: #070e1b;
+  --text: #d3dce8;
+  --white: #f4f8ff;
+  --muted: #a3b2c6;
+  --ice: #99ceff;
+  --rule: rgb(170 203 241 / .18);
+  --display: "Newsreader", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --book: "Crimson Text", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --max: 77rem;
+  --edge: max(clamp(1.375rem, 7.7vw, 10rem), (100% - var(--max)) / 2);
+  --left: max(var(--edge), env(safe-area-inset-left, 0px));
+  --right: max(var(--edge), env(safe-area-inset-right, 0px));
+  --space: clamp(3.25rem, 6.25vw, 6.625rem);
+  --gap: clamp(2rem, 6.6vw, 7.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box }
+html {
+  background: var(--night);
+  scroll-padding-top: 1.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  color: var(--text);
+  font: 400 clamp(1.25rem, 1.1rem + .32vw, 1.375rem)/1.55 var(--book);
+  font-kerning: normal;
+  font-optical-sizing: auto;
+  font-variant-ligatures: common-ligatures contextual;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: #b8deff; color: #051635 }
+h1, h2, h3, ul, li, p, figure { margin: 0; padding: 0 }
+h1, h2, h3 {
+  color: var(--white);
+  font-family: var(--display);
+  font-weight: 400;
+  text-wrap: balance;
+  letter-spacing: -.021em;
+  line-height: 1.04;
+}
+h2 { font-size: clamp(2.6rem, 1.3rem + 3.15vw, 4.6rem) }
+p { text-wrap: pretty; orphans: 3; widows: 3 }
+ul { list-style: none }
+a, button {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  text-underline-offset: .24em;
+  text-decoration-thickness: 1px;
+  transition: color .18s, background-color .18s, border-color .18s;
+}
+a:hover, button:hover { color: white }
+:focus-visible { outline: 2px solid var(--ice); outline-offset: .3rem }
+[hidden], .field, .keyline { display: none }
+.sheet { min-height: 100svh; display: flex; flex-direction: column }
+main { flex: 1 }
+.masthead, .footer, .church-news, .digests, .writing, .prose, .contact {
+  margin-inline: var(--left) var(--right);
+}
+.hero, .page-head, .band { padding-inline: var(--left) var(--right) }
+
+/* Keep direct links in view as the asynchronous news feed expands. */
+@media screen {
+  html:has(:is(#writing, #subscribe):target) { scroll-snap-type: y proximity }
+  :is(#writing, #subscribe):target { scroll-snap-align: start }
+  main:has(:is(#writing, #subscribe):target) :is(.hero,.church-news) { overflow-anchor: none }
+}
+
+/* Masthead */
+.masthead, .footer, .brand, .nav ul, .nav a, .footer ul, .button, .copy {
+  display: flex;
+  align-items: center;
+}
+.masthead, .footer {
+  justify-content: space-between;
+  font: 500 .91rem/1.45 var(--sans);
+  letter-spacing: -.018em;
+  gap: 1.5rem;
+}
+.masthead {
+  position: relative;
+  z-index: 1;
+  padding-block: calc(1.375rem + env(safe-area-inset-top, 0px)) 1.375rem;
+}
+.masthead::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  content: "";
+  background: var(--rule);
+}
+.brand {
+  width: max-content;
+  color: var(--white);
+  font: 500 1.36rem/1.15 var(--sans);
+  letter-spacing: -.055em;
+  gap: .55rem;
+  white-space: nowrap;
+}
+.brand::before {
+  content: "";
+  width: 2rem;
+  height: 2.35rem;
+  background: var(--seal) no-repeat center / contain;
+}
+.nav ul, .footer ul { gap: clamp(1.5rem, 3.1vw, 3.75rem) }
+.nav a { min-height: 2.75rem }
+.nav a[aria-current] { color: var(--ice); text-decoration: underline; text-underline-offset: .52em }
+.nav li:last-child a {
+  padding-inline: 1.2rem;
+  border-radius: 100vw;
+  border: 1px solid #6085aa;
+  color: #e6f4ff;
+  gap: .55rem;
+  background: #112541;
+}
+.nav li:last-child a::before { content: ""; background: var(--letter) center / contain no-repeat; width: 1.02rem; height: 1.02rem }
+.nav li:last-child a:hover { background-color: #19385f; border-color: var(--ice) }
+
+/* A low winter horizon with a single point of light. */
+.hero, .page-head, .band {
+  isolation: isolate;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 45% 80% at 80% 42%, #143770 0, #0c224b 36%, transparent 82%),
+    linear-gradient(110deg, var(--night) 10%, #091931 82%, #08172f);
+  border-bottom: 1px solid var(--rule);
+}
+.hero::before, .page-head::before, .band::before {
+  content: "";
+  position: absolute;
+  z-index: -2;
+  inset: 0 0 0 28%;
+  pointer-events: none;
+  background:
+    var(--threads) center / 100% 100% no-repeat,
+    var(--stars) right top / 25rem auto,
+    radial-gradient(ellipse 31% 40% at 62% 53%, #3164a577, transparent);
+  mask-image: linear-gradient(90deg, transparent, #0003 17%, #000 46%);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #0003 17%, #000 46%);
+}
+.hero::after, .page-head::after {
+  position: absolute;
+  z-index: -1;
+  top: 24%;
+  left: 76%;
+  width: clamp(7.25rem, 14.1vw, 17.5rem);
+  aspect-ratio: 1;
+  transform: translate(-50%, -40.385%);
+  content: "";
+  background: var(--beacon) center / contain no-repeat;
+  filter: drop-shadow(0 0 12px #74c7ff93);
+}
+.hero { padding-block: clamp(4.7rem, 6.7vw, 8.7rem) clamp(4.25rem, 6.05vw, 7.65rem) }
+.hero h1, .page-head h1 {
+  color: var(--white);
+  font-size: clamp(3.75rem, 7.38vw, 7rem);
+  line-height: .97;
+  letter-spacing: -.024em;
+  word-spacing: .026em;
+  margin-inline-start: -.026em;
+}
+.hero h1 { max-width: 6.66em; text-wrap: wrap }
+.hero h1::first-line {
+  /* Give the honorific its own line without changing the heading. */
+  word-spacing: 5em;
+  font-style: italic;
+  color: #b8dbff;
+  letter-spacing: -.03em;
+}
+.standfirst {
+  font: 400 clamp(1.125rem, .85rem + .46vw, 1.375rem)/1.58 var(--sans);
+  letter-spacing: -.021em;
+  color: #c0cfe2;
+  margin-top: 1.12rem;
+  max-width: min(25em, 49%);
+  text-wrap: balance;
+}
+
+/* The daily reading. Keep the full picture and its attribution. */
+.today:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, .83fr) minmax(0, 1.17fr);
+  gap: var(--gap);
+  align-items: start;
+  padding-block: clamp(3.5rem, 5.45vw, 6.5rem) var(--space);
+  border-bottom: 1px solid var(--rule);
+}
+.today__figure:only-child, .today__words:only-child { grid-column: 1 / -1; justify-self: center; max-width: 40rem }
+.today__photo { display: block; width: 100%; height: auto; aspect-ratio: auto 3/4; border-radius: .23rem; outline: 1px solid #ffffff1c; outline-offset: -1px }
+.today__credit {
+  font: 400 .75rem/1.55 var(--sans);
+  margin-top: .9rem;
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.today__credit a:hover { text-decoration: underline }
+.today__words { padding-block-start: clamp(.5rem, 2.25vw, 3.25rem); min-width: 0 }
+.today__kind, .envelope > p {
+  font: 600 .735rem/1.5 var(--sans);
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ice);
+  display: flex;
+  align-items: center;
+  gap: 1.05rem;
+}
+.today__kind::before, .envelope > p::before { content: ""; height: 1px; width: 2.65rem; background: currentColor }
+.today__title { margin-block: 1.25rem .84rem; font-size: clamp(2.32rem, .96rem + 2.94vw, 4rem); font-variant-numeric: lining-nums proportional-nums; line-height: 1.1 }
+.today__subtitle {
+  font: italic 400 clamp(1.15rem, .98rem + .32vw, 1.375rem)/1.45 var(--display);
+  letter-spacing: 0;
+  hyphens: none;
+  max-width: 22em;
+  color: #b9cce1;
+  text-wrap: pretty;
+}
+.today__words p:not([class]) { margin-top: 1.65rem; max-width: 53ch; color: #e0e8f4 }
+.today__words p:not([class]) + p { margin-top: .9em }
+
+/* News. Dates occupy the margin on wide screens. */
+.church-news { padding-bottom: var(--space) }
+.church-news > h2 { margin-top: var(--space) }
+.church-news__body > p, .writing p, .subscribe > p, .contact__note p {
+  font: 400 clamp(1rem, .88rem + .28vw, 1.18rem)/1.62 var(--sans);
+  letter-spacing: -.017em;
+  color: #bdccdf;
+  max-width: 58ch;
+  margin-block: .9rem 0;
+}
+#church-news-home { margin-block: clamp(2.3rem, 4vw, 4.5rem) 2.45rem }
+.digests { padding-block: 1.25rem var(--space) }
+.edition:not(.edition--fold) {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
+  column-gap: var(--gap);
+  padding-block: clamp(2.25rem, 3.9vw, 4.5rem);
+}
+.edition { border-top: 1px solid var(--rule) }
+.digests .edition:first-child { border: 0 }
+.edition h2, .edition h3 {
+  font: 400 clamp(1.65rem, 1.16rem + 1vw, 2.125rem)/1.18 var(--display);
+  letter-spacing: -.025em;
+  color: #e3eeff;
+}
+.edition:not(.edition--fold) > :is(h2,h3) { max-width: 10em; padding-top: .15em }
+.news-items { max-width: 42rem }
+.news-items li + li { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid #afc4db17 }
+.news-items li, .news-status { overflow-wrap: anywhere }
+.textlink, .news-sources, .copy {
+  color: var(--ice);
+  font: 500 .9rem/1.6 var(--sans);
+  letter-spacing: -.015em;
+  text-decoration: underline;
+  text-decoration-color: #91c5ff77;
+}
+.news-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .72rem;
+  margin-top: .83rem;
+  text-decoration: none;
+}
+.news-sources a { font-size: .825rem; overflow-wrap: anywhere }
+.news-sep { color: var(--muted) }
+.edition--fold:last-child { border-bottom: 1px solid var(--rule) }
+.edition--fold summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding-block: 1.4rem;
+  list-style: none;
+}
+.edition--fold h3 { font-size: clamp(1.375rem, 1.14rem + .5vw, 1.65rem); text-wrap: pretty }
+.edition--fold summary::-webkit-details-marker { display: none }
+.edition--fold summary:hover h3 { color: var(--ice) }
+.edition--fold summary::after {
+  content: "";
+  flex: 0 0 1rem;
+  height: 1rem;
+  background: linear-gradient(var(--ice) 0 0) center/100% 1px no-repeat,
+              linear-gradient(var(--ice) 0 0) center/1px 100% no-repeat;
+}
+.edition--fold details[open] summary::after { background-size: 100% 1px, 0 0 }
+.edition--fold .news-items { margin: .5rem auto 2.75rem }
+
+/* Subscriber and author pages */
+.writing { padding-block: var(--space); border-top: 1px solid var(--rule) }
+.writing h2 { font-style: italic }
+.writing .textlink, .prose .textlink { display: inline-block; margin-top: 1.6rem }
+.band {
+  border-top: 1px solid var(--rule);
+  background: radial-gradient(ellipse 45% 95% at 92% 50%, #112e5b, transparent),#0b192d;
+  padding-block: var(--space) calc(var(--space) - 1.7rem);
+}
+.band::before { left: 42%; opacity: .55 }
+.subscribe h2 { font-size: clamp(2.25rem, 1.48rem + 2.4vw, 3.75rem); max-width: 18em }
+.form { max-width: 31rem; margin-top: 2rem }
+.form label, .form__status, .news-status { font: 400 .875rem/1.5 var(--sans); color: var(--text) }
+.form label { display: block; margin-bottom: .6rem }
+.form__row, .envelope__actions { display: flex; flex-wrap: wrap; gap: .72rem }
+.form input, .button {
+  border-radius: .48rem;
+  min-height: 3.125rem;
+  padding: .8rem 1.12rem;
+  font: 400 1rem/1.35 var(--sans);
+  letter-spacing: -.02em;
+}
+.form input { min-width: 0; flex: 1 1 14rem; background: var(--night); border: 1px solid #60748e; color: var(--white) }
+.form input::placeholder { color: #9bacc3; opacity: 1 }
+.button { background: #c3e2ff; border: 0; color: #081423; font-weight: 500; justify-content: center; padding-inline: 1.5rem }
+.button:hover { color: #061322; background-color: #ebf7ff }
+.form__status { min-height: 1.5em; margin-top: .55rem }
+.page-head { padding-block: clamp(4rem, 6vw, 6.6rem) }
+.page-head h1 { font-size: clamp(4rem, 6.8vw, 6.75rem) }
+.page-head::after { top: 37%; width: clamp(6rem, 9.5vw, 11.5rem) }
+.page-head::before { left: 40%; opacity: .68 }
+.page-head .standfirst { max-width: min(31em, 60%) }
+.prose, .contact { padding-block: var(--space) }
+.prose { font-size: clamp(1.375rem, 1.2rem + .6vw, 1.75rem); line-height: 1.48 }
+.prose p { max-width: 54ch }
+.prose p + p { margin-top: .88em }
+.contact { display: grid; align-items: start; grid-template-columns: 1fr 1fr; gap: var(--gap) }
+.contact h2 { font-size: clamp(2rem, 1.28rem + 1.85vw, 3.1rem); line-height: 1.08 }
+.envelope { padding-left: var(--gap); border-left: 1px solid var(--rule); min-width: 0 }
+.envelope__address { display: block; overflow-wrap: anywhere; font: 400 clamp(1.55rem, 1rem + 1.35vw, 2.25rem)/1.16 var(--display); margin-block: 1.4rem 1.8rem; color: var(--white); letter-spacing: -.02em }
+.envelope__actions { column-gap: 1.5rem }
+.copy { border: none; background: none; padding: .65rem 0; min-height: 2.75rem }
+.footer { flex-wrap: wrap; font-size: .845rem; color: var(--muted); padding-block: 2.7rem calc(2.7rem + env(safe-area-inset-bottom, 0px)) }
+.footer ul { flex-wrap: wrap; gap: 1em 2em }
+.footer small { font-weight: 400; font-size: .8rem }
+.footer .brand { font-size: 1.14rem }
+.footer .brand::before { width: 1.6rem; height: 1.95rem }
+
+/* Responsive measures */
+@media (max-width: 63.99em) {
+  :root { --edge: 5.5vw; --gap: 5.5vw }
+  .nav ul { gap: 2.6vw }
+  .hero h1 { font-size: 8.3vw }
+  .hero::before { left: 34% }
+  .hero { padding-block: 4.85rem }
+  .today:not([hidden]) { grid-template-columns: .8fr 1.2fr }
+  .today__words { padding: 0 }
+  .edition:not(.edition--fold) { grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr) }
+}
+@media (max-width: 49.99em) {
+  :root { --edge: clamp(1.35rem, 6vw, 3.5rem) }
+  .masthead { display: grid; grid-template-columns: repeat(4,auto); gap: .7rem .35rem; padding-block: calc(1.1rem + env(safe-area-inset-top, 0px)) .4rem }
+  .brand { font-size: 1.24rem; gap: .4rem }
+  .brand::before { width: 1.7rem; height: 2rem }
+  .nav, .nav ul { display: contents }
+  .nav li { grid-row: 2 }
+
+  .masthead .brand { grid-column: 1/3 }
+  .nav li:last-child { grid-area: 1/3/2/-1; justify-self: end }
+  .nav a { font-size: .84rem }
+  .nav li:last-child a { padding-inline: .9rem; gap: .45rem; min-height: 2.5rem }
+  .nav li:last-child a::before { width: .97rem; height: .97rem }
+  .nav li:nth-child(4) { justify-self: end }
+  .hero, .page-head { padding-block: 4.2rem 4rem }
+  .hero h1 { font-size: 9.3vw }
+  .hero::after, .page-head::after { left: 82%; top: 23%; width: 7rem }
+  .hero::before, .page-head::before { left: 43%; opacity: .85 }
+  .standfirst, .page-head .standfirst { max-width: 64%; font-size: 1.08rem }
+  .today:not([hidden]) { grid-template-columns: 1fr; gap: 2.25rem }
+  .today__figure { width: min(100%, 26rem); justify-self: center }
+  .today__words { max-width: 34rem; justify-self: center }
+  .today__title { font-size: clamp(2.35rem, 7vw, 3.4rem) }
+  .edition:not(.edition--fold), .contact { grid-template-columns: 100%; row-gap: 1.5rem }
+  .edition:not(.edition--fold) > :is(h2,h3) { max-width: none; text-wrap: pretty }
+  .contact { row-gap: 2.75rem }
+  .envelope { border-left: 0; padding: 2.75rem 0 0; border-top: 1px solid var(--rule) }
+  .envelope__address { font-size: clamp(1.6rem, 6.8vw, 2.3rem) }
+  .footer { flex-direction: column; align-items: start; gap: 1.7rem }
+}
+@media (max-width: 37.49em) {
+  .hero { padding-block: 3.6rem clamp(8.5rem, 36vw, 12.5rem) }
+  .hero h1 { font-size: 13.65vw }
+  .hero::before {
+    inset: auto -2% -10% -40%;
+    height: 53%;
+    mask-image: linear-gradient(180deg, transparent, black 39%);
+    -webkit-mask-image: linear-gradient(180deg, transparent, black 39%);
+    opacity: 1;
+  }
+  .hero::after { left: 80%; top: 14.5%; width: min(23vw, 6.25rem) }
+  .hero, .page-head { background: radial-gradient(ellipse 72% 53% at 87% 100%, #15396b, transparent), var(--night) }
+  .standfirst, .page-head .standfirst { max-width: 100%; font-size: 1.03rem; line-height: 1.55; margin-top: 1.15rem }
+  .page-head { padding-block: 3.8rem 3.25rem }
+  .page-head::after { left: 87%; top: 17%; width: 4.65rem }
+  .page-head::before { opacity: .25; left: 20% }
+  .page-head h1 { font-size: 12.35vw }
+  .today:not([hidden]) { padding-top: 2.5rem; gap: 2rem }
+  .today__title { margin-top: 1rem }
+  .today__subtitle { text-wrap: balance; max-width: none }
+  .today__credit { margin-top: .65rem }
+  .today__words p:not([class]) { margin-top: 1.35rem }
+  .today__kind, .envelope > p { font-size: .68rem }
+  .form__row { flex-direction: column }
+  .form input { flex: auto; width: 100% }
+  .band::before { inset: 0; opacity: .2 }
+  .footer ul { gap: 1.5em }
+}
+@media (max-width: 23em) {
+  :root { --edge: 1.05rem }
+  .masthead .brand { font-size: 1.065rem; gap: .25rem }
+  .nav li:last-child a { font-size: .785rem; padding-inline: .77rem }
+  .nav a { font-size: .78rem }
+  .footer ul { gap: 1rem }
+}
+@media (prefers-reduced-motion: reduce) {
+  a, button { transition: none }
+}
+@media (forced-colors: active) {
+  .button, .nav li:last-child a { border: 1px solid ButtonText }
+  .edition--fold summary { list-style: disclosure-closed; display: list-item }
+  .edition--fold details[open] summary { list-style: disclosure-open }
+  .edition--fold summary::after { display: none }
+}
+@media print {
+  :root { color-scheme: light; --edge: 0px; --white: black; --text: black; --muted: #333; --night: white; --ice: #333; --rule: #999 }
+  html, .sheet, body, main, main * { background: none !important; color: black !important }
+  .hero h1::first-line { color: black }
+  .hero::before, .hero::after, .page-head::before, .page-head::after, .masthead, .footer, .band { display: none }
+  .hero, .page-head, .today:not([hidden]), .prose { padding-block: 1rem }
+  .hero h1, .page-head h1 { max-width: 100%; font-size: 30pt }
+  .standfirst { max-width: 100%; font-size: 13pt }
+  .edition:not(.edition--fold) { display: block; padding-block: 1rem }
+  .edition:not(.edition--fold) > :is(h2,h3) { max-width: none; margin-bottom: 1rem }
+  h2,h3 { break-after: avoid }
+  .today__figure, .news-items li { break-inside: avoid }
+}
+
+/* Inline vector ornaments. No asset paths or additional requests. */
+:root {
+  --seal: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'%3E%3Cpath fill='%23fbfcff' d='M18.55 1h2.9v12.9h-2.9zm0 20h2.9v22h-2.9zM4 16h12.4v2.9H4zm19.6 0H36v2.9H23.6z'/%3E%3Cpath fill='%238bcaff' d='M20 12 21.45 16 25.5 17.45 21.45 19 20 23 18.55 19 14.5 17.45 18.55 16zM8 5l8.5 7.4-1.5 1.5zm24 0-7 8.9-1.5-1.5zM7.5 30 15 21l1.5 1.5zm25 0-9-7.5L25 21z'/%3E%3C/svg%3E");
+  --letter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cg stroke='%23d0e9ff' fill='none' stroke-width='1.5' stroke-linejoin='round'%3E%3Crect x='1.8' y='3.65' width='16.4' height='12.7' rx='2.65'/%3E%3Cpath d='m2.3 5 6.7 5.1q1 .8 2 0l6.7-5.1'/%3E%3C/g%3E%3C/svg%3E");
+  --beacon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 260'%3E%3Cdefs%3E%3CradialGradient id='b'%3E%3Cstop stop-color='white'/%3E%3Cstop offset='.02' stop-color='%23f4ffff' stop-opacity='.91'/%3E%3Cstop offset='.12' stop-color='%2391d3ff' stop-opacity='.74'/%3E%3Cstop offset='.44' stop-color='%233b8cf2' stop-opacity='.14'/%3E%3Cstop offset='1' stop-color='%23488dfa' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='130' cy='105' r='105' fill='url(%23b)'/%3E%3Cpath fill='%23e3faff' opacity='.65' d='M87 62 130 104 173 62 131 105 173 148 130 106 87 148 129 105Z'/%3E%3Cpath fill='%23fff' d='M130 0L131.75 92Q132 102 143 103L260 105 143 107Q132 108 131.75 118L130 260 128.25 118Q128 108 117 107L0 105 117 103Q128 102 128.25 92Z'/%3E%3Ccircle cx='130' cy='105' r='43' fill='url(%23b)'/%3E%3Ccircle cx='130' cy='105' r='5.5' fill='white'/%3E%3C/svg%3E");
+  --stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 421 318'%3E%3Cpath stroke='%23c4e7ff' stroke-linecap='round' stroke-width='1.05' opacity='.45' d='M192 165h.01M378 286h.01M250 169h.01M16 1h.01M65 66h.01M163 57h.01M204 242h.01M158 300h.01M324 196h.01M212 308h.01M303 32h.01M42 248h.01M355 146h.01M407 309h.01M336 303h.01M132 47h.01M25 152h.01M226 92h.01M4 132h.01M224 249h.01M184 113h.01M401 205h.01M104 111h.01M268 158h.01M171 157h.01M29 294h.01M251 135h.01M192 95h.01M215 196h.01M93 11h.01M143 243h.01M129 241h.01M178 82h.01M37 189h.01M303 140h.01M27 237h.01M65 213h.01M370 136h.01M261 203h.01M198 295h.01M17 153h.01M231 8h.01M314 63h.01M213 239h.01M249 33h.01M391 24h.01M254 50h.01M1 296h.01M409 180h.01M375 36h.01M23 268h.01M348 233h.01M164 76h.01M195 275h.01M207 50h.01M259 250h.01M164 31h.01M178 172h.01M44 36h.01M270 107h.01M322 227h.01M418 43h.01M357 244h.01M144 109h.01M397 59h.01M241 0h.01M173 74h.01M106 258h.01M346 310h.01M386 121h.01M134 251h.01M258 180h.01M1 288h.01M296 127h.01M20 36h.01M209 130h.01M303 105h.01M125 288h.01M342 253h.01M19 227h.01M106 122h.01M381 68h.01M180 104h.01M221 168h.01M183 267h.01M54 132h.01M420 18h.01M349 2h.01M170 161h.01M361 51h.01M32 146h.01M235 85h.01M263 203h.01M158 301h.01'/%3E%3Cpath stroke='%23c4e7ff' stroke-linecap='round' stroke-width='1.4' opacity='.72' d='M318 231h.01M33 28h.01M116 214h.01M161 84h.01M179 1h.01M182 13h.01M159 4h.01M407 275h.01M23 45h.01M184 85h.01M420 183h.01M309 268h.01M293 63h.01M363 297h.01M102 145h.01M113 62h.01M95 138h.01M232 82h.01M54 0h.01M115 38h.01M304 274h.01M74 30h.01M188 230h.01M129 313h.01M145 64h.01M311 25h.01M282 18h.01M125 293h.01M94 150h.01'/%3E%3Cpath stroke='%23c4e7ff' stroke-linecap='round' stroke-width='2' opacity='.9' d='M184 248h.01M31 165h.01M224 281h.01M223 87h.01M206 279h.01M412 55h.01M211 80h.01'/%3E%3C/svg%3E");
+  --threads: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 560' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='a'%3E%3Cstop offset='0.0' stop-color='%23123882'/%3E%3Cstop offset='0.143' stop-color='%23396fc3'/%3E%3Cstop offset='0.286' stop-color='%238cc9ff'/%3E%3Cstop offset='0.429' stop-color='%23dbf4ff'/%3E%3Cstop offset='0.571' stop-color='%234a91f9'/%3E%3Cstop offset='0.714' stop-color='%232f65eb'/%3E%3Cstop offset='0.857' stop-color='%236baaff'/%3E%3Cstop offset='1.0' stop-color='%23448dff'/%3E%3C/linearGradient%3E%3ClinearGradient id='b'%3E%3Cstop offset='0.0' stop-color='%231f4793'/%3E%3Cstop offset='0.143' stop-color='%234a84cd'/%3E%3Cstop offset='0.286' stop-color='%23478fff'/%3E%3Cstop offset='0.429' stop-color='%236597ee'/%3E%3Cstop offset='0.571' stop-color='%23bbe4ff'/%3E%3Cstop offset='0.714' stop-color='%236db0fd'/%3E%3Cstop offset='0.857' stop-color='%23295bcc'/%3E%3Cstop offset='1.0' stop-color='%233f84ed'/%3E%3C/linearGradient%3E%3ClinearGradient id='c'%3E%3Cstop offset='0.0' stop-color='%232e58b0'/%3E%3Cstop offset='0.143' stop-color='%232a5083'/%3E%3Cstop offset='0.286' stop-color='%23699cdb'/%3E%3Cstop offset='0.429' stop-color='%2396dffe'/%3E%3Cstop offset='0.571' stop-color='%236896f2'/%3E%3Cstop offset='0.714' stop-color='%234592ea'/%3E%3Cstop offset='0.857' stop-color='%23e4f8ff'/%3E%3Cstop offset='1.0' stop-color='%23497eed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='none' stroke='url(%23a)' stroke-width='.53' opacity='.40'%3E%3Cpath d='M0 435C280 410 365 105 610 185 758 233 822 417 1080 35M0 440C280 418 365 117 613 189 761 235 822 399 1080 29M0 444C280 426 365 129 615 194 763 237 822 380 1080 24M0 449C280 434 365 141 618 198 766 239 822 362 1080 18M0 453C280 442 365 153 621 203 769 241 822 344 1080 12M0 458C280 450 365 164 624 207 772 242 822 325 1080 7M0 462C280 458 365 176 626 211 774 244 822 307 1080 1M0 467C280 465 365 188 629 216 777 246 822 288 1080 -5M0 471C280 472 365 200 632 220 780 248 822 270 1080 -10M0 476C280 479 365 211 635 224 783 249 822 252 1080 -16M0 480C280 486 365 223 637 228 785 251 822 233 1080 -22M0 485C280 492 365 234 640 232 788 252 822 215 1080 -27M0 489C280 499 365 246 643 236 791 254 822 197 1080 -33M0 494C280 504 365 257 646 239 794 255 822 178 1080 -39M0 498C280 510 365 268 648 243 796 256 822 160 1080 -44M0 503C280 515 365 279 651 246 799 257 822 142 1080 -50M0 508C280 520 365 290 654 250 802 258 822 123 1080 -56M0 512C280 524 365 301 656 253 804 259 822 105 1080 -61M0 517C280 529 365 312 659 257 807 260 822 86 1080 -67M0 521C280 532 365 322 662 260 810 260 822 68 1080 -73M0 526C280 536 365 333 665 263 813 261 822 50 1080 -78M0 530C280 539 365 343 667 266 815 261 822 31 1080 -84M0 535C280 542 365 354 670 269 818 262 822 13 1080 -90M0 539C280 545 365 364 673 272 821 262 822 -5 1080 -95M0 544C280 548 365 374 676 274 824 262 822 -24 1080 -101M0 548C280 550 365 384 678 277 826 262 822 -42 1080 -107M0 553C280 552 365 395 681 280 829 263 822 -61 1080 -112M0 557C280 554 365 405 684 282 832 263 822 -79 1080 -118M0 562C280 556 365 415 687 285 835 263 822 -97 1080 -124M0 566C280 558 365 425 689 287 837 263 822 -116 1080 -129M0 571C280 560 365 435 692 290 840 263 822 -134 1080 -135'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23a)' stroke-width='.85' opacity='.72' stroke-linecap='round' stroke-dasharray='.15 6'%3E%3Cpath d='M0 435C280 410 365 105 610 185 758 233 822 417 1080 35M0 441C280 422 365 122 614 191 762 236 822 391 1080 27M0 448C280 433 365 139 618 198 766 239 822 365 1080 19M0 454C280 444 365 156 622 204 770 241 822 338 1080 11M0 461C280 455 365 173 626 210 774 244 822 312 1080 3M0 467C280 466 365 190 630 216 778 246 822 286 1080 -5M0 474C280 476 365 206 633 222 781 249 822 260 1080 -14M0 480C280 486 365 223 637 228 785 251 822 233 1080 -22M0 487C280 495 365 239 641 233 789 253 822 207 1080 -30M0 493C280 504 365 255 645 239 793 255 822 181 1080 -38M0 500C280 511 365 271 649 244 797 256 822 155 1080 -46M0 506C280 518 365 287 653 249 801 258 822 128 1080 -54M0 513C280 525 365 302 657 254 805 259 822 102 1080 -62M0 519C280 531 365 318 661 258 809 260 822 76 1080 -70M0 526C280 536 365 333 665 263 813 261 822 50 1080 -78M0 532C280 541 365 348 669 267 817 261 822 23 1080 -86M0 539C280 545 365 363 672 271 820 262 822 -3 1080 -95M0 545C280 548 365 377 676 275 824 262 822 -29 1080 -103M0 552C280 552 365 392 680 279 828 263 822 -55 1080 -111M0 558C280 555 365 406 684 283 832 263 822 -82 1080 -119M0 565C280 557 365 421 688 286 836 263 822 -108 1080 -127M0 571C280 560 365 435 692 290 840 263 822 -134 1080 -135'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23a)' stroke-width='.38' opacity='.31'%3E%3Cpath d='M0 440C408 332 500 243 696 240 892 237 858 36 1120 29M0 462C408 311 500 260 696 238 892 215 858 24 1120 17M0 485C408 289 500 277 696 236 892 194 858 12 1120 5M0 507C408 268 500 295 696 233 892 172 858 0 1120 -6M0 530C408 246 500 312 696 231 892 150 858 -12 1120 -18M0 552C408 225 500 329 696 229 892 129 858 -25 1120 -30M0 575C408 203 500 346 696 227 892 107 858 -37 1120 -42M0 597C408 182 500 364 696 224 892 85 858 -49 1120 -53M0 620C408 160 500 381 696 222 892 64 858 -61 1120 -65M0 642C408 139 500 398 696 220 892 42 858 -73 1120 -77'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23b)' stroke-width='.62' opacity='.62'%3E%3Cpath d='M0 492C355 508 377 46 605 315 833 584 850 227 1100 45M0 493C355 504 377 53 609 310 841 568 850 224 1100 50M0 495C355 501 377 59 613 305 848 552 850 221 1100 56M0 496C355 497 377 66 616 301 856 536 850 217 1100 61M0 497C355 493 377 73 620 296 863 520 850 214 1100 67M0 499C355 490 377 79 624 291 871 504 850 211 1100 72M0 500C355 486 377 86 628 287 879 488 850 208 1100 77M0 502C355 483 377 92 632 282 886 472 850 205 1100 83M0 503C355 479 377 99 635 278 894 456 850 201 1100 88M0 504C355 475 377 106 639 273 901 441 850 198 1100 94M0 506C355 472 377 112 643 269 909 425 850 195 1100 99M0 507C355 468 377 119 647 265 917 410 850 192 1100 104M0 508C355 464 377 126 651 260 924 395 850 189 1100 110M0 510C355 461 377 132 654 256 932 380 850 185 1100 115M0 511C355 457 377 139 658 252 939 366 850 182 1100 121M0 512C355 453 377 146 662 248 947 351 850 179 1100 126M0 514C355 450 377 152 666 245 955 337 850 176 1100 131M0 515C355 446 377 159 670 241 962 323 850 173 1100 137M0 516C355 442 377 166 673 237 970 309 850 169 1100 142M0 518C355 439 377 172 677 234 977 296 850 166 1100 148M0 519C355 435 377 179 681 231 985 283 850 163 1100 153M0 521C355 432 377 185 685 228 993 270 850 160 1100 158M0 522C355 428 377 192 689 225 1000 257 850 157 1100 164M0 523C355 424 377 199 692 222 1008 245 850 153 1100 169M0 525C355 421 377 205 696 219 1015 233 850 150 1100 175M0 526C355 417 377 212 700 216 1023 221 850 147 1100 180M0 527C355 413 377 219 704 214 1031 210 850 144 1100 185M0 529C355 410 377 225 708 212 1038 198 850 141 1100 191M0 530C355 406 377 232 711 210 1046 187 850 137 1100 196M0 531C355 402 377 239 715 208 1053 177 850 134 1100 202M0 533C355 399 377 245 719 206 1061 166 850 131 1100 207M0 534C355 395 377 252 723 204 1069 156 850 128 1100 212M0 536C355 392 377 258 727 202 1076 146 850 125 1100 218M0 537C355 388 377 265 730 201 1084 137 850 121 1100 223M0 538C355 384 377 272 734 200 1091 127 850 118 1100 229M0 540C355 381 377 278 738 198 1099 118 850 115 1100 234M0 541C355 377 377 285 742 197 1107 109 850 112 1100 239M0 542C355 373 377 292 746 196 1114 101 850 109 1100 245M0 544C355 370 377 298 749 195 1122 92 850 105 1100 250M0 545C355 366 377 305 753 195 1129 84 850 102 1100 256M0 546C355 362 377 312 757 194 1137 76 850 99 1100 261M0 548C355 359 377 318 761 193 1145 68 850 96 1100 266M0 549C355 355 377 325 765 193 1152 60 850 93 1100 272M0 550C355 351 377 332 768 192 1160 53 850 89 1100 277M0 552C355 348 377 338 772 192 1167 45 850 86 1100 283M0 553C355 344 377 345 776 191 1175 38 850 83 1100 288M0 555C355 341 377 351 780 191 1183 31 850 80 1100 293M0 556C355 337 377 358 784 191 1190 23 850 77 1100 299M0 557C355 333 377 365 787 190 1198 16 850 73 1100 304M0 559C355 330 377 371 791 190 1205 9 850 70 1100 310M0 560C355 326 377 378 795 190 1213 2 850 67 1100 315'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23b)' stroke-width='1.25' opacity='.76' stroke-linecap='round' stroke-dasharray='.12 5.25'%3E%3Cpath d='M0 492C355 508 377 46 605 315 833 584 850 227 1100 45M0 493C355 504 377 53 609 310 841 567 850 224 1100 51M0 495C355 500 377 60 613 305 849 550 850 220 1100 56M0 496C355 497 377 67 617 300 857 534 850 217 1100 62M0 498C355 493 377 74 621 295 865 517 850 214 1100 68M0 499C355 489 377 81 625 290 873 500 850 210 1100 73M0 500C355 485 377 88 629 286 880 484 850 207 1100 79M0 502C355 481 377 94 633 281 888 467 850 204 1100 84M0 503C355 478 377 101 637 276 896 451 850 200 1100 90M0 505C355 474 377 108 641 272 904 435 850 197 1100 96M0 506C355 470 377 115 645 267 912 419 850 194 1100 101M0 508C355 466 377 122 649 263 920 403 850 190 1100 107M0 509C355 462 377 129 652 258 928 388 850 187 1100 112M0 510C355 459 377 136 656 254 936 372 850 184 1100 118M0 512C355 455 377 143 660 250 944 357 850 180 1100 124M0 513C355 451 377 150 664 246 952 342 850 177 1100 129M0 515C355 447 377 157 668 242 960 328 850 174 1100 135M0 516C355 444 377 164 672 238 968 313 850 170 1100 141M0 518C355 440 377 170 676 235 976 299 850 167 1100 146M0 519C355 436 377 177 680 231 983 285 850 164 1100 152M0 520C355 432 377 184 684 228 991 272 850 160 1100 158M0 522C355 428 377 191 688 225 999 259 850 157 1100 163M0 523C355 425 377 198 692 222 1007 246 850 154 1100 169M0 525C355 421 377 205 696 219 1015 233 850 150 1100 174M0 526C355 417 377 212 700 216 1023 221 850 147 1100 180M0 527C355 413 377 219 704 214 1031 209 850 144 1100 186M0 529C355 409 377 226 708 212 1039 197 850 140 1100 191M0 530C355 406 377 233 712 209 1047 186 850 137 1100 197M0 532C355 402 377 240 716 207 1055 175 850 134 1100 202M0 533C355 398 377 247 720 205 1063 164 850 130 1100 208M0 534C355 394 377 254 724 204 1070 154 850 127 1100 214M0 536C355 390 377 260 728 202 1078 144 850 124 1100 219M0 537C355 387 377 267 732 200 1086 134 850 120 1100 225M0 539C355 383 377 274 736 199 1094 124 850 117 1100 231M0 540C355 379 377 281 740 198 1102 115 850 114 1100 236M0 542C355 375 377 288 744 197 1110 105 850 110 1100 242M0 543C355 372 377 295 748 196 1118 97 850 107 1100 248M0 544C355 368 377 302 751 195 1126 88 850 104 1100 253M0 546C355 364 377 309 755 194 1134 79 850 100 1100 259M0 547C355 360 377 316 759 193 1142 71 850 97 1100 264M0 549C355 356 377 323 763 193 1150 63 850 94 1100 270M0 550C355 353 377 330 767 192 1158 55 850 90 1100 276M0 552C355 349 377 336 771 192 1166 47 850 87 1100 281M0 553C355 345 377 343 775 191 1173 39 850 84 1100 287M0 554C355 341 377 350 779 191 1181 32 850 80 1100 292M0 556C355 337 377 357 783 191 1189 24 850 77 1100 298M0 557C355 334 377 364 787 191 1197 17 850 74 1100 304M0 559C355 330 377 371 791 190 1205 9 850 70 1100 309M0 560C355 326 377 378 795 190 1213 2 850 67 1100 315'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23c)' stroke-width='.52' opacity='.47'%3E%3Cpath d='M0 538C283 559 430 170 634 262 791 332 886 562 1100 179M0 533C283 558 430 174 632 266 789 336 886 550 1100 172M0 529C283 556 430 177 629 269 786 340 886 537 1100 166M0 524C283 555 430 181 627 273 784 344 886 525 1100 159M0 520C283 553 430 184 625 277 782 349 886 513 1100 152M0 515C283 552 430 188 622 281 779 353 886 501 1100 146M0 511C283 550 430 191 620 284 777 357 886 488 1100 139M0 506C283 549 430 195 618 288 775 361 886 476 1100 132M0 501C283 547 430 198 616 292 773 365 886 464 1100 126M0 497C283 546 430 202 613 296 770 369 886 452 1100 119M0 492C283 544 430 205 611 299 768 374 886 439 1100 112M0 488C283 543 430 209 609 303 766 378 886 427 1100 106M0 483C283 541 430 212 606 307 763 382 886 415 1100 99M0 479C283 540 430 216 604 311 761 386 886 403 1100 92M0 474C283 539 430 220 602 314 759 390 886 390 1100 86M0 470C283 537 430 223 599 318 756 394 886 378 1100 79M0 465C283 536 430 227 597 322 754 398 886 366 1100 72M0 460C283 534 430 230 595 326 752 403 886 354 1100 66M0 456C283 533 430 234 592 329 749 407 886 341 1100 59M0 451C283 531 430 237 590 333 747 411 886 329 1100 52M0 447C283 530 430 241 588 337 745 415 886 317 1100 46M0 442C283 528 430 244 586 341 743 419 886 305 1100 39M0 438C283 527 430 248 583 344 740 423 886 292 1100 32M0 433C283 525 430 251 581 348 738 428 886 280 1100 26M0 428C283 524 430 255 579 352 736 432 886 268 1100 19M0 424C283 522 430 258 576 356 733 436 886 256 1100 12M0 419C283 521 430 262 574 359 731 440 886 243 1100 6M0 415C283 520 430 266 572 363 729 444 886 231 1100 -1M0 410C283 518 430 269 569 367 726 448 886 219 1100 -8M0 406C283 517 430 273 567 371 724 452 886 207 1100 -14M0 401C283 515 430 276 565 374 722 457 886 194 1100 -21M0 397C283 514 430 280 562 378 719 461 886 182 1100 -28M0 392C283 512 430 283 560 382 717 465 886 170 1100 -34M0 387C283 511 430 287 558 386 715 469 886 158 1100 -41M0 383C283 509 430 290 556 389 713 473 886 145 1100 -48M0 378C283 508 430 294 553 393 710 477 886 133 1100 -54M0 374C283 506 430 297 551 397 708 482 886 121 1100 -61M0 369C283 505 430 301 549 401 706 486 886 109 1100 -68M0 365C283 503 430 304 546 404 703 490 886 96 1100 -74M0 360C283 502 430 308 544 408 701 494 886 84 1100 -81'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23c)' stroke-width='1.17' opacity='.8' stroke-linecap='round' stroke-dasharray='.1 5.8'%3E%3Cpath d='M0 538C283 559 430 170 634 262 791 332 886 562 1100 179M0 534C283 558 430 173 632 265 789 335 886 552 1100 174M0 531C283 557 430 176 630 268 787 338 886 543 1100 169M0 527C283 556 430 178 629 271 786 342 886 533 1100 163M0 524C283 554 430 181 627 274 784 345 886 524 1100 158M0 520C283 553 430 184 625 277 782 348 886 514 1100 153M0 517C283 552 430 187 623 280 780 351 886 505 1100 148M0 513C283 551 430 189 621 282 778 355 886 495 1100 143M0 510C283 550 430 192 620 285 777 358 886 486 1100 137M0 506C283 549 430 195 618 288 775 361 886 476 1100 132M0 502C283 548 430 198 616 291 773 364 886 466 1100 127M0 499C283 546 430 200 614 294 771 368 886 457 1100 122M0 495C283 545 430 203 612 297 769 371 886 447 1100 117M0 492C283 544 430 206 611 300 768 374 886 438 1100 111M0 488C283 543 430 209 609 303 766 377 886 428 1100 106M0 485C283 542 430 211 607 306 764 381 886 419 1100 101M0 481C283 541 430 214 605 309 762 384 886 409 1100 96M0 477C283 540 430 217 603 312 760 387 886 399 1100 91M0 474C283 538 430 220 602 315 759 390 886 390 1100 85M0 470C283 537 430 222 600 317 757 394 886 380 1100 80M0 467C283 536 430 225 598 320 755 397 886 371 1100 75M0 463C283 535 430 228 596 323 753 400 886 361 1100 70M0 460C283 534 430 231 594 326 751 403 886 352 1100 65M0 456C283 533 430 233 593 329 750 407 886 342 1100 59M0 453C283 532 430 236 591 332 748 410 886 333 1100 54M0 449C283 530 430 239 589 335 746 413 886 323 1100 49M0 445C283 529 430 242 587 338 744 416 886 313 1100 44M0 442C283 528 430 245 585 341 742 419 886 304 1100 39M0 438C283 527 430 247 584 344 741 423 886 294 1100 33M0 435C283 526 430 250 582 347 739 426 886 285 1100 28M0 431C283 525 430 253 580 350 737 429 886 275 1100 23M0 428C283 524 430 256 578 353 735 432 886 266 1100 18M0 424C283 523 430 258 576 355 733 436 886 256 1100 13M0 421C283 521 430 261 575 358 732 439 886 247 1100 7M0 417C283 520 430 264 573 361 730 442 886 237 1100 2M0 413C283 519 430 267 571 364 728 445 886 227 1100 -3M0 410C283 518 430 269 569 367 726 449 886 218 1100 -8M0 406C283 517 430 272 567 370 724 452 886 208 1100 -13M0 403C283 516 430 275 566 373 723 455 886 199 1100 -19M0 399C283 515 430 278 564 376 721 458 886 189 1100 -24M0 396C283 513 430 280 562 379 719 462 886 180 1100 -29M0 392C283 512 430 283 560 382 717 465 886 170 1100 -34M0 388C283 511 430 286 558 385 715 468 886 160 1100 -39M0 385C283 510 430 289 557 388 714 471 886 151 1100 -45M0 381C283 509 430 291 555 390 712 475 886 141 1100 -50M0 378C283 508 430 294 553 393 710 478 886 132 1100 -55M0 374C283 507 430 297 551 396 708 481 886 122 1100 -60M0 371C283 505 430 300 549 399 706 484 886 113 1100 -65M0 367C283 504 430 302 548 402 705 488 886 103 1100 -71M0 364C283 503 430 305 546 405 703 491 886 94 1100 -76M0 360C283 502 430 308 544 408 701 494 886 84 1100 -81'/%3E%3C/g%3E%3Cg fill='none' stroke='url(%23a)' stroke-width='.46' opacity='.18'%3E%3Cpath d='M0 360C283 502 430 308 544 408 701 494 886 84 1100 -81M0 354C283 500 430 312 541 413 698 499 886 69 1100 -89M0 349C283 498 430 317 538 417 695 504 886 54 1100 -97M0 343C283 497 430 321 536 422 693 509 886 40 1100 -105M0 338C283 495 430 325 533 426 690 514 886 25 1100 -113M0 332C283 493 430 329 530 431 687 519 886 10 1100 -121M0 327C283 491 430 334 527 435 684 524 886 -5 1100 -129M0 321C283 490 430 338 525 440 682 529 886 -19 1100 -137M0 316C283 488 430 342 522 444 679 534 886 -34 1100 -145M0 310C283 486 430 346 519 449 676 539 886 -49 1100 -153M0 305C283 484 430 351 516 453 673 544 886 -64 1100 -161M0 299C283 483 430 355 513 458 670 549 886 -79 1100 -169'/%3E%3C/g%3E%3C/svg%3E");
+}
+</style>
+</head>
+<body>
+<div class="field" aria-hidden="true">
+  <span class="glow glow--deep"></span>
+  <span class="glow glow--warm"></span>
+  <span class="glow glow--light"></span>
+  <span class="glow glow--honey"></span>
+</div>
+<div class="keyline" aria-hidden="true"></div>
+
+<div class="sheet">
+  <header class="masthead">
+    <a class="brand" href="index.html">Father Allen</a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html#writing">Writing</a></li>
+        <li><a href="news/">Church News</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head" aria-labelledby="page-title">
+      <h1 id="page-title">About</h1>
+      <p class="standfirst">Father Kenneth Allen is a Catholic priest, spiritual director, and writer exploring the mandate for creativity and the vocation of the human person, rooted in Sacred Scripture.</p>
+    </section>
+
+    <section class="prose" aria-label="Background">
+      <p>His background is in sacred music and the arts.</p>
+      <p>He is incardinated in the Archdiocese of New Orleans and is currently on medical leave, recovering and writing.</p>
+      <a class="textlink" href="contact.html">Write to Father Allen</a>
+    </section>
+
+    <section class="band" id="subscribe" aria-labelledby="subscribe-title">
+      <div class="subscribe">
+        <h2 id="subscribe-title">Homilies and reflections, direct to your inbox.</h2>
+        <p>A spirituality of faith and flourishing, from Reflections on Substack.</p>
+        <form class="form" id="subscribe-form" action="https://frkennethallen.substack.com/subscribe" method="get" target="_blank" rel="noopener" novalidate>
+          <label for="subscribe-email">Email address</label>
+          <div class="form__row">
+            <input id="subscribe-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button class="button" type="submit">Subscribe</button>
+          </div>
+          <p class="form__status" id="subscribe-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">Father Allen</a>
+    <ul>
+      <li><a href="index.html#writing">Writing</a></li>
+      <li><a href="news/">Church News</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <small>&copy; 2026 Father Kenneth Allen</small>
+  </footer>
+</div>
+<script>
+(function () {
+  /* Subscribe form */
+  var form = document.getElementById('subscribe-form');
+  if (form) {
+    var input = document.getElementById('subscribe-email');
+    var status = document.getElementById('subscribe-status');
+    form.addEventListener('submit', function (e) {
+      if (!input.value || !input.checkValidity()) {
+        e.preventDefault();
+        status.textContent = 'Please enter a full email address, like name@example.com.';
+        input.focus();
+        return;
+      }
+      status.textContent = 'Opening Substack in a new tab to confirm your subscription.';
+    });
+  }
+
+  /* Copy the email address */
+  var copy = document.getElementById('copy-address');
+  if (copy) {
+    var address = document.getElementById('address');
+    copy.addEventListener('click', function () {
+      var text = address.textContent.trim();
+      function selectIt() {
+        var range = document.createRange();
+        range.selectNodeContents(address);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        copy.textContent = 'Selected. Press copy';
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { copy.textContent = 'Copied'; }, selectIt);
+      } else { selectIt(); }
+    });
+  }
+})();
+</script>
+</body>
+</html>
