@@ -1,6 +1,58 @@
 {
   "entries": [
     {
+      "id": "2026-12-23-evening",
+      "date": "2026-12-23",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Archbishop Andrés Carrascosa, apostolic nuncio to Portugal, confirmed to Portuguese Catholic radio Renascença that Pope Leo XIV will visit Portugal in 2027. Sources told The Pillar that June 10–14, 2027 have been selected so the pope can visit Fatima a month after the 110th anniversary of the apparitions and combine the trip with Santiago de Compostela in Spain during the 2027 Jacobean Holy Year. Neither trip has been officially announced by the Vatican.",
+          "links": [
+            {
+              "label": "The Pillar",
+              "url": "https://www.pillarcatholic.com/p/nuncio-pope-leo-will-visit-portugal"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop James Checchio of New Orleans published his Christmas message in The Clarion Herald, urging the faithful to celebrate the birth of Christ not on a single day but throughout the Christmas Octave and the full Christmas season through the Baptism of the Lord on January 10, 2027.",
+          "links": [
+            {
+              "label": "The Clarion Herald",
+              "url": "https://clarionherald.org/news/a-christmas-message-from-archbishop-checchio"
+            }
+          ]
+        },
+        {
+          "text": "The University of Notre Dame is using a $12 million Lilly Endowment grant to expand artificial intelligence education across all of its colleges, beyond computer science. The plan includes a hybrid AI Academy for faculty, course-redesign grants pairing instructors with trained student fellows, an AI support hub in Hesburgh Library, and a pilot of AI-assisted academic advising.",
+          "links": [
+            {
+              "label": "ETIH EdTech News",
+              "url": "https://www.edtechinnovationhub.com/news/notre-dame-to-redesign-courses-across-its-colleges-with-12-million-ai-grant"
+            }
+          ]
+        },
+        {
+          "text": "A new Institute for Family Studies survey of U.S. midterm voters reported by the National Catholic Register found that artificial intelligence now ranks alongside taxes and national security for Catholic voters. About two-thirds expressed caution, with 32 percent calling AI a big threat and 34 percent calling it concerning, while 35 percent viewed it positively or with curiosity, including 24 percent who called it intriguing and 11 percent exciting.",
+          "links": [
+            {
+              "label": "National Catholic Register",
+              "url": "https://www.ncregister.com/commentaries/ifs-midterm-elections-and-ai-survey"
+            }
+          ]
+        },
+        {
+          "text": "In his first Christmas interview as Papal Almoner, Archbishop Luis Marín de San Martín, Prefect of the Dicastery for the Service of Charity, urged Christians to make room for the poor and offer a concrete, coordinated response to people in difficulty, recalling his October visit to Ukraine and the generosity of Rome's homeless.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-papal-almoner-archbishop-marin-san-martin-interview.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-afternoon",
       "date": "2026-12-23",
       "edition": "Afternoon",
