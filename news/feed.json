@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-25-afternoon",
+      "date": "2026-12-25",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Archbishop James Checchio celebrated his first Christmas Day Mass as sole Archbishop of New Orleans at St. Augustine Catholic Church in Treme before dozens of parishioners. Reflecting on his leadership since succeeding Archbishop Gregory Aymond in February, he noted that archdiocesan financial challenges remain following the bankruptcy settlement with abuse survivors, praised the resilience of local Catholics, and said he is recovering well from surgery last week.",
+          "links": [
+            {
+              "label": "WDSU",
+              "url": "https://www.wdsu.com/article/new-orleans-catholics-st-augustine-church-for-christmas-mass/74794354"
+            }
+          ]
+        },
+        {
+          "text": "In northern Nigeria, Catholic Bishop Matthew Hassan Kukah of the Diocese of Sokoto secured the Christmas Day release of 11 inmates from the Sokoto State Correctional Centre by paying their court-imposed fines during his annual Christmas prison visit. He urged the freed inmates to treat their release as a chance for repentance and a fresh start for the sake of their families.",
+          "links": [
+            {
+              "label": "The Punch",
+              "url": "https://punchng.com/christmas-kukah-secures-freedom-for-11-sokoto-inmates/"
+            }
+          ]
+        },
+        {
+          "text": "Bishop Peter Remigius, Bishop Emeritus of Kottar in Tamil Nadu, India, died on Christmas Day at age 87 at St. John's Medical College Hospital in Bangalore, the Conference of Catholic Bishops of India announced. Ordained a priest in 1966, he led the Diocese of Kumbakonam from 1990 to 2007 and his home Diocese of Kottar from 2007 until retiring in 2017, and served as president of the Tamil Nadu Bishops' Council from 2013 to 2016.",
+          "links": [
+            {
+              "label": "Catholic Connect (CCBI)",
+              "url": "https://www.catholicconnect.in/news/bp-peter-remigius-bishop-emeritus-of-kottar-passes-away"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-morning",
       "date": "2026-12-25",
       "edition": "Morning",
