@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-24-evening",
+      "date": "2026-12-24",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Pope Leo XIV celebrated Christmas Mass during the Night in St. Peter's Basilica before roughly 6,000 people, after stepping outside to greet thousands gathered in St. Peter's Square. Reflecting in his homily on the ancient Christmas Proclamation and the prophet Isaiah's world of wars and instability, he reminded the faithful that we are no longer alone and that with God's help we can untangle the threads of present circumstances into strands of hope.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html"
+            }
+          ]
+        },
+        {
+          "text": "In Bethlehem, thousands gathered in Manger Square on Christmas Eve to welcome Latin Patriarch Cardinal Pierbattista Pizzaballa at the head of the traditional procession from Jerusalem, accompanied by uniformed scouts and bagpipes beneath a decorated Christmas tree. During Midnight Mass at St. Catherine's Church next to the Church of the Nativity, Pizzaballa remembered displaced families in Gaza still living in tents and urged Christians in the Holy Land not to give up hope or abandon their homeland.",
+          "links": [
+            {
+              "label": "dpa international",
+              "url": "https://dpa-international.com/politics/urn:newsml:dpa.com:20090101:261225-930-198348/"
+            }
+          ]
+        },
+        {
+          "text": "Marking his first Christmas leading the Archdiocese of New Orleans, Archbishop James Checchio shared Christmas Eve greetings across local radio and television, praising the resilience of Southeast Louisiana communities. He highlighted the 300th anniversary of the dedication of St. Louis Church as both an opportunity to embrace local Catholic history and a call to live out the Church's mission.",
+          "links": [
+            {
+              "label": "WWL Radio",
+              "url": "https://www.audacy.com/wwl/news/local/reflection-is-crucial-this-holiday-season"
+            },
+            {
+              "label": "WGNO",
+              "url": "https://wgno.com/home-for-the-holidays/a-christmas-blessing-from-archbishop-of-new-orleans-james-checchio/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-afternoon",
       "date": "2026-12-24",
       "edition": "Afternoon",
