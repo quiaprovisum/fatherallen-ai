@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-25-morning",
+      "date": "2026-12-25",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "From the central loggia of St. Peter's Basilica on Christmas Day, Pope Leo XIV delivered his Urbi et Orbi message and blessing, greeting the world in 10 languages including Chinese, Arabic, Polish, and Latin. Quoting St. Augustine, he urged an awakening of conscience from the slumber of reason and responsibility amid rapid technological change and global conflict. He prayed for suffering children in Ukraine, Gaza, and Sudan, condemned grave violations of international humanitarian law, lamented children denied the right to be born, and gave thanks for priests, caregivers, and peacemakers who trust in the power of law rather than the law of power.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+            },
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/on-christmas-day-pope-leo-xiv-says-birth-of-jesus-is-a-wake-up-call-for-humanity-amid-ai-threats/"
+            }
+          ]
+        },
+        {
+          "text": "Earlier at Christmas Day Mass in St. Peter's Basilica, Pope Leo XIV addressed the challenges posed by artificial intelligence and other technological advancements in his homily. Grounding technology in the Incarnation, he said the Christ Child reminds an efficiency-driven culture that a human face remains at the center of history, and challenged scientific and technological progress to keep the human person as the criterion of its own development.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-evening",
       "date": "2026-12-24",
       "edition": "Evening",
