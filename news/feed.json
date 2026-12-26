@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-26-morning",
+      "date": "2026-12-26",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Praying the Angelus in St. Peter's Square on the feast of St. Stephen, Pope Leo XIV prayed for courage and perseverance for Christians living the Gospel amid persecution and hostility, asking that believers everywhere become artisans of peace, dialogue, and reconciliation. Reflecting on the first martyr's witness, he lamented how often peace is called for while war is preferred, and said St. Stephen's life and death show that God brings good out of evil and that Jesus, not death, has the last word.",
+          "links": [
+            {
+              "label": "Vatican News (Persecution prayer)",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-prays-christians-facing-persecution.html"
+            },
+            {
+              "label": "Vatican News (St. Stephen reflection)",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV sent a condolence telegram on Saturday to Archbishop Nelson Perez of Philadelphia mourning Cardinal Justin Rigali, who died on Christmas Day in St. Louis at age 91, giving thanks for his years of service to the Church and imparting his Apostolic Blessing. Vatican News noted that Cardinal Rigali's episcopal motto was Verbum caro factum est (The Word became flesh), proclaimed in the Christmas Day Gospel on the day he died, while Archbishop Perez remembered him as a man of the Church and a man of God rooted in Eucharistic devotion and Archbishop Emeritus Charles Chaput called him a truly special man.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html"
+            }
+          ]
+        },
+        {
+          "text": "A Los Angeles Times report published Dec. 26 examines how California Catholics and civic groups are engaging Pope Leo XIV's May artificial intelligence encyclical, Magnifica Humanitas, through parish reading circles and community discussions. Alongside parishioners cautious about AI in schools and daily life, the report profiles Fr. Brendan McGuire of the Diocese of San Jose, a former Silicon Valley tech executive who urges priests and laity to understand AI and use the encyclical as a practical framework for engineers, executives, and families focused on human dignity and social justice.",
+          "links": [
+            {
+              "label": "The Columbian (Los Angeles Times)",
+              "url": "https://www.columbian.com/news/2026/dec/26/catholics-reckon-with-leos-call-to-resist-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-early-morning",
       "date": "2026-12-26",
       "edition": "Early Morning",
