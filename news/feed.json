@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-26-early-morning",
+      "date": "2026-12-26",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Cardinal Justin Rigali, Archbishop Emeritus of Philadelphia and former Archbishop of St. Louis, died on Christmas Day at age 91, Catholic journalists JD Flynn and Rocco Palmo reported. Ordained for the Archdiocese of Los Angeles in 1961, Rigali served in the Vatican as president of the Pontifical Ecclesiastical Academy, secretary of the Congregation for Bishops, and secretary of the College of Cardinals before leading St. Louis from 1994 to 2003 and Philadelphia from 2003 until his retirement in 2011. Created a cardinal by Pope St. John Paul II in 2003, he took part in the 2005 and 2013 conclaves.",
+          "links": [
+            {
+              "label": "JD Flynn (X)",
+              "url": "https://x.com/jdflynn/status/2136654694307201156"
+            },
+            {
+              "label": "Rocco Palmo (X)",
+              "url": "https://x.com/roccopalmo/status/2136611144601096552"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-evening",
       "date": "2026-12-25",
       "edition": "Evening",
