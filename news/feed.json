@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-25-evening",
+      "date": "2026-12-25",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "The Maldives Ministry of Islamic Affairs ordered police, immigration, and customs officers to halt Christmas celebrations nationwide, prohibiting Christmas trees, Santa costumes, non-Islamic religious symbols, and non-Islamic worship. On Christmas Day, former Islamic Affairs Minister Mohamed Shaheem Ali Saeed distanced himself from the circular and urged an investigation over potential harm to tourism, while tourism leader Hussain Afeef said none of his 120 resorts canceled holiday celebrations.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith"
+            }
+          ]
+        },
+        {
+          "text": "Celebrating Christmas Day Mass in Bkerke before Lebanese President Joseph Aoun and state officials, Maronite Catholic Patriarch Cardinal Bechara Boutros al-Rai warned Hezbollah supporters against harmful demonstrations, attacks on the army, and undermining state authority. Calling for a peace that preserves national sovereignty, he urged that all weapons be placed exclusively under legitimate state institutions and that Lebanon's army serve as the sole armed force for all citizens.",
+          "links": [
+            {
+              "label": "Daily Beirut",
+              "url": "https://dailybeirut.com/en/lebanon-news/rai-to-hezbollah-attacking-the-state-is-forbidden-sovereignty-requires-loyalty-t/"
+            },
+            {
+              "label": "MTV Lebanon",
+              "url": "https://www.mtv.com.lb/en/news/1771237"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-afternoon",
       "date": "2026-12-25",
       "edition": "Afternoon",
