@@ -1,6 +1,49 @@
 {
   "entries": [
     {
+      "id": "2026-12-26-afternoon",
+      "date": "2026-12-26",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Apostolic Nuncio to Ukraine Archbishop Visvaldas Kulbokas told Vatican News on Saturday that ballistic missiles struck Kyiv just an hour after the 48-hour Christmas ceasefire ended, leaving half the capital without water, damaging a five-story residential building, killing at least one person, and injuring about ten. Kulbokas, who spent Christmas Eve with Latin-rite Catholics and Christmas Day with Greek Catholics in Zaporizhzhia—where a Russian drone strike also killed one man and injured six—said they prayed at Mass for the dead and for the millions left without electricity, heat, or water.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html"
+            }
+          ]
+        },
+        {
+          "text": "After heavy rains triggered floods and landslides in Kinshasa this week that left at least 115 people dead and many missing, Cardinal Fridolin Ambongo of Kinshasa told Vatican News on Saturday that to govern is to foresee and anticipate. While acknowledging El Nino and climate factors, the president of Africa's bishops' symposium pointed to structural failures and unplanned urbanization behind what has become an annual rainy-season tragedy, urging Congolese authorities to take responsibility for prevention.",
+          "links": [
+            {
+              "label": "Vatican News (French)",
+              "url": "https://www.vaticannews.va/fr/eglise/news/2026-12/cardinal-ambongo-gouverner-c-est-prevoir-gouverner-c-est-a.html"
+            }
+          ]
+        },
+        {
+          "text": "Catholics in Marawi, Philippines, celebrated Christmas in their new St. Thomas of Villanova pro-cathedral nearly a decade after Islamist militants devastated St. Mary's Cathedral during the 2017 siege. The Catholic Herald reported that the pro-cathedral was among the 2026 projects supported by Aid to the Church in Need.",
+          "links": [
+            {
+              "label": "The Catholic Herald",
+              "url": "https://thecatholicherald.com/article/marawi-catholics-celebrate-christmas-in-new-pro-cathedral-after-islamists-devastated-their-church"
+            }
+          ]
+        },
+        {
+          "text": "The Archdiocese of Los Angeles said it is in communication with Monsignor John Barry, pastor of American Martyrs Catholic Church in Manhattan Beach, after a seven-minute AI-generated video played during his Christmas Eve homily drew widespread criticism online. The clip—in which the priest jokingly asked God GPT for an epic Christmas production—was meant, Barry said, to bring more laughter and less sadness, but renewed debate over the boundaries of artificial intelligence in liturgy as Pope Leo XIV urged an awakening of consciences on AI in his Christmas messages.",
+          "links": [
+            {
+              "label": "NBC Boston (NBC Los Angeles)",
+              "url": "https://www.nbcboston.com/news/national-international/ai-christmas-eve-catholic-church-manhattan-beach/4068737/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-morning",
       "date": "2026-12-26",
       "edition": "Morning",
