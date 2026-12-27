@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-27-afternoon",
+      "date": "2026-12-27",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "A new Magnifica Humanitas Institute, named for Pope Leo XIV's encyclical on artificial intelligence, is taking shape in South Bend, Indiana. Theologian Charles Camosy announced it on Dec. 23. Its preliminary website says it will partner with the University of Notre Dame, Holy Cross College, and the Franciscan Alliance School of Medicine, advocate for Pope Leo's vision of human dignity, and focus on work, caregiving, education, and AI risk.",
+          "links": [
+            {
+              "label": "Magnifica Humanitas Institute",
+              "url": "https://www.magnificahumanitasinstitute.com/"
+            },
+            {
+              "label": "Imago Project (Alejandro Bermudez)",
+              "url": "https://imagoproject.substack.com/p/the-magnifica-humanitas-institutes"
+            }
+          ]
+        },
+        {
+          "text": "In New York City, a man smashed the figure of the Christ Child from the Nativity scene outside the Church of St. Anthony of Padua in SoHo around 2 a.m. on Christmas Day, then carried it away. Pastor Father Michael Corcione said the man seemed troubled and may have needed help, and the parish has posted a sign asking the public for help finding the statue.",
+          "links": [
+            {
+              "label": "New York Post",
+              "url": "https://nypost.com/2026/12/27/us-news/grinch-smashes-baby-jesus-from-nyc-church-nativity-scene-in-christmas-day-vandalism/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-morning",
       "date": "2026-12-27",
       "edition": "Morning",
