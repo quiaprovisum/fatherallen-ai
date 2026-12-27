@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-27-morning",
+      "date": "2026-12-27",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the Sunday Angelus on the Feast of the Holy Family, Pope Leo XIV called homes privileged places of God's presence and urged adults to offer young people reliable, solid models of Gospel life. After the prayer he asked the faithful to pray for the young people gathering from December 28 for the 49th Taizé European Youth Meeting in Łódź, Poland.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html"
+            },
+            {
+              "label": "Vatican.va (Angelus text)",
+              "url": "http://www.vatican.va/content/leo-xiv/en/angelus/2026/documents/20261227-angelus.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-early-morning",
       "date": "2026-12-27",
       "edition": "Early Morning",
