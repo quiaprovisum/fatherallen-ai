@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-27-early-morning",
+      "date": "2026-12-27",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "The Solemn Funeral Mass for Cardinal Justin Rigali, archbishop emeritus of Philadelphia, who died on Christmas Day at 91, will be celebrated on Wednesday, December 30, at 2 p.m. Eastern at the Cathedral Basilica of Saints Peter and Paul in Philadelphia. Archbishop Nelson Perez will be the principal celebrant and Cardinal Timothy Dolan will preach. Public visitation follows a 9 a.m. reception of the body, and the cardinal will be buried in the cathedral crypt beneath the main altar. The archdiocese will livestream the day.",
+          "links": [
+            {
+              "label": "Archdiocese of Philadelphia",
+              "url": "https://catholicchurchofphila.org/press-releases/most-reverend-nelson-j-perez-to-celebrate-solemn-funeral-mass-for-cardinal-justin-francis-rigali-archbishop-emeritus-of-philadelphia-rigali/"
+            }
+          ]
+        },
+        {
+          "text": "The Mail on Sunday reports that plans are being drawn up for Pope Leo XIV to make a state visit to the United Kingdom in the second half of 2027, after an informal approach from Buckingham Palace. It would be the first papal trip to Britain since Benedict XVI in 2010. The palace declined to confirm the report, and Church sources in the UK said no formal invitation has been issued.",
+          "links": [
+            {
+              "label": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-evening",
       "date": "2026-12-26",
       "edition": "Evening",
