@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-26-evening",
+      "date": "2026-12-26",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Mobs attacked Christians celebrating Christmas in India's West Bengal state, EWTN News reported. On Christmas Day, masked men with iron rods and bamboo sticks stormed a house church in Dainhat while about 25 people prayed, injuring Pastor Nitai Pandit, who was hospitalized; he said police did not formally accept his complaint. Christian groups reported attacks on churches in Kakdwip and Chandrakona the same day and threats against house churches in several districts, and an advocacy group counts more than 50 attacks on Christians in the state since May.",
+          "links": [
+            {
+              "label": "National Catholic Register / EWTN News",
+              "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi"
+            }
+          ]
+        },
+        {
+          "text": "The Maldives Ministry of Islamic Affairs said on Dec. 26 that its Dec. 21 circular banning Christmas celebrations was issued during a ministerial transition without the required approval and that it has opened an internal review, though the statement does not say the order was withdrawn. The Tourism Ministry told resorts to continue Christmas and New Year celebrations as usual, EWTN News reported.",
+          "links": [
+            {
+              "label": "National Catholic Register / EWTN News",
+              "url": "https://www.ncregister.com/cna/ewtn-news-maldives-christmas-ban-followup-xxvi"
+            }
+          ]
+        },
+        {
+          "text": "In his Christmas Day homily in Johannesburg, Cardinal Stephen Brislin called for prayer for children suffering from war, abuse, trafficking, neglect, and abortion, describing what he called a war on children and echoing Pope Leo XIV's Urbi et Orbi appeal. The archdiocese is lighting candles and praying for child victims of violence and exploitation for three days after Christmas, Vatican News reported.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-afternoon",
       "date": "2026-12-26",
       "edition": "Afternoon",
