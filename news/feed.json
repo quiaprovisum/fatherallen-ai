@@ -1,6 +1,44 @@
 {
   "entries": [
     {
+      "id": "2026-12-28-early-morning",
+      "date": "2026-12-28",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Cardinal Michael Czerny, prefect of the Dicastery for Promoting Integral Human Development, told Nikkei that Anthropic is making a big mistake by not ruling out that AI could have consciousness or personhood, and stressed that how people approach AI matters far more. In May he said the Vatican's challenge is to humanize AI and use it responsibly rather than flee it, and that it has an open dialogue with Anthropic.",
+          "links": [
+            {
+              "label": "Nikkei",
+              "url": "https://www.nikkei.com/article/DGXZQOUF09B7A0Z01C26A2000000/"
+            },
+            {
+              "label": "Quotidiano Nazionale (May 2026)",
+              "url": "https://www.quotidiano.net/esteri/il-cardinale-czerny-dialogo-aperto-con-le-big-tech-sullia-v5bj3oqs"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Salvatore Cordileone of San Francisco told AdVaticanum that the Novus Ordo is not defective in itself but lends itself to more frequent and serious liturgical abuses than the 1962 Missal. He urged recovering silence in church, said the two forms of the Roman Rite can enrich each other, and said priests must obey their bishops where TLM restrictions apply.",
+          "links": [
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/en/2026/12/27/cordileone-the-novus-ordo-lends-itself-more-to-liturgical-abuses-but-is-not-defective-in-itself/"
+            }
+          ]
+        },
+        {
+          "text": "About 9,000 young people from across Europe have gathered in Lodz, Poland, for the 49th Taize European Youth Meeting, five days of prayer, dialogue and fraternity with a special focus on peace.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/taize-european-youth-meeting-starts-lodz-poland-peace.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-evening",
       "date": "2026-12-27",
       "edition": "Evening",
