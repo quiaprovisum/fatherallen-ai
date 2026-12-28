@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-27-evening",
+      "date": "2026-12-27",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Bishops from all 27 Catholic dioceses in Vietnam met Communist Party leader and President To Lam in Hanoi on Dec. 22, described as the first direct meeting of its kind. To Lam said Vietnam had invited Pope Leo XIV to visit and received a reply; UCA News reported the pope wants to visit soon. A revised religion law taking effect Jan. 1 brings online worship under state notification or approval for the first time.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control"
+            }
+          ]
+        },
+        {
+          "text": "The faces of Mary and the Child Jesus were torn off a statue outside Notre-Dame de la Mer church in La Seyne-sur-Mer, in southern France, the day after Christmas. The Var prefect called it an anti-religious act and spoke with Bishop François Touvet of Fréjus-Toulon; police are investigating.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/faces-of-mary-and-jesus-torn-off-statue-outside-church-in-france"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV has a dog: Max, a white chow chow puppy given to him in Peru after his November visit, Italian broadcaster Tg5 reported. The puppy lives in the papal apartment and also roams the papal villas at Castel Gandolfo.",
+          "links": [
+            {
+              "label": "ANSA",
+              "url": "https://www.ansa.it/vaticano/notizie/2026/12/27/un-cane-in-dono-a-leone-arriva-max-nellappartamento-del-papa_f04d7baa-c803-461f-bf82-14b015d6f688.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-27-afternoon",
       "date": "2026-12-27",
       "edition": "Afternoon",
