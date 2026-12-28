@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-28-morning",
+      "date": "2026-12-28",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "After a U.S. strike overnight on a military facility and naval shipyard in the port of Havana, Vatican spokesman Matteo Bruni said Pope Leo XIV is following the situation in Cuba closely. The Pope has made no fuller statement yet. Cuban President Miguel Díaz-Canel called the attack unjustified and said one person was injured. Back in February, Pope Leo had urged Cuba and the United States toward sincere dialogue to avoid violence.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/world/news/2026-12/us-military-attack-targets-shipyard-havana-cuba.html"
+            },
+            {
+              "label": "RPP / EFE",
+              "url": "https://rpp.pe/mundo/actualidad/papa-leon-xiv-sigue-de-cerca-la-situacion-en-cuba-tras-el-ataque-militar-de-ee-uu-noticia-1724663"
+            }
+          ]
+        },
+        {
+          "text": "The John Paul II Vatican Foundation named the Blessed Fr. Michał Sopoćko Hospice in Vilnius, Lithuania's first palliative care center, founded and run by Sr. Michaela Rak, as the recipient of the 2026 St. John Paul II Vatican Award. Pope Leo XIV wishes to present the award personally at the Apostolic Palace in 2027.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ohn-paul-ii-vatican-foundation-honors-vilnius-hospice-for-its.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-early-morning",
       "date": "2026-12-28",
       "edition": "Early Morning",
