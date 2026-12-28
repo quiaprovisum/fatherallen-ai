@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-28-afternoon",
+      "date": "2026-12-28",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "The Catholic bishops of Cuba and the United States issued statements on December 28 after a U.S. military strike on facilities at the Port of Havana. The Cuban bishops asked the leaders of both countries to place the welfare of the Cuban people above all other considerations and recalled Pope Leo XIV's appeal to avoid violence. The USCCB urged President Trump and Cuban leaders to pursue diplomatic engagement and address the humanitarian needs of the most vulnerable.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/cuba-united-states-bishops-appeal-peace-after-us-strike.html"
+            }
+          ]
+        },
+        {
+          "text": "In a December 24 interview with kath.net, Cardinal Gerhard Müller said the leaders of the Society of St. Pius X committed a schismatic act by consecrating bishops against the Pope, but that celebration of the 1962 Roman Missal is a separate question of liturgical form, not a dogmatic problem. He also objected to calling it the \"old\" or \"traditional\" Mass, saying every Mass makes Christ's saving mystery present now.",
+          "links": [
+            {
+              "label": "AdVaticanum",
+              "url": "https://advaticanum.com/article/cardinal-muller-criticises-sspx-leadership-for-frivolous-arrogance"
+            },
+            {
+              "label": "Rorate Caeli (kath.net translation)",
+              "url": "https://rorate-caeli.blogspot.com/2026/12/cardinal-muller-speaking-of-old-or.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-morning",
       "date": "2026-12-28",
       "edition": "Morning",
