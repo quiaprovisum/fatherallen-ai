@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-29-morning",
+      "date": "2026-12-29",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV sent a telegram of condolence to the brothers of Cardinal Julián Herranz Casado, who died in Rome on December 29 at 96, praising his long service in canon law as secretary and then president of the Pontifical Council for Legislative Texts. The Pope will preside at his funeral Mass in St. Peter's Basilica on Wednesday, December 30.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-telegram-condolences-death-cardinal-herranz.html"
+            }
+          ]
+        },
+        {
+          "text": "Catholics in Indonesia criticized government officials who gave political speeches at Christmas Eve Masses. In Jakarta, an aide to the religious affairs minister spoke for about 20 minutes before the final blessing urging support for the government, and some worshippers reportedly walked out; Amnesty International Indonesia called the practice a form of soft intimidation.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/asia-pacific/indonesian-catholics-christmas-mass-is-no-place-for-political-speeches"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-early-morning",
       "date": "2026-12-29",
       "edition": "Early Morning",
