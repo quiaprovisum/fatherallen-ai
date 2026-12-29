@@ -1,6 +1,22 @@
 {
   "entries": [
     {
+      "id": "2026-12-28-evening",
+      "date": "2026-12-28",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "At least 34 Christians have been found beheaded in Niassa province in northern Mozambique after jihadists attacked a church during prayer on Dec. 20, killed two people in front of the congregation, and took about 50 men. Archbishop-designate António Juliasse of Beira, apostolic administrator of Pemba, described the attack in a Dec. 27 homily, and Bishop Atanásio Canira of Lichinga condemned the killings and urged authorities to protect the population. Aid to the Church in Need reported the deaths on Dec. 28; the fate of the other men is unknown.",
+          "links": [
+            {
+              "label": "National Catholic Register (EWTN News)",
+              "url": "https://www.ncregister.com/cna/34-kidnapped-christians-found-beheaded-in-mozambique"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-afternoon",
       "date": "2026-12-28",
       "edition": "Afternoon",
