@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-29-early-morning",
+      "date": "2026-12-29",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Cardinal Julián Herranz, the Spanish Opus Dei canonist who led the Pontifical Council for Legislative Texts from 1994 to 2007 and chaired the cardinals' commission that investigated the Vatileaks case, died in Rome on December 29 at age 96. He worked on the 1983 Code of Canon Law and served at the Second Vatican Council as an expert.",
+          "links": [
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/2026/12/29/muere-a-los-96-anos-el-cardenal-julian-herranz-maxima-autoridad-juridica-del-vaticano-con-juan-pablo-ii-y-benedicto-xvi/"
+            },
+            {
+              "label": "Pontifical University of the Holy Cross",
+              "url": "https://www.unisantacroce.it/article/in-memoriam-cardinale-julian-herranz"
+            }
+          ]
+        },
+        {
+          "text": "A WeChat mini-program under development for local authorities in Wuhan, China, would require priests and other religious ministers to check in daily by GPS, report personal travel, and submit attendee lists for services, according to the surveillance-research blog NetAskari. Two local religious-affairs officials told Radio Free Asia they knew nothing of the initiative, and it is unclear whether it will launch.",
+          "links": [
+            {
+              "label": "InfoVaticana",
+              "url": "https://infovaticana.com/2026/12/29/wuhan-aplicacion-wechat-vigilar-culto-gps/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-28-evening",
       "date": "2026-12-28",
       "edition": "Evening",
