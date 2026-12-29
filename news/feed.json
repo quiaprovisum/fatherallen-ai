@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-29-afternoon",
+      "date": "2026-12-29",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Cuba severed diplomatic ties with the United States after a Dec. 28 U.S. strike on Havana's port. Caritas Cuba said its staff were safe, soup kitchens for seniors remain open, and it had heard of no harm to communities. The Mexican and Argentine bishops' conferences joined the Cuban bishops in urging dialogue and restraint, citing Pope Leo XIV's earlier appeal.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/caritas-cuba-continues-outreach-after-us-strike-mexican-bishops-pax-christi-echo-popes-appeals-for-peace/"
+            }
+          ]
+        },
+        {
+          "text": "Archbishop Inácio Saúre of Nampula, president of Mozambique's bishops' conference, told Vatican News that persecution of Christians in the north is now evident after the Dec. 20 attack in Nipepe district. He is bringing food and clothing with diocesan Caritas to about 1,000 displaced people sheltering in Nampula.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/mozambique-arzobispo-persecucion-cristianos-aumento-entrevista.html"
+            }
+          ]
+        },
+        {
+          "text": "Moral theologian Charles Camosy, a lay member of the USCCB task force on human dignity in the age of artificial intelligence, will join the faculty of Holy Cross College at Notre Dame, Indiana. He will help lead the college's $4.73 million Lilly Endowment grant on formation in the age of AI, inspired by Pope Leo XIV's encyclical Magnifica Humanitas.",
+          "links": [
+            {
+              "label": "Holy Cross College",
+              "url": "https://www.hcc-nd.edu/leading-theologian-charles-camosy-to-join-holy-cross-college-faculty/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-morning",
       "date": "2026-12-29",
       "edition": "Morning",
