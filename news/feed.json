@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-29-evening",
+      "date": "2026-12-29",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Hours after the Dec. 28 U.S. strikes on Havana, Miami Archbishop Thomas Wenski entrusted Cuba to Our Lady of Charity in a homily at her national shrine in Miami, crying \"No more bloodshed! No more mourning!\" and urging leaders to put the needs of the Cuban people first. His archdiocese is home to about 1.2 million Cubans.",
+          "links": [
+            {
+              "label": "OSV News",
+              "url": "https://www.osvnews.com/archbishop-wenski-we-place-the-destiny-of-cuba-under-our-lady-of-charity/"
+            }
+          ]
+        },
+        {
+          "text": "New York police arrested a 45-year-old man on Dec. 28 for stealing and smashing the Baby Jesus statue from the Nativity scene outside St. Anthony of Padua Church in Manhattan on Christmas morning. A parish priest said he believed the man needed help, while the Catholic League asked police to treat a separate Nativity theft in the city as a hate crime.",
+          "links": [
+            {
+              "label": "Catholic Herald",
+              "url": "https://thecatholicherald.com/article/two-nyc-nativity-scenes-vandalised-over-christmas-with-one-charged"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-afternoon",
       "date": "2026-12-29",
       "edition": "Afternoon",
