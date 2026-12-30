@@ -1,6 +1,39 @@
 {
   "entries": [
     {
+      "id": "2026-12-30-afternoon",
+      "date": "2026-12-30",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Fides News Agency's annual report, published December 30, counts 21 Catholic missionaries and pastoral workers killed in 2026: one bishop, nine priests, one religious sister and ten laypeople. That is up from 17 in 2025 and 13 in 2024. Africa had the most deaths with nine, followed by the Americas with six and Asia with four.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/fides-21-missionaries-killed-in-2026.html"
+            }
+          ]
+        },
+        {
+          "text": "Cardinal Felipe Arizmendi Esquivel, bishop emeritus of San Cristóbal de Las Casas in Mexico, died December 29, the Mexican bishops' conference announced, recalling his closeness to indigenous peoples. Pope Leo XIV sent a telegram of condolence and remembered him on December 30 while presiding at the funeral of Cardinal Julián Herranz in St. Peter's Basilica.",
+          "links": [
+            {
+              "label": "Vatican News (Spanish)",
+              "url": "https://www.vaticannews.va/es/iglesia/news/2026-12/fallece-en-mexico-el-cardenal-felipe-arismendi-esquivel.html"
+            },
+            {
+              "label": "Vatican News on X",
+              "url": "https://x.com/VaticanNews/status/2138298061944496476"
+            },
+            {
+              "label": "OSV News on X",
+              "url": "https://x.com/OSVNews/status/2138370835744239753"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-morning",
       "date": "2026-12-30",
       "edition": "Morning",
