@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-30-early-morning",
+      "date": "2026-12-30",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "At the last General Audience of 2026 on December 30, Pope Leo XIV continued his catechesis on the Second Vatican Council with the decree Presbyterorum Ordinis on the ministry and life of priests. He said priests must approach the contemporary world with wisdom and seek the ways and words to communicate the Gospel, described celibacy as enabling an undivided heart and a broader fatherhood in Christ, and thanked God for the faithfulness of priests, especially those serving in the most difficult circumstances.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-general-audience-priests-ministry-mission-vatican-ii.html"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV made his first public comments on the recent U.S. strike on Cuba, expressing concern in remarks to pilgrims at the same General Audience. Earlier that morning, Cuba's ambassador to the Holy See said he had met Archbishop Paul Richard Gallagher, who told him the Pope is following the situation closely.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-speaks-out-on-u-s-strikes-on-cuba"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-evening",
       "date": "2026-12-29",
       "edition": "Evening",
