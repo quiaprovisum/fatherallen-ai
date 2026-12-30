@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-30-morning",
+      "date": "2026-12-30",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At the December 30 General Audience, Pope Leo XIV said he is following news from Cuba with deep concern after the December 28 U.S. airstrike, and said it is more urgent than ever that U.S. and Cuban authorities engage in sincere and constructive dialogue. He said the well-being of the Cuban people must guide every decision. A day earlier, Cuba's ambassador to the Holy See met Archbishop Paul Richard Gallagher.",
+          "links": [
+            {
+              "label": "National Catholic Register / CNA",
+              "url": "https://www.ncregister.com/cna/pope-leo-xiv-urges-u-s-cuba-dialogue-following-strikes"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV accepted the resignation of Cardinal Cristóbal López Romero from the Archdiocese of Rabat, Morocco. The Salesian cardinal had stepped aside in July after an investigation into allegations of sexual abuse made by several adult women. Coadjutor Archbishop Mario León Dorado, OMI, succeeds him.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-archdiocese-rabat-morocco-cardinal-lopez-romero-dorado.html"
+            }
+          ]
+        },
+        {
+          "text": "The Diocese of Jalandhar in India published a paper by Father Thomas Kolenchery, its education director, urging schools to use artificial intelligence to strengthen learning while keeping teachers and human values at the center. The paper calls for neither rejection nor uncritical acceptance of AI, and for stronger teacher development.",
+          "links": [
+            {
+              "label": "Indian Catholic News",
+              "url": "https://indiancatholicnews.com/2026/12/30/ai-must-support-teachers-not-replace-human-formation/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-early-morning",
       "date": "2026-12-30",
       "edition": "Early Morning",
