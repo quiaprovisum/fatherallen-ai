@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-30-evening",
+      "date": "2026-12-30",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "Poland's bishops' conference, religious superiors, and the interior and defense ministries have issued a 60-page handbook, \"The Church in the Face of Threats,\" preparing parishes for war, power cuts, and other disasters. It tells priests to keep churches open as shelters for up to 72 hours, to help people regardless of faith, and to consecrate only as many hosts as needed so the Blessed Sacrament can be protected from desecration.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war"
+            }
+          ]
+        },
+        {
+          "text": "Two men set a fire against the wall of Notre-Dame de Bellecombe church in Lyon, France, on the evening of Dec. 29. No one was hurt, but the wall was badly blackened and stored equipment burned. Police are seeking the suspects; the parish priest said he is not convinced it was an anti-religious act, noting a string of recent arsons in the neighborhood.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/lyon-france-church-fire-2-suspects-sought-after-blaze-damages-catholic-parish"
+            }
+          ]
+        },
+        {
+          "text": "Texas Comptroller Don Huffines told the Texas Catholic Conference of Bishops to leave the state's Education Freedom Accounts school-choice program after the bishops objected that a new rule, requiring participating schools to accept conscience-based vaccine exemptions and barring COVID-19 vaccine requirements, violates their religious freedom.",
+          "links": [
+            {
+              "label": "The Catholic Herald",
+              "url": "https://thecatholicherald.com/article/texas-comptroller-tells-catholic-bishops-to-leave-school-choice-programme-over-vaccine-dispute"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-afternoon",
       "date": "2026-12-30",
       "edition": "Afternoon",
