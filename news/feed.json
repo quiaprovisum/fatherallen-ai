@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2026-12-31-morning",
+      "date": "2026-12-31",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "Pope Leo XIV has accepted the resignation of Bishop Larry Duffy of Clogher, Ireland, who recently turned 75 and cited declining health. The see became vacant at 11am Irish time on December 31, and a diocesan administrator will be elected under canon law.",
+          "links": [
+            {
+              "label": "Diocese of Clogher",
+              "url": "https://clogherdiocese.ie/2026/12/bishop-larry-duffy-retirement/"
+            }
+          ]
+        },
+        {
+          "text": "In northern Mozambique, about 1,800 people have fled armed attacks in Nipepe, Niassa Province, since December 23, walking some 60 kilometres to Meti in Nampula Province. Archbishop Inácio Saúre of Nampula has mobilised archdiocesan Caritas to help them, alongside the IOM and the World Food Programme.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-church-comes-to-aid-of-1-800-people-fleeing-violence.html"
+            }
+          ]
+        },
+        {
+          "text": "Fr. Gabriel Romanelli, parish priest of Holy Family Church in Gaza, told Vatican News that bombardments, winter storms and scarce aid still weigh on Gaza more than a year after the ceasefire, and urged people not to accept war as inevitable but to take concrete steps toward peace.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-says-peace-is-possible-but-concrete-steps.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-early-morning",
       "date": "2026-12-31",
       "edition": "Early Morning",
