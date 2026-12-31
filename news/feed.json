@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2026-12-31-afternoon",
+      "date": "2026-12-31",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "On December 31, Pope Leo XIV presided at First Vespers for the Solemnity of Mary, Mother of God, and the Te Deum of thanksgiving in St. Peter's Basilica. Addressing the Church in Rome, he said that with Mary's faith Catholics can become \"weavers of hope\" and urged renewed commitment to educating children, adolescents and young people through cooperation among families, parishes, schools, associations and civil institutions.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html"
+            }
+          ]
+        },
+        {
+          "text": "In his end-of-year address on December 31, Italian President Sergio Mattarella reflected on artificial intelligence, saying a message composed by AI would be a fake because it lacks a soul. He cited Pope Leo XIV's encyclical Magnifica Humanitas on the need to safeguard what is human amid transformation, and thanked the Pope for his teaching on peace and justice.",
+          "links": [
+            {
+              "label": "Quotidiano Nazionale (full text of address)",
+              "url": "https://www.quotidiano.net/politica/il-testo-integrale-del-discorso-di-fine-anno-di-mattarella-dalle-cannoniere-a-vassallaggio-e-ia-fino-alla-pace-primo-diritto-dei-popoli-b9o327vp"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-morning",
       "date": "2026-12-31",
       "edition": "Morning",
