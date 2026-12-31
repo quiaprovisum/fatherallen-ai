@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2026-12-31-early-morning",
+      "date": "2026-12-31",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Archbishop Paul Richard Gallagher, the Holy See's Secretary for Relations with States, celebrated a Mass in St. Peter's Basilica on December 31 marking four years since the death of Pope Benedict XVI. The German Church is preparing to mark the centenary of Joseph Ratzinger's birth in 2027.",
+          "links": [
+            {
+              "label": "La Stampa",
+              "url": "https://www.lastampa.it/cronaca/2026/12/31/news/a_san_pietro_la_messa_in_memoria_di_ratzinger_il_papa_che_sconvolse_il_mondo_con_le_dimissioni-15839955/"
+            }
+          ]
+        },
+        {
+          "text": "The Taizé Community announced that Porto, Portugal, will host its 50th European Meeting of Young Adults at the end of 2027, at the invitation of the Bishop of Porto. The announcement came during this year's meeting in Łódź, Poland.",
+          "links": [
+            {
+              "label": "Taizé",
+              "url": "https://www.taize.fr/en/the-pilgrimage-of-trust-continues-from-lodz-to-porto"
+            },
+            {
+              "label": "Vatican News (Polish)",
+              "url": "https://www.vaticannews.va/pl/kosciol/news/2026-12/porto-gospodarzem-50-europejskiego-spotkania-mlodych-taize.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-30-evening",
       "date": "2026-12-30",
       "edition": "Evening",
