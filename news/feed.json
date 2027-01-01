@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "2027-01-01-early-morning",
+      "date": "2027-01-01",
+      "edition": "Early Morning",
+      "items": [
+        {
+          "text": "Msgr. Tobias Álvares da Silva, pastor of Pedralva in the Archdiocese of Braga, Portugal, since 1951, died early on January 1 at Braga Hospital at age 100. Ordained in 1950, he was considered the longest-serving active parish priest in the world and was named a monsignor by Pope Leo XIV for his 100th birthday. He will be buried in Pedralva; funeral arrangements have not yet been announced.",
+          "links": [
+            {
+              "label": "Correio da Manhã",
+              "url": "https://www.cmjornal.pt/sociedade/detalhe/morreu-o-paroco-mais-antigo-do-mundo"
+            }
+          ]
+        },
+        {
+          "text": "On the 60th World Day of Peace, Cardinal Matteo Zuppi, president of the Italian bishops' conference, warned against lethal autonomous weapons in an interview with SIR: \"A soldier can hesitate, can show mercy, can disobey an unjust order. A machine cannot.\" He said responsibility remains with those who build such systems and set their targets, and called for rules that apply to everyone, adopted now.",
+          "links": [
+            {
+              "label": "SIR",
+              "url": "https://www.agensir.it/quotidiano/2027/1/1/giornata-mondiale-pace-card-zuppi-cei-sulle-armi-autonome-un-soldato-puo-avere-pieta-una-macchina-no/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-evening",
       "date": "2026-12-31",
       "edition": "Evening",
