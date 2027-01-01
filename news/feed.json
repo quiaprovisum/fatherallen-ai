@@ -1,6 +1,40 @@
 {
   "entries": [
     {
+      "id": "2027-01-01-morning",
+      "date": "2027-01-01",
+      "edition": "Morning",
+      "items": [
+        {
+          "text": "At his first Mass of 2027, for the Solemnity of Mary, Mother of God, and the World Day of Peace, Pope Leo XIV said the world has a profound need for salvation that neither the worship of power nor the acceleration of technological progress can guarantee, and that following Christ means compassion for the suffering, fighting modern forms of slavery, and rebuilding broken relationships.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-salvation-calls-us-to-fight-modern-forms-of-slavery"
+            }
+          ]
+        },
+        {
+          "text": "After the New Year's Day Angelus, Pope Leo XIV expressed deep sorrow over recent attacks on Christian communities in northern Mozambique, prayed for the dead and for the release of captives, and appealed to authorities to safeguard the right to life and religious freedom. Mozambique's bishops, in a December 31 World Day of Peace message, condemned the December 20 attack in Nipepe district, Niassa, and called for an immediate end to the violence.",
+          "links": [
+            {
+              "label": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+            }
+          ]
+        },
+        {
+          "text": "EWTN is relaunching Holy Habits, an AI-assisted Catholic habit-tracking app, at the SEEK 2027 conference in Ohio (January 1-5). Founder Drago Dimitrov says the new version helps users identify a root sin and offers personalized steps drawn from Church teaching and the lives of the saints, with a voice-guided daily examen, a confession track, and accountability groups.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/us/ewtn-relaunches-holy-habits-at-seek-2027-with-ai-powered-path-to-sainthood"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-early-morning",
       "date": "2027-01-01",
       "edition": "Early Morning",
