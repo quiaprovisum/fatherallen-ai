@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "2026-12-31-evening",
+      "date": "2026-12-31",
+      "edition": "Evening",
+      "items": [
+        {
+          "text": "French police arrested two men on New Year's Eve after shouts of \"Allah Akbar\" inside two Catholic churches in Strasbourg. At the cathedral around 2:30 p.m. local time, a man crossed security lines and shouted, setting off a panicked evacuation; an off-duty officer and a guard tackled him, and a bomb squad blew open his unplated car nearby but found nothing dangerous. No one was hurt. Earlier, a 28-year-old was arrested at Saint-Jean Church. Officials ruled out terrorism and cited psychiatric hospitalizations.",
+          "links": [
+            {
+              "label": "EWTN News",
+              "url": "https://www.ewtnnews.com/world/europe/panic-in-france-allah-akbar-shouts-force-evacuation-of-strasbourg-cathedral"
+            },
+            {
+              "label": "Le Monde",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/31/a-strasbourg-un-homme-interpelle-apres-avoir-crie-allahou-akbar-dans-la-cathedrale-aucun-objet-dangereux-decouvert_6827004_3224.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-afternoon",
       "date": "2026-12-31",
       "edition": "Afternoon",
