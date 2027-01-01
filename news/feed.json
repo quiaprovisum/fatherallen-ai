@@ -1,6 +1,35 @@
 {
   "entries": [
     {
+      "id": "2027-01-01-afternoon",
+      "date": "2027-01-01",
+      "edition": "Afternoon",
+      "items": [
+        {
+          "text": "Cardinal Péter Erdő of Esztergom-Budapest wrote to the parents of Barbara, a 9-year-old Roma girl shot dead by a local man in Zalaszentbalázs, western Hungary, on Dec. 30. He offered condolences and prayers for the family and wrote that a crime committed because of someone's origin is the gravest, wounding the dignity of every person. Hungarian bishops' conference president Bishop János Székely called for a world free of prejudice, and a prayer service was set for Budapest on Jan. 1.",
+          "links": [
+            {
+              "label": "Magyar Hang",
+              "url": "https://hang.hu/belfold/erdo-peter-biboros-levelet-irt-a-zalaszentbalazson-megolt-kislany-szuleinek-195080"
+            },
+            {
+              "label": "Reuters",
+              "url": "https://www.reuters.com/world/europe/man-shoots-dead-nine-year-old-roma-girl-hungary-2026-12-31/"
+            }
+          ]
+        },
+        {
+          "text": "The Telegraph reports that UK Prime Minister Andy Burnham, Britain's first Catholic head of government, plans a January trip to Rome to meet Pope Leo XIV and prepare the ground for a possible papal visit to the United Kingdom, the first since 2010. The Vatican has not confirmed the visit.",
+          "links": [
+            {
+              "label": "The Telegraph",
+              "url": "https://www.telegraph.co.uk/news/2027/01/01/andy-burnham-first-catholic-prime-minister-pope-leo/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2027-01-01-morning",
       "date": "2027-01-01",
       "edition": "Morning",
